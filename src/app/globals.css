@@ -1,0 +1,73 @@
+/* Foundation tokens. Brand values are placeholders until the official brand guide arrives. */
+:root {
+  --bg: #ffffff;
+  --fg: #16121c;
+  --muted: #5d566a;
+  --accent: #6b2fd6; /* placeholder purple, nods to the current festival app */
+  --surface: #f5f2fa;
+  --border: #ddd6e8;
+  --warn-bg: #fff3cd;
+  --warn-fg: #5c4400;
+  --focus: #6b2fd6;
+  --radius: 12px;
+  --gutter: clamp(16px, 4vw, 48px);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e0b12; --fg: #f2eef8; --muted: #b0a8c0; --accent: #b794ff;
+    --surface: #1a1522; --border: #2f2840; --warn-bg: #3d3000; --warn-fg: #ffe08a; --focus: #b794ff;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e0b12; --fg: #f2eef8; --muted: #b0a8c0; --accent: #b794ff;
+  --surface: #1a1522; --border: #2f2840; --warn-bg: #3d3000; --warn-fg: #ffe08a; --focus: #b794ff;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 clamp(1rem, 0.95rem + 0.2vw, 1.0625rem)/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+h1 { font-size: clamp(1.9rem, 1.4rem + 2.4vw, 3.2rem); line-height: 1.1; margin: 0.2em 0 0.4em; }
+h2 { font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.2; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--gutter); }
+main.container { padding-block: 2rem 4rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: var(--muted); margin: 0; }
+.lede { font-size: 1.15em; max-width: 60ch; }
+.muted { color: var(--muted); }
+.notice { background: var(--warn-bg); color: var(--warn-fg); padding: 0.75rem 1rem; border-radius: var(--radius); }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: 0.5rem 1rem; z-index: 10; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.banner { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.5rem var(--gutter); font-size: 0.875rem; text-align: center; }
+
+.switcher { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; padding: 0.5rem var(--gutter); border-bottom: 1px solid var(--border); font-size: 0.875rem; }
+.switcher ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; list-style: none; margin: 0; padding: 0; }
+.switcher [aria-current="page"] { font-weight: 700; text-decoration: none; color: var(--fg); }
+
+.cards { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; position: relative; }
+.card h2 { margin: 0.25rem 0 0.5rem; }
+.card h2 a::after { content: ""; position: absolute; inset: 0; } /* whole card clickable, one link */
+.card p:last-child { margin-bottom: 0; }
+
+.events { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+.event { border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; display: grid; gap: 0.25rem; }
+.badge { display: inline-block; font-size: 0.75rem; padding: 0.1rem 0.5rem; border-radius: 999px; border: 1px solid var(--border); }
+.badge-warn { background: var(--warn-bg); color: var(--warn-fg); border-color: transparent; }
+
+.footer { border-top: 1px solid var(--border); padding-block: 1.5rem; font-size: 0.875rem; }
+.footer p { margin: 0.25rem 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
