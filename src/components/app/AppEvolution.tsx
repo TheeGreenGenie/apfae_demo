@@ -7,7 +7,7 @@ import { formatClock, formatDay, formatEventDate, formatInstant, getDisplayState
 import { useDemoNow } from "@/lib/demo-clock";
 import {
   PLACE_LABELS, directionsLinks, festivalData, findConflicts, nowNext, setStatus, visibleUpdates,
-  type FestivalData, type Place, type PlaceCategory, type SetItem,
+  whenLabel, type FestivalData, type Place, type PlaceCategory, type SetItem,
 } from "@/lib/app/festival-data";
 import { useSaved } from "@/lib/app/saved";
 import { useOnline, useQueryState } from "./hooks";
@@ -32,12 +32,6 @@ function Icon({ d, size = 22 }: { d: string; size?: number }) {
 }
 
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
-
-/** "at 9:17 PM" today, otherwise "Sunday at 4:50 PM". */
-export function whenLabel(iso: string, now: Date, tz: string): string {
-  const sameDay = formatDay(iso, tz) === formatDay(now.toISOString(), tz);
-  return sameDay ? `at ${formatClock(iso, tz)}` : `${formatDay(iso, tz).split(",")[0]} at ${formatClock(iso, tz)}`;
-}
 
 /** Default event: whatever is live, else the next upcoming, else the most recent. */
 function defaultEvent(events: AfroEvent[], now: Date): AfroEvent | undefined {

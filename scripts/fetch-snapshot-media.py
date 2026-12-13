@@ -18,6 +18,8 @@ def urls():
         if e.get("artwork_url"): yield e["artwork_url"], 900
     for a in json.loads((SNAP / "artists.json").read_text(encoding="utf-8")):
         if a.get("image_url") and a.get("published") and not a.get("deleted_at"): yield a["image_url"], 480
+    for m in json.loads((SNAP / "moments_public.json").read_text(encoding="utf-8")):
+        if m.get("asset_url") and m.get("kind") == "official": yield m["asset_url"], 900
 
 manifest = {}
 for path, width in urls():

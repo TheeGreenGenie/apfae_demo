@@ -1,8 +1,17 @@
 import type { Metadata } from "next";
-import { ConceptPlaceholder } from "@/components/ConceptPlaceholder";
+import { ConceptSwitcher } from "@/components/ConceptSwitcher";
+import { AppRevamp } from "@/components/app/AppRevamp";
+import { demoEvents } from "@/lib/demo-data/events";
+import "../evolution/app-evolution.css";
+import "./app-revamp.css";
 
 export const metadata: Metadata = { title: "App — Revamp" };
 
 export default function Page() {
-  return <ConceptPlaceholder href="/app/revamp/" />;
+  return (
+    <>
+      <ConceptSwitcher current="/app/revamp/" />
+      <AppRevamp events={demoEvents} />
+    </>
+  );
 }

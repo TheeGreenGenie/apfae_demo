@@ -10,6 +10,7 @@ import lotsRaw from "../../../data/festival-snapshot/parking_lots.json";
 import parkingRaw from "../../../data/festival-snapshot/parking_settings.json";
 import sponsorsRaw from "../../../data/festival-snapshot/sponsors.json";
 import media from "../../../data/festival-snapshot/_media.json";
+import { formatClock, formatDay } from "@/lib/content-model/lifecycle";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const img = (p: string | null) => {
@@ -166,3 +167,17 @@ export const directionsLinks = (p: { lat: number; lng: number; name: string }) =
   apple: `https://maps.apple.com/?daddr=${p.lat},${p.lng}&q=${encodeURIComponent(p.name)}`,
   uber: `https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]=${p.lat}&dropoff[longitude]=${p.lng}&dropoff[nickname]=${encodeURIComponent(p.name)}`,
 });
+
+/** "at 9:17 PM" today, otherwise "Sunday at 4:50 PM". */
+export function whenLabel(iso: string, now: Date, tz: string): string {
+  const sameDay = formatDay(iso, tz) === formatDay(now.toISOString(), tz);
+  return sameDay ? `at ${formatClock(iso, tz)}` : `${formatDay(iso, tz).split(",")[0]} at ${formatClock(iso, tz)}`;
+}
+
+/** Event-specific accent colours for themed hubs; navigation placement never changes. */
+export function eventTheme(slug: string, series?: string): { accent: string; accent2: string; glow: string } {
+  if (slug.startsWith("accra")) return { accent: "#ff3d9a", accent2: "#22d3ee", glow: "#ff8a00" };
+  if (slug.includes("london")) return { accent: "#55b8dc", accent2: "#f4d90a", glow: "#2a8ee6" };
+  if (series === "Afro Plus Fest" || slug.includes("fest")) return { accent: "#f4d90a", accent2: "#b46cff", glow: "#8212bd" };
+  return { accent: "#c084fc", accent2: "#f4d90a", glow: "#740868" };
+}

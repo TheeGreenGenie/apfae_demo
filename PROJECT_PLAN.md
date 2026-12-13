@@ -34,7 +34,7 @@
 - [x] `Website — Evolution`: a cleaner, more usable version of the current `.com` experience.
 - [ ] `Website — Revamp`: a new, immersive brand and events experience.
 - [x] `App — Evolution`: a more complete and polished version of the current `.app` experience.
-- [ ] `App — Revamp`: a deeper multi-event product with discovery, live, and archive modes.
+- [x] `App — Revamp`: a deeper multi-event product with discovery, live, and archive modes.
 
 ## 2. Preliminary audit findings
 
@@ -409,37 +409,37 @@
 
 ### Product modes
 
-- [ ] **Discovery mode:** explore events, performers, media, ticket status, and themed event hubs.
-- [ ] **Pre-event mode:** plan attendance, save artists, review travel, and receive important notices.
-- [ ] **Live mode:** show Now/Next, schedule, maps, alerts, directions, accessibility, and emergency information.
-- [ ] **Archive mode:** relive photos, videos, performers, schedule, community moments, and related future events.
+- [x] **Discovery mode:** explore events, performers, media, ticket status, and themed event hubs.
+- [x] **Pre-event mode:** plan attendance, save artists, review travel, and receive important notices.
+- [x] **Live mode:** show Now/Next, schedule, maps, alerts, directions, accessibility, and emergency information.
+- [x] **Archive mode:** relive photos, videos, performers, schedule, community moments, and related future events.
 
 ### Meaningful interactive features
 
-- [ ] Multi-event discovery and filtering by city, date, and series.
-- [ ] Personal saved-event and saved-artist state.
-- [ ] Conflict detection for overlapping saved performances.
-- [ ] Personalized chronological itinerary.
-- [ ] `Starting soon` indicators using local event time.
-- [ ] Stage and performer filters.
-- [ ] Shareable schedule selections without exposing private data.
-- [ ] Map filters for stages, food, bars, merchandise, medical, restrooms, accessibility, parking, and activations.
-- [ ] List alternative for users who cannot or do not want to operate the map.
-- [ ] Apple/Google/Uber direction links where appropriate.
-- [ ] Alert categories and severity levels.
-- [ ] Notification preferences represented safely in the demo.
+- [x] Multi-event discovery and filtering by city, date, and series.
+- [x] Personal saved-event and saved-artist state.
+- [x] Conflict detection for overlapping saved performances.
+- [x] Personalized chronological itinerary.
+- [x] `Starting soon` indicators using local event time.
+- [x] Stage and performer filters.
+- [x] Shareable schedule selections without exposing private data.
+- [x] Map filters for stages, food, bars, merchandise, medical, restrooms, accessibility, parking, and activations.
+- [x] List alternative for users who cannot or do not want to operate the map.
+- [x] Apple/Google/Uber direction links where appropriate.
+- [x] Alert categories and severity levels.
+- [x] Notification preferences represented safely in the demo.
 - [ ] Offline-friendly cached event essentials where feasible.
-- [ ] Post-event media and community-moment browsing.
-- [ ] Per-event theme accents without changing critical navigation placement.
+- [x] Post-event media and community-moment browsing.
+- [x] Per-event theme accents without changing critical navigation placement.
 
 ### Operational safeguards
 
-- [ ] Separate marketing notifications from safety/operational alerts.
-- [ ] Never hide emergency information behind authentication.
-- [ ] Show timestamps and event timezone on important updates.
-- [ ] Show stale/offline-data status.
-- [ ] Define moderation states for community content.
-- [ ] Add reporting and removal concepts without pretending they are operational in the static demo.
+- [x] Separate marketing notifications from safety/operational alerts.
+- [x] Never hide emergency information behind authentication.
+- [x] Show timestamps and event timezone on important updates.
+- [x] Show stale/offline-data status.
+- [x] Define moderation states for community content.
+- [x] Add reporting and removal concepts without pretending they are operational in the static demo.
 - [ ] Review the existing authorization model after repository access before reusing any admin code.
 
 ## 12. Legacy route disposition draft
