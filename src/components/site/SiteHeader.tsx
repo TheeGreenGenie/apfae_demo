@@ -16,6 +16,8 @@ interface Props {
   nav: NavGroup[];
   /** The festival drives the contextual CTA: updates sign-up before sales, tickets during sales. */
   fest?: AfroEvent;
+  /** The revamp is dark-only, so it hides the light/dark toggle. */
+  themeToggle?: boolean;
 }
 
 function useFestCta(fest?: AfroEvent) {
@@ -30,7 +32,7 @@ function useFestCta(fest?: AfroEvent) {
 
 const FOCUSABLE = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
-export function SiteHeader({ base, nav, fest }: Props) {
+export function SiteHeader({ base, nav, fest, themeToggle = true }: Props) {
   const cta = useFestCta(fest);
   const pathname = usePathname();
   const [openMenu, setOpenMenu] = useState<string | null>(null);
@@ -177,7 +179,7 @@ export function SiteHeader({ base, nav, fest }: Props) {
         </nav>
 
         <div className="evo-actions">
-          <ThemeToggle />
+          {themeToggle && <ThemeToggle />}
           <span className="evo-desktop-only">{ctaEl}</span>
           <button
             ref={burgerRef}

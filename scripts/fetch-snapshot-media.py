@@ -4,7 +4,7 @@ web-friendly WebP, and write a manifest. The demo then serves its own copies ins
 the production app (plan §4). Re-run after refreshing the snapshot:
     python scripts/fetch-snapshot-media.py
 """
-import hashlib, io, json, pathlib, urllib.request
+import hashlib, io, json, pathlib, re, urllib.parse, urllib.request
 from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -24,7 +24,8 @@ def urls():
 manifest = {}
 for path, width in urls():
     url = path if path.startswith("http") else ORIGIN + path
-    stem = pathlib.PurePosixPath(path).stem[:40]
+    # Safe, URL-proof file names (source paths can contain encoded slashes like %2F).
+    stem = re.sub(r"[^A-Za-z0-9_-]+", "-", pathlib.PurePosixPath(urllib.parse.unquote(path)).stem)[:40].strip("-") or "img"
     name = f"{stem}-{hashlib.sha1(path.encode()).hexdigest()[:8]}.webp"
     dest = OUT / name
     if not dest.exists():

@@ -32,7 +32,7 @@
 ### Four required demo experiences
 
 - [x] `Website — Evolution`: a cleaner, more usable version of the current `.com` experience.
-- [ ] `Website — Revamp`: a new, immersive brand and events experience.
+- [x] `Website — Revamp`: a new, immersive brand and events experience.
 - [x] `App — Evolution`: a more complete and polished version of the current `.app` experience.
 - [x] `App — Revamp`: a deeper multi-event product with discovery, live, and archive modes.
 
@@ -340,50 +340,50 @@
 
 ### Entrance sequence
 
-- [ ] Show the Afro Plus logo immediately against an intentional background.
-- [ ] Animate a fast, gentle wipe reveal.
-- [ ] Run a brief bright glint across the completed mark.
-- [ ] Transition cleanly into the home page.
-- [ ] Keep total intro duration short enough not to delay navigation.
-- [ ] Play once per session by default.
-- [ ] Provide Skip and reduced-motion behavior.
-- [ ] Avoid blocking content if animation assets fail.
+- [x] Show the Afro Plus logo immediately against an intentional background.
+- [x] Animate a fast, gentle wipe reveal.
+- [x] Run a brief bright glint across the completed mark.
+- [x] Transition cleanly into the home page.
+- [x] Keep total intro duration short enough not to delay navigation.
+- [x] Play once per session by default.
+- [x] Provide Skip and reduced-motion behavior.
+- [x] Avoid blocking content if animation assets fail.
 
 ### Home experience
 
-- [ ] Feature the most relevant current/upcoming event, not a stale festival ticket CTA.
-- [ ] Include `Afro Plus Fest 2027 — Coming Soon` as a teaser rather than an on-sale claim.
-- [ ] Provide current/future event rails with dates visible before opening a card.
-- [ ] Include event history, brand pillars, community impact, media, and mailing-list conversion.
-- [ ] Use visual storytelling without sacrificing readable text and loading performance.
+- [x] Feature the most relevant current/upcoming event, not a stale festival ticket CTA.
+- [x] Include `Afro Plus Fest 2027 — Coming Soon` as a teaser rather than an on-sale claim.
+- [x] Provide current/future event rails with dates visible before opening a card.
+- [x] Include event history, brand pillars, community impact, media, and mailing-list conversion.
+- [x] Use visual storytelling without sacrificing readable text and loading performance.
 
 ### Event history
 
-- [ ] Create an index organized by year, city, event series, or a jointly approved combination.
-- [ ] Allow horizontal album browsing with accessible controls.
-- [ ] Give every event a stable detail page.
+- [x] Create an index organized by year, city, event series, or a jointly approved combination.
+- [x] Allow horizontal album browsing with accessible controls.
+- [x] Give every event a stable detail page.
 - [ ] Include hero media, summary, date, venue, performers, gallery, recap, collaborators, and related events.
-- [ ] Preserve past ticket links only as non-actionable provenance when useful.
-- [ ] Add appropriate structured data without describing past events as upcoming.
+- [x] Preserve past ticket links only as non-actionable provenance when useful.
+- [x] Add appropriate structured data without describing past events as upcoming.
 
 ### Current/future event detail pages
 
-- [ ] Support unique per-event art direction through theme tokens, not one-off unmaintainable page code.
+- [x] Support unique per-event art direction through theme tokens, not one-off unmaintainable page code.
 - [ ] Support posters and separate desktop/mobile banners.
-- [ ] Show dates, times, timezone, venue, address, directions, age restriction, and accessibility.
-- [ ] Show performers and hosts supplied by the event team.
-- [ ] Show ticket/table calls to action only when active.
-- [ ] Show an appropriately labeled Posh attendance/RSVP count when permitted.
+- [x] Show dates, times, timezone, venue, address, directions, age restriction, and accessibility. (Age/accessibility shown where the source data has them.)
+- [x] Show performers and hosts supplied by the event team.
+- [x] Show ticket/table calls to action only when active.
+- [x] Show an appropriately labeled Posh attendance/RSVP count when permitted. (Placeholder label only; needs Posh API access.)
 - [ ] Show organizer/collaborator information and official social links.
-- [ ] Provide share controls and copy-link feedback.
-- [ ] Provide related upcoming and past events.
+- [x] Provide share controls and copy-link feedback.
+- [x] Provide related upcoming and past events.
 
 ### Accra II Miami concept
 
-- [ ] Use a GTA-inspired atmosphere without reproducing Rockstar trademarks, official logos, maps, characters, or copyrighted promotional art.
-- [ ] Build an original Miami/Accra visual language: mission-card framing, heat-map color, destination markers, nightlife neon, travel motifs, and original illustration.
-- [ ] Demonstrate the March 4–7 multi-event weekend structure.
-- [ ] Feature the itinerary from the festival app's data: Ghana Independence Live Stream, The Link Up, The Highlife Party, Yacht Brunch with Influencers, Ghana vs Nigeria with 233 Boys, Accra II Miami, SNC x Arusa Beats & Bikini, Last Night in Accra. Venues, times, prices, and tiers are still awaiting confirmation per the app's own notes.
+- [x] Use a GTA-inspired atmosphere without reproducing Rockstar trademarks, official logos, maps, characters, or copyrighted promotional art.
+- [x] Build an original Miami/Accra visual language: mission-card framing, heat-map color, destination markers, nightlife neon, travel motifs, and original illustration.
+- [x] Demonstrate the March 4–7 multi-event weekend structure.
+- [x] Feature the itinerary from the festival app's data: Ghana Independence Live Stream, The Link Up, The Highlife Party, Yacht Brunch with Influencers, Ghana vs Nigeria with 233 Boys, Accra II Miami, SNC x Arusa Beats & Bikini, Last Night in Accra. Venues, times, prices, and tiers are still awaiting confirmation per the app's own notes.
 - [x] Ticket destination: `https://posh.vip/e/acctomia?t=cb` (owner confirmed, 2026-12-12). `accratotheworld.com` is a Linktree hub, kept only as a secondary info link. Note: the festival app itself links "Tickets & Details" to the Linktree, which is a fix to raise with the team. Corrections live in `src/lib/demo-data/overrides.ts`.
 - [x] Use the official title from the festival app, `Accra II Miami: Ghana at 70`, presented with Chale Boyz; key art is in `afro_plus_assets/`.
 - [ ] Confirm final naming: `Accra II Miami`, `Accra to Miami`, or different umbrella/event names.
@@ -607,18 +607,18 @@
 
 ### Phase 2 — Evolution demos
 
-- [ ] Build Website Evolution.
-- [ ] Build App Evolution.
+- [x] Build Website Evolution.
+- [x] Build App Evolution.
 - [ ] Run responsive, accessibility, link, and content reviews.
 - [ ] Collect owner feedback before starting final visual polish.
 
 ### Phase 3 — Revamp demos
 
-- [ ] Build the logo entrance system.
-- [ ] Build Website Revamp.
-- [ ] Build App Revamp.
-- [ ] Build the Accra II Miami themed example.
-- [ ] Build current, empty, live, and archive states.
+- [x] Build the logo entrance system.
+- [x] Build Website Revamp.
+- [x] Build App Revamp.
+- [x] Build the Accra II Miami themed example.
+- [x] Build current, empty, live, and archive states.
 - [ ] Run performance and accessibility review.
 
 ### Phase 4 — Presentation package
