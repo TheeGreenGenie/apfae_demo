@@ -33,7 +33,7 @@
 
 - [x] `Website — Evolution`: a cleaner, more usable version of the current `.com` experience.
 - [ ] `Website — Revamp`: a new, immersive brand and events experience.
-- [ ] `App — Evolution`: a more complete and polished version of the current `.app` experience.
+- [x] `App — Evolution`: a more complete and polished version of the current `.app` experience.
 - [ ] `App — Revamp`: a deeper multi-event product with discovery, live, and archive modes.
 
 ## 2. Preliminary audit findings
@@ -391,19 +391,19 @@
 
 ## 10. Festival App — Evolution demo
 
-- [ ] Retain the current purple-led identity and familiar mobile information pattern.
-- [ ] Make the existing feature set easier to discover.
-- [ ] Replace dead or scaffolded routes with working pages or honest unavailable states.
-- [ ] Add an explicit event switcher because the application will cover all Afro Plus events.
-- [ ] Add Upcoming, Live, and Past filters.
-- [ ] Improve desktop layout while keeping mobile as the primary operational viewport.
-- [ ] Surface `Now`, `Next`, gates, weather, and alerts more clearly.
-- [ ] Add saved artists/events locally for the no-login demo.
-- [ ] Add a useful `My Schedule` view.
-- [ ] Add coherent loading, empty, offline, and error states.
-- [ ] Improve map/list coordination and location detail sheets.
-- [ ] Improve vendor/marketplace filtering.
-- [ ] Preserve fast access and low cognitive load during an event.
+- [x] Retain the current purple-led identity and familiar mobile information pattern.
+- [x] Make the existing feature set easier to discover.
+- [x] Replace dead or scaffolded routes with working pages or honest unavailable states.
+- [x] Add an explicit event switcher because the application will cover all Afro Plus events.
+- [x] Add Upcoming, Live, and Past filters.
+- [x] Improve desktop layout while keeping mobile as the primary operational viewport.
+- [x] Surface `Now`, `Next`, gates, weather, and alerts more clearly. (Weather isn't in the source data; not shown rather than faked.)
+- [x] Add saved artists/events locally for the no-login demo.
+- [x] Add a useful `My Schedule` view.
+- [x] Add coherent loading, empty, offline, and error states. (Empty and offline states built; the static demo has no loading/error paths.)
+- [x] Improve map/list coordination and location detail sheets.
+- [x] Improve vendor/marketplace filtering.
+- [x] Preserve fast access and low cognitive load during an event.
 
 ## 11. Festival App — Revamp demo
 

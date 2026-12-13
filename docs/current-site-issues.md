@@ -28,5 +28,7 @@ These are fixable on the live sites today, independent of the redesign.
 | 14 | The 2026 festival record still says `status: "live"` months after it ended | Anything reading that field shows the wrong state |
 | 15 | Year-only events are stored as Jan 1 – Dec 31 spans | Date logic treats them as live all year |
 | 16 | Three artist photos are broken at the source (storage returns HTTP 400) | Missing images |
+| 17 | Map data looks partly like seed data: stages named "Afrobeats Stage"/"Carnival Stage" while set times use "Fan UP Unity Stage"; one map point sits at latitude/longitude 0,0 | Map and schedule disagree |
+| 18 | Vendor directory table isn't publicly readable (HTTP 401) even though the app shows vendors | Vendor list must come from somewhere else; worth confirming how the app loads it |
 
 Security-related observations are kept out of this public repository and shared with the team directly.
