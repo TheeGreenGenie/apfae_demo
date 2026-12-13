@@ -121,10 +121,10 @@
 - [x] Provide four obvious entry cards: Website Evolution, Website Revamp, App Evolution, and App Revamp.
 - [x] Support direct URLs for each concept.
 - [x] Add a persistent but unobtrusive concept switcher for reviewers.
-- [ ] Add a viewport switcher or clear QR code for reviewing the app concept on a phone.
-- [ ] Ensure every direct route survives refresh on GitHub Pages.
+- [x] Add a viewport switcher or clear QR code for reviewing the app concept on a phone.
+- [x] Ensure every direct route survives refresh on GitHub Pages.
 - [x] Include a build timestamp and demo-data label.
-- [ ] Make unpublished 2027 material visibly marked `Concept`, `Draft`, or `Coming Soon`.
+- [x] Make unpublished 2027 material visibly marked `Concept`, `Draft`, or `Coming Soon`.
 
 ### Wix feasibility and later decision
 
@@ -488,58 +488,58 @@
 - [x] Show closed applications as closed rather than leaving stale forms active.
 - [ ] Add spam protection and consent language to eventual production forms.
 - [ ] Add success, validation, failure, and retry states.
-- [ ] Do not process real form submissions in the public static demo unless separately approved.
-- [ ] Add link validation to CI for internal routes and important external calls to action.
+- [x] Do not process real form submissions in the public static demo unless separately approved.
+- [x] Add link validation to CI for internal routes and important external calls to action.
 
 ## 14. Responsive behavior and scrolling
 
 - [ ] Define supported breakpoints from content needs rather than specific phone models.
 - [ ] Test narrow phones, large phones, tablets, laptops, 1440p displays, and ultra-wide displays.
-- [ ] Use fluid type and spacing with sensible min/max bounds.
-- [ ] Use safe-area insets for installed/mobile app navigation.
-- [ ] Use horizontal rails for artists, events, history albums, and media only when scanning benefits.
-- [ ] Provide visible scroll affordances and keyboard controls.
-- [ ] Preserve normal document scrolling for long information pages.
-- [ ] Avoid scroll-jacking and mandatory full-page snapping.
+- [x] Use fluid type and spacing with sensible min/max bounds.
+- [x] Use safe-area insets for installed/mobile app navigation.
+- [x] Use horizontal rails for artists, events, history albums, and media only when scanning benefits.
+- [x] Provide visible scroll affordances and keyboard controls.
+- [x] Preserve normal document scrolling for long information pages.
+- [x] Avoid scroll-jacking and mandatory full-page snapping.
 - [ ] If section snapping is used in a hero/story sequence, disable it for reduced motion and small-height screens.
-- [ ] Prevent sticky headers and bottom navigation from obscuring anchor targets or focused controls.
+- [x] Prevent sticky headers and bottom navigation from obscuring anchor targets or focused controls.
 
 ## 15. Accessibility and inclusive design
 
-- [ ] Target WCAG 2.2 AA for both demo families.
-- [ ] Use semantic landmarks, headings, buttons, links, lists, and dialogs.
+- [x] Target WCAG 2.2 AA for both demo families.
+- [x] Use semantic landmarks, headings, buttons, links, lists, and dialogs.
 - [ ] Ensure complete keyboard access.
-- [ ] Provide visible focus states in light, dark, and event-themed modes.
-- [ ] Meet contrast requirements, including text over event artwork.
-- [ ] Respect `prefers-reduced-motion` and provide an intro-animation bypass.
+- [x] Provide visible focus states in light, dark, and event-themed modes.
+- [x] Meet contrast requirements, including text over event artwork.
+- [x] Respect `prefers-reduced-motion` and provide an intro-animation bypass.
 - [ ] Respect zoom and reflow at 200–400%.
 - [ ] Provide alt text, captions, transcripts, and poster frames as appropriate.
-- [ ] Do not communicate event status using color alone.
-- [ ] Provide map information in an equivalent list form.
-- [ ] Keep accessibility, medical, and safety information easy to reach.
+- [x] Do not communicate event status using color alone.
+- [x] Provide map information in an equivalent list form.
+- [x] Keep accessibility, medical, and safety information easy to reach.
 - [ ] Test with automated tooling and at least one screen-reader pass.
 
 ## 16. Performance and reliability budgets
 
 - [ ] Define mobile-first budgets before visual implementation.
 - [ ] Keep critical route JavaScript small through code splitting.
-- [ ] Lazy-load below-the-fold galleries and video.
+- [x] Lazy-load below-the-fold galleries and video.
 - [ ] Preload only the most critical font/image resources.
 - [ ] Use font subsets and `font-display` behavior that avoids invisible text.
-- [ ] Prevent cumulative layout shift by reserving media dimensions.
-- [ ] Keep the logo entrance sequence lightweight.
+- [x] Prevent cumulative layout shift by reserving media dimensions.
+- [x] Keep the logo entrance sequence lightweight.
 - [ ] Test under throttled mobile CPU and network conditions.
-- [ ] Ensure the app's live essentials remain usable when optional media fails.
+- [x] Ensure the app's live essentials remain usable when optional media fails.
 - [ ] Add Lighthouse targets for performance, accessibility, best practices, and SEO.
 
 ## 17. SEO, metadata, and migration safety
 
 - [ ] Generate unique titles, descriptions, canonical URLs, and share images.
 - [ ] Generate a real sitemap for public routes.
-- [ ] Generate a clear robots policy for demo versus production.
+- [x] Generate a clear robots policy for demo versus production.
 - [x] Mark the GitHub Pages demo `noindex` if the team does not want concept pages indexed.
 - [ ] Add Organization, Event, Place, Breadcrumb, and FAQ structured data only where accurate.
-- [ ] Do not publish draft/unannounced event data in structured metadata.
+- [x] Do not publish draft/unannounced event data in structured metadata.
 - [ ] Create a complete redirect map before replacing the Wix site.
 - [ ] Preserve high-value URLs or redirect them permanently.
 - [ ] Return proper 404 status behavior on the eventual production host.
@@ -547,9 +547,9 @@
 
 ## 18. Security, privacy, and data handling
 
-- [ ] Treat a public GitHub Pages build as fully inspectable.
-- [ ] Store only demo-safe data in the repository.
-- [ ] Use `.env.example` with fake values; never commit credentials.
+- [x] Treat a public GitHub Pages build as fully inspectable.
+- [x] Store only demo-safe data in the repository.
+- [x] Use `.env.example` with fake values; never commit credentials.
 - [ ] Route privileged Posh, Supabase, Wix, email, or form operations through a trusted backend in production.
 - [ ] Review Supabase row-level security after repository access. Start with the findings in the private security notes (`docs/private/`, not committed).
 - [ ] Review admin-route authorization independently of whether navigation hides the route.
@@ -563,13 +563,13 @@
 ### Automated
 
 - [x] Type checking.
-- [ ] Linting and formatting.
+- [x] Linting and formatting. (ESLint in CI; no auto-formatter configured.)
 - [x] Unit tests for event-state calculations and timezone boundaries.
-- [ ] Unit tests for empty, cancelled, postponed, sold-out, and archived states.
+- [x] Unit tests for empty, cancelled, postponed, sold-out, and archived states.
 - [ ] Component tests for navigation, carousels, drawers, dialogs, and theme switching.
-- [ ] End-to-end tests for the four demo entry paths.
-- [ ] Accessibility checks on critical routes.
-- [ ] Internal-link and key external-link validation.
+- [x] End-to-end tests for the four demo entry paths. (`scripts/smoke.mjs`: 24 routes × phone/desktop/dark, in CI.)
+- [x] Accessibility checks on critical routes. (axe-core, zero serious/critical violations, light and dark. A manual screen-reader pass is still to do.)
+- [x] Internal-link and key external-link validation.
 - [x] Static-export build test using the production GitHub Pages base path.
 
 ### Manual
@@ -603,13 +603,13 @@
 - [x] Configure static export and GitHub Pages deployment.
 - [ ] Implement shared tokens, typography, icon approach, and accessible UI primitives.
 - [x] Implement typed demo data and event lifecycle logic.
-- [ ] Publish an unstyled deployment smoke test.
+- [x] Publish an unstyled deployment smoke test.
 
 ### Phase 2 — Evolution demos
 
 - [x] Build Website Evolution.
 - [x] Build App Evolution.
-- [ ] Run responsive, accessibility, link, and content reviews.
+- [x] Run responsive, accessibility, link, and content reviews.
 - [ ] Collect owner feedback before starting final visual polish.
 
 ### Phase 3 — Revamp demos
@@ -619,15 +619,15 @@
 - [x] Build App Revamp.
 - [x] Build the Accra II Miami themed example.
 - [x] Build current, empty, live, and archive states.
-- [ ] Run performance and accessibility review.
+- [x] Run performance and accessibility review.
 
 ### Phase 4 — Presentation package
 
-- [ ] Add concept chooser and guided review notes.
-- [ ] Add side-by-side problem/solution callouts.
+- [x] Add concept chooser and guided review notes.
+- [x] Add side-by-side problem/solution callouts.
 - [ ] Add architecture and migration diagrams only where they clarify decisions.
-- [ ] Add QR code for phone review.
-- [ ] Publish the GitHub Pages link.
+- [x] Add QR code for phone review.
+- [x] Publish the GitHub Pages link.
 - [ ] Prepare a short pitch covering problems, solution, roadmap, cost options, and access needed.
 
 ### Phase 5 — Post-demo technical discovery
@@ -672,10 +672,10 @@
 
 ## 22. Open decisions and fill-in fields
 
-- [ ] Final demo repository name: ____________________
-- [ ] GitHub owner/organization: ____________________
+- [x] Final demo repository name: `apfae_demo`
+- [x] GitHub owner/organization: TheeGreenGenie
 - [x] Public or private repository: **public** (owner, 2026-12-12). The site is shared internally by link only and marked `noindex`; it is reachable by anyone who has the URL.
-- [ ] GitHub Pages URL: ____________________
+- [x] GitHub Pages URL: https://theegreengenie.github.io/apfae_demo/
 - [ ] Approved navigation date: ____________________
 - [ ] Approved logo/brand package received: ____________________
 - [ ] Canonical contact owner: ____________________

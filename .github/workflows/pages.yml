@@ -32,6 +32,13 @@ jobs:
         env:
           # Project pages live at /<repo-name>/. Leave empty if using a custom domain or a <user>.github.io repo.
           PAGES_BASE_PATH: /${{ github.event.repository.name }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - name: Check internal links
+        run: node scripts/check-links.mjs out ${{ github.event.repository.name }}
+      - name: Browser smoke test (errors, overflow, accessibility)
+        run: node scripts/smoke.mjs out ${{ github.event.repository.name }}
+        env:
+          BROWSER_CHANNEL: chrome
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out

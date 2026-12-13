@@ -6,10 +6,12 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build && node scripts/flatten-rsc-segments.mjs out",
-    "build:pages": "cross-env PAGES_BASE_PATH=/apfae_demo next build && node scripts/flatten-rsc-segments.mjs out",
+    "build:pages": "cross-env PAGES_BASE_PATH=/apfae_demo SITE_URL=https://theegreengenie.github.io/apfae_demo/ next build && node scripts/flatten-rsc-segments.mjs out",
     "typecheck": "next typegen && tsc --noEmit",
     "lint": "eslint .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "check:links": "node scripts/check-links.mjs out apfae_demo",
+    "test:smoke": "node scripts/smoke.mjs out apfae_demo"
   },
   "dependencies": {
     "next": "16.5.1",
@@ -18,11 +20,15 @@
   },
   "devDependencies": {
     "@types/node": "26.6.12",
+    "@types/qrcode": "1.5.6",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
+    "axe-core": "4.10.2",
     "cross-env": "10.1.0",
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.1",
+    "playwright-core": "1.49.1",
+    "qrcode": "1.5.4",
     "typescript": "6.0.3",
     "vitest": "3.2.7"
   }

@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
     NEXT_PUBLIC_BUILD_TIME: process.env.AFROPLUS_BUILD_TIME,
+    // Public URL of the deployed demo (for QR codes); empty for local builds.
+    NEXT_PUBLIC_SITE_URL: process.env.SITE_URL ?? "",
   },
 };
 

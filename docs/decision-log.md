@@ -14,3 +14,9 @@
 | 2026-12-12 | Pages basePath derived from repository name in CI | Repository name is not decided yet. | Implemented |
 | — | Navigation structure | Requires the owner workshop (plan §7). | **Open** |
 | — | Repository name / owner | Plan §22. Visibility decided: public. | **Open** |
+| 2026-12-13 | Demo clock (`?at=` or selector) instead of fixture-only dates | Reviewers can see before/live/after on real data without changing anything. | Implemented |
+| 2026-12-13 | Website Revamp reuses Evolution's content system with a new skin | One copy of migrated content; revamp effort goes into home, events, archive and art direction. | Implemented |
+| 2026-12-13 | Attendee "moments" photos not copied into the repo | They are private individuals' uploads; the repo is public. | Implemented |
+| 2026-12-13 | Date strings built from Intl parts, not whole-string Intl output | Node and browser ICU differ (spacing, narrow no-break spaces), which broke hydration. | Implemented |
+| 2026-12-13 | Post-build flattening of Next 16 segment prefetch files | Static export writes nested folders the client requests as flat names; avoids 404s on Pages. | Implemented; remove when Next fixes it |
+| 2026-12-13 | CI gates: typecheck, lint, unit tests, link check, browser smoke + axe | Catch broken links, overflow and accessibility regressions before deploy. | Implemented |

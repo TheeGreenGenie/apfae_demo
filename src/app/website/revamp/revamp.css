@@ -135,7 +135,7 @@
 .a2m h1 { display: grid; margin: .5rem 0; font-size: clamp(3.2rem, 1.5rem + 8vw, 7.5rem); line-height: .85; text-transform: uppercase; color: #fff; -webkit-text-stroke: 3px #120417; paint-order: stroke fill; text-shadow: 6px 6px 0 #120417; }
 .a2m-ii { font-size: 1em; color: transparent; background: linear-gradient(180deg, var(--a2m-teal), var(--a2m-pink)); -webkit-background-clip: text; background-clip: text; -webkit-text-stroke: 3px #120417; }
 .a2m-dates { font-size: 1.3rem; font-weight: 800; color: #fff; }
-.a2m-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .6rem 1.4rem; border-radius: 12px; background: var(--a2m-pink); color: #fff !important; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; box-shadow: 4px 4px 0 #120417; }
+.a2m-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .6rem 1.4rem; border-radius: 12px; background: #c8005f; color: #fff !important; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; box-shadow: 4px 4px 0 #120417; }
 .a2m-cta:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #120417; }
 .a2m-route { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; max-width: 900px; margin: 0 auto; padding: 2rem var(--gutter); }
 .a2m-stop { display: grid; text-align: center; }
