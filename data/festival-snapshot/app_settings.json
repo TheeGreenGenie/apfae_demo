@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1c0f0c33-becb-4043-853d-66aac02e9c06",
+    "festival_name": "Afro Plus Fest",
+    "festival_day": "Day 1",
+    "ticket_url": null,
+    "livestream_url": null,
+    "livestream_live": false,
+    "atmos_override": "auto",
+    "weather_override": null,
+    "weather_temp_f": null,
+    "weather_label": null,
+    "ops_message": null,
+    "show_sponsor_banner": true,
+    "created_at": "2026-05-19T04:26:17.478881+00:00",
+    "updated_at": "2026-06-16T14:51:32.524212+00:00",
+    "official_posts_only": false,
+    "active_event_id": "44444444-4444-4444-4444-444444444444",
+    "attendee_refresh_seconds": 60
+  }
+]

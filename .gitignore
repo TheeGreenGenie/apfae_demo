@@ -7,3 +7,6 @@ next-env.d.ts
 .env.*
 !.env.example
 .DS_Store
+
+# Private: never publish (security findings about the live festival app)
+docs/private/

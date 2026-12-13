@@ -65,29 +65,68 @@ export function getDisplayState(
       break;
   }
 
+  const sales = describeSales(event, now);
+  const isOver = phase === "ended" || event.visibility === "archived";
+
   let badge: string;
   if (event.override === "cancelled") badge = "Cancelled";
   else if (event.override === "postponed") badge = "Postponed";
-  else if (phase === "ended" || event.visibility === "archived") badge = "Past event";
+  else if (isOver) badge = "Past event";
   else if (phase === "live") badge = "Happening now";
-  else if (!event.schedule) badge = "Coming soon";
-  else if (event.sales === "sold-out") badge = "Sold out";
-  else if (event.sales === "on-sale") badge = "On sale";
-  else if (event.sales === "closed") badge = "Sales closed";
-  else badge = "Upcoming";
+  else badge = sales.badge ?? (event.schedule ? "Upcoming" : "Coming soon");
 
-  const url = event.tickets?.url;
-  const canSell =
-    url !== undefined &&
-    event.override === "none" &&
-    phase !== "ended" &&
-    listing !== "past" &&
-    (event.sales === "on-sale" || event.sales === "external-only");
-  const ticketCta = canSell
-    ? { label: event.sales === "external-only" ? "Ticket info" : "Get tickets", url }
-    : null;
+  const canAct = event.override === "none" && !isOver && listing !== "past";
+  const ticketCta = canAct ? sales.cta : null;
 
   return { phase, listing, badge, ticketCta };
+}
+
+type Cta = { label: string; url: string } | null;
+
+/**
+ * Sales badge + action, independent of time phase. Batch detail, when present, wins over the
+ * coarse `sales` field so "Batch 1 sold out · Batch 2 coming soon" is distinct from a final "Sold out".
+ */
+export function describeSales(event: AfroEvent, now: Date): { badge?: string; cta: Cta } {
+  const t = event.tickets;
+  const buy: Cta = t?.url ? { label: "Get tickets", url: t.url } : null;
+  const notify: Cta = t?.signupUrl ? { label: t.signupLabel ?? "Notify me", url: t.signupUrl } : null;
+
+  const batches = t?.batches;
+  if (batches && batches.length > 0) {
+    const onSale = batches.find((b) => b.state === "on-sale");
+    if (onSale) return { badge: `On sale · ${onSale.name}`, cta: buy };
+    const next = batches.find((b) => b.state === "upcoming");
+    const lastSold = [...batches].reverse().find((b) => b.state === "sold-out");
+    if (next) {
+      const release =
+        next.releaseAt && parseInstant(next.releaseAt) > now.getTime()
+          ? `releases ${formatInstant(next.releaseAt, event.timeZone)}`
+          : "coming soon";
+      const prefix = lastSold ? `${lastSold.name} sold out · ` : "";
+      return { badge: `${prefix}${next.name} ${release}`, cta: notify };
+    }
+    return { badge: "Sold out", cta: null };
+  }
+
+  switch (event.sales) {
+    case "on-sale":
+      return { badge: "On sale", cta: buy };
+    case "external-only":
+      return { cta: t?.url ? { label: "Ticket info", url: t.url } : null };
+    case "sold-out":
+      return { badge: "Sold out", cta: null };
+    case "closed":
+      return { badge: "Sales closed", cta: null };
+    case "not-yet":
+      return { cta: notify };
+  }
+}
+
+function formatInstant(iso: string, timeZone: string, locale = "en-US"): string {
+  return new Intl.DateTimeFormat(locale, {
+    timeZone, weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short",
+  }).format(parseInstant(iso));
 }
 
 /** Upcoming/live first by start (TBA last), then past events newest first. */
@@ -107,7 +146,13 @@ export function sortEvents(
 
 /** Format a schedule in the event's own timezone, with the zone shown explicitly. */
 export function formatEventDate(event: AfroEvent, locale = "en-US"): string {
+  if (event.dateLabel) return event.dateLabel;
   if (!event.schedule) return "Dates to be announced";
+  if (event.allDay) {
+    const d = new Intl.DateTimeFormat(locale, { timeZone: event.timeZone, month: "long", day: "numeric", year: "numeric" });
+    // End instants for all-day spans are exclusive-ish (e.g. 23:59 or next-day 04:59); subtract 1 ms to stay on the last day.
+    return d.formatRange(parseInstant(event.schedule.start), parseInstant(event.schedule.end) - 1);
+  }
   const fmt = new Intl.DateTimeFormat(locale, {
     timeZone: event.timeZone,
     weekday: "short",

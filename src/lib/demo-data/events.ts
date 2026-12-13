@@ -1,56 +1,47 @@
 import type { AfroEvent } from "@/lib/content-model/types";
+import { snapshotEvents } from "./festival-snapshot";
+import { applyOverrides } from "./overrides";
+
+/** Real event records from the festival app's public data snapshot, with owner corrections applied. */
+export const demoEvents: AfroEvent[] = applyOverrides(snapshotEvents);
 
 /**
- * Demo-safe fixtures. Nothing here is a confirmed official announcement:
- * every record carries `dataStatus` and the UI must label non-confirmed data.
- * Do not invent performers, venues, or prices. Leave them out until the team supplies them.
+ * Hypothetical ticket states for demonstrating how batches and sell-outs display.
+ * These are NOT real sales figures. They always render under a "ticket-state examples" label.
  */
-export const demoEvents: AfroEvent[] = [
+const scenarioBase: Omit<AfroEvent, "id" | "slug" | "title" | "tickets" | "sales"> = {
+  summary: "Hypothetical ticket state for demonstration.",
+  timeZone: "America/New_York",
+  schedule: { start: "2027-09-03T16:00:00-04:00", end: "2027-09-07T00:00:00-04:00" },
+  allDay: true,
+  visibility: "published",
+  override: "none",
+  dataStatus: "concept",
+};
+const posh = "https://posh.vip/";
+
+export const ticketScenarios: AfroEvent[] = [
   {
-    id: "evt-accra-ii-miami-2027",
-    slug: "accra-ii-miami",
-    title: "Accra II Miami",
-    series: "Accra II Miami",
-    summary:
-      "A multi-event weekend linking Accra and Miami nightlife. Concept treatment; naming, lineup, and venues pending organizer confirmation.",
-    timeZone: "America/New_York",
-    schedule: { start: "2027-03-04T20:00:00-05:00", end: "2027-03-08T04:00:00-05:00" },
-    venue: { name: "Venue to be confirmed", city: "Miami, FL" },
-    visibility: "preview",
-    override: "none",
-    sales: "on-sale",
-    tickets: { provider: "posh", url: "https://posh.vip/e/acctomia" },
-    dataStatus: "concept",
-    reviewNote:
-      "March 4–7 dates and the Posh link come from the planning brief; the Posh page could not be machine-verified. Confirm the umbrella name (Accra II Miami vs Accra to Miami) and sub-events (The Highlife Party, Last Night in Accra).",
+    ...scenarioBase, id: "scn-batch-on-sale", slug: "scn-batch-on-sale", title: "Batch on sale", sales: "on-sale",
+    tickets: { provider: "posh", url: posh, batches: [
+      { name: "Early Bird", state: "sold-out" }, { name: "Batch 1", state: "on-sale" }, { name: "Batch 2", state: "upcoming" },
+    ] },
   },
   {
-    id: "evt-afroplus-fest-2027",
-    slug: "afro-plus-fest-2027",
-    title: "Afro Plus Fest 2027",
-    shortTitle: "Fest 2027",
-    series: "Afro Plus Fest",
-    summary: "The next Afro Plus Fest. Dates, lineup, and tickets will be announced by the Afro Plus team.",
-    timeZone: "America/New_York",
-    schedule: null,
-    visibility: "published",
-    override: "none",
-    sales: "not-yet",
-    dataStatus: "concept",
-    reviewNote: "Replaces the stale festival ticket CTA until approved ticket data exists.",
+    ...scenarioBase, id: "scn-between-batches", slug: "scn-between-batches", title: "Between batches", sales: "sold-out",
+    tickets: { provider: "posh", url: posh, signupUrl: "https://laylo.com/theafroplus", signupLabel: "Notify me", batches: [
+      { name: "Early Bird", state: "sold-out" }, { name: "Batch 1", state: "sold-out" },
+      { name: "Batch 2", state: "upcoming", releaseAt: "2027-06-05T12:00:00-04:00" },
+    ] },
   },
   {
-    id: "evt-afroplus-fest-2026",
-    slug: "afro-plus-fest-2026",
-    title: "Afro Plus Fest 2026",
-    series: "Afro Plus Fest",
-    summary: "Archive record. Recap media and confirmed dates to be supplied by the team.",
-    timeZone: "America/New_York",
-    schedule: null,
-    visibility: "archived",
-    override: "none",
-    sales: "closed",
-    dataStatus: "placeholder",
-    reviewNote: "Dates intentionally omitted until confirmed; do not guess.",
+    ...scenarioBase, id: "scn-fully-sold-out", slug: "scn-fully-sold-out", title: "Fully sold out", sales: "sold-out",
+    tickets: { provider: "posh", url: posh, batches: [
+      { name: "Early Bird", state: "sold-out" }, { name: "Batch 1", state: "sold-out" }, { name: "Final Batch", state: "sold-out" },
+    ] },
+  },
+  {
+    ...scenarioBase, id: "scn-sold-out-simple", slug: "scn-sold-out-simple", title: "Sold out (no batch detail)", sales: "sold-out",
+    tickets: { provider: "posh", url: posh },
   },
 ];

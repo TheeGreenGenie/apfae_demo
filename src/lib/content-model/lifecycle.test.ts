@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { formatEventDate, getDisplayState, getTimePhase, parseInstant, sortEvents } from "./lifecycle";
 import type { AfroEvent } from "./types";
-import { demoEvents } from "@/lib/demo-data/events";
+import { demoEvents, ticketScenarios } from "@/lib/demo-data/events";
 
 const base: AfroEvent = {
   id: "t1",
@@ -83,18 +83,100 @@ describe("getDisplayState", () => {
   });
 });
 
-describe("sortEvents and formatting", () => {
-  it("lists current by start with TBA last, then past", () => {
-    const now = at("2027-01-01T00:00:00Z");
-    const ids = sortEvents(demoEvents, now).map((x) => x.event.id);
-    // Accra is `preview`, so hidden without includeDrafts.
-    expect(ids).toEqual(["evt-afroplus-fest-2027", "evt-afroplus-fest-2026"]);
+describe("ticket batches", () => {
+  const before = at("2027-02-01T00:00:00Z");
+  const withBatches = (batches: NonNullable<AfroEvent["tickets"]>["batches"], extra = {}) =>
+    ev({ tickets: { provider: "posh", url: "https://example.com/t", signupUrl: "https://example.com/n", batches, ...extra } });
+
+  it("shows the batch currently on sale", () => {
+    const s = getDisplayState(withBatches([{ name: "Early Bird", state: "sold-out" }, { name: "Batch 1", state: "on-sale" }]), before);
+    expect(s.badge).toBe("On sale · Batch 1");
+    expect(s.ticketCta?.label).toBe("Get tickets");
   });
+  it("between batches: names the sold-out batch, the next release, and offers notify instead of buy", () => {
+    const s = getDisplayState(withBatches([
+      { name: "Batch 1", state: "sold-out" },
+      { name: "Batch 2", state: "upcoming", releaseAt: "2027-02-05T12:00:00-05:00" },
+    ]), before);
+    expect(s.badge).toMatch(/^Batch 1 sold out · Batch 2 releases Fri, Feb 5.*12:00.*PM EST$/);
+    expect(s.ticketCta?.label).toBe("Notify me");
+  });
+  it("a release time already in the past reads 'coming soon' rather than a stale date", () => {
+    const s = getDisplayState(withBatches([{ name: "Batch 1", state: "sold-out" }, { name: "Batch 2", state: "upcoming", releaseAt: "2027-01-01T00:00:00Z" }]), before);
+    expect(s.badge).toBe("Batch 1 sold out · Batch 2 coming soon");
+  });
+  it("uses whatever batch names the team sets", () => {
+    const s = getDisplayState(withBatches([
+      { name: "Tier 1 – Early Access", state: "sold-out" },
+      { name: "GA Final Release", state: "upcoming" },
+    ]), before);
+    expect(s.badge).toBe("Tier 1 – Early Access sold out · GA Final Release coming soon");
+    const live = getDisplayState(withBatches([{ name: "VIP Table Drop", state: "on-sale" }]), before);
+    expect(live.badge).toBe("On sale · VIP Table Drop");
+  });
+  it("all batches sold out is a final Sold out with no action", () => {
+    const s = getDisplayState(withBatches([{ name: "Batch 1", state: "sold-out" }, { name: "Batch 2", state: "sold-out" }]), before);
+    expect(s).toMatchObject({ badge: "Sold out", ticketCta: null });
+  });
+  it("live events keep the Happening now badge but still sell if a batch is on sale", () => {
+    const s = getDisplayState(withBatches([{ name: "Door", state: "on-sale" }]), at("2027-03-05T03:00:00Z"));
+    expect(s).toMatchObject({ badge: "Happening now", ticketCta: { label: "Get tickets" } });
+  });
+  it("ended events never offer buy or notify", () => {
+    const s = getDisplayState(withBatches([{ name: "Batch 2", state: "upcoming" }]), at("2027-04-01T00:00:00Z"));
+    expect(s.ticketCta).toBeNull();
+  });
+  it("demo scenarios render their intended states", () => {
+    const now = at("2027-01-01T00:00:00Z");
+    expect(ticketScenarios.map((e) => getDisplayState(e, now).badge)).toEqual([
+      "On sale · Batch 1",
+      expect.stringMatching(/^Batch 1 sold out · Batch 2 releases /),
+      "Sold out",
+      "Sold out",
+    ]);
+  });
+});
+
+describe("festival snapshot adapter", () => {
+  const byTitle = (t: string) => demoEvents.find((e) => e.title === t)!;
+  const dec2026 = at("2026-12-12T12:00:00Z");
+
+  it("every snapshot record yields a valid phase", () => {
+    for (const e of demoEvents) expect(() => getTimePhase(e, new Date())).not.toThrow();
+  });
+  it("Fest 2026 is past despite the source still saying 'live'", () => {
+    const s = getDisplayState(byTitle("Afro Plus Fest 2026"), dec2026);
+    expect(s).toMatchObject({ phase: "ended", listing: "past", ticketCta: null });
+    expect(byTitle("Afro Plus Fest 2026").lineup!.length).toBeGreaterThan(20);
+  });
+  it("Fest 2027 is upcoming, provisional, and offers sign-up rather than tickets", () => {
+    const e = byTitle("Afro+ Fest 2027");
+    const s = getDisplayState(e, dec2026);
+    expect(e.dataStatus).toBe("provisional");
+    expect(formatEventDate(e)).toBe("September 3–6, 2027");
+    expect(s.ticketCta).toEqual({ label: "Sign Up for Updates", url: "https://laylo.com/theafroplus/pHeJ31" });
+  });
+  it("London 2028's year-long ordering span is not treated as a real schedule", () => {
+    const e = byTitle("Afro+ London 2028");
+    expect(e.schedule).toBeNull();
+    expect(getTimePhase(e, at("2028-06-01T00:00:00Z"))).toBe("upcoming");
+  });
+  it("Accra II Miami sells via Posh, keeping the Linktree only as secondary info", () => {
+    const e = byTitle("Accra II Miami: Ghana at 70");
+    expect(e.itinerary).toContain("Thursday: Ghana Independence Live Stream");
+    expect(getDisplayState(e, dec2026).ticketCta).toEqual({ label: "Get tickets", url: "https://posh.vip/e/acctomia?t=cb" });
+    expect(e.tickets?.infoUrl).toBe("https://accratotheworld.com");
+  });
+  it("sorts current events by start and past events newest first", () => {
+    const titles = sortEvents(demoEvents, dec2026).map((x) => x.event.title);
+    expect(titles.slice(0, 3)).toEqual(["Accra II Miami: Ghana at 70", "Afro+ Fest 2027", "Afro+ London 2028"]);
+    expect(titles.at(-1)).toBe("Afro Plus Fest 2026");
+  });
+});
+
+describe("formatting", () => {
   it("formats in the event timezone with zone label", () => {
     expect(formatEventDate(base)).toMatch(/Mar 4, 2027.*9:00.*PM.*EST/);
     expect(formatEventDate(ev({ schedule: null }))).toBe("Dates to be announced");
-  });
-  it("all demo fixtures have valid schedules", () => {
-    for (const e of demoEvents) expect(() => getTimePhase(e, new Date())).not.toThrow();
   });
 });

@@ -4,6 +4,7 @@
 > Prepared: December 12, 2026  
 > Scope: `theafroplus.com` and `theafroplusfest.app`  
 > Planning owner: Swipas International, in collaboration with the Afro Plus team
+> Audience: **internal only.** The demo is seen by Afro Plus members and leadership, is not a public release, and has no commercial use (owner direction, 2026-12-12).
 
 ## How to use this plan
 
@@ -30,7 +31,7 @@
 
 ### Four required demo experiences
 
-- [ ] `Website — Evolution`: a cleaner, more usable version of the current `.com` experience.
+- [ ] `Website — Evolution` (in progress: shell, nav, home, events, about, contact built; guide/FAQ/sponsor/vendor content still to migrate): a cleaner, more usable version of the current `.com` experience.
 - [ ] `Website — Revamp`: a new, immersive brand and events experience.
 - [ ] `App — Evolution`: a more complete and polished version of the current `.app` experience.
 - [ ] `App — Revamp`: a deeper multi-event product with discovery, live, and archive modes.
@@ -71,11 +72,14 @@
 
 - [x] ~~Use a TypeScript monorepo.~~ **Revised (review, 2026-12-12):** use a single TypeScript Next.js app. GitHub Pages serves one artifact per repository, so three separate apps would need nested `basePath`s plus a custom merge step for one shareable URL, which adds build risk without benefit for a demo. The four concepts live as route groups (`/website/evolution/`, `/website/revamp/`, `/app/evolution/`, `/app/revamp/`), and the proposed packages become folders under `src/lib/`. Split into a monorepo only if production work later needs separately deployed apps.
 - [x] Use Next.js with static export (`output: 'export'`) or document a switch to Vite if static-export constraints become counterproductive.
-- [ ] Set `images.unoptimized: true` (required for static export) and process images at build time instead.
-- [ ] Prevent a light/dark flash on load with an inline pre-hydration theme script.
+- [x] Set `images.unoptimized: true` (required for static export) and process images at build time instead.
+  - **Official release:** build-time image processing is a demo shortcut. Production must use a real image pipeline (on-demand resizing/CDN, responsive `srcset`, AVIF/WebP negotiation), chosen with the hosting decision (owner direction, 2026-12-12).
+- [x] Prevent a light/dark flash on load with an inline pre-hydration theme script. (A statically built page is generated before anyone's saved preference is known, so without this a visitor who chose dark mode would see a brief white flash before it switches. See `src/lib/theme-script.ts`.)
 - [ ] Scope any service worker/PWA manifest to the GitHub Pages `basePath`, not `/`.
 - [x] Avoid Next.js server actions, runtime route handlers, cookies, middleware, ISR, server redirects, and server-only image optimization in the GitHub Pages build.
-- [x] Perform demo data loading from local typed fixtures. **Do not call the live festival-app Supabase project from the demo** without the team's written permission, even with its public anon key. Instead, take a one-time, demo-safe snapshot into fixtures, so reviewers' traffic never touches production and the demo never breaks when that data changes.
+- [x] Perform demo data loading from local typed fixtures.
+- [x] **Snapshot the festival app's public content (approved by the owner, 2026-12-12).** `scripts/snapshot-festival-data.mjs` reads 23 public content tables (events, artists, map, parking, updates, branding, and similar) read-only into `data/festival-snapshot/`, removes staff account IDs, and never touches user, staff, admin, audit, submission, or analytics tables. The demo reads the snapshot, so reviewers' traffic never hits production. Re-run the script to refresh.
+- [ ] Fix, in the new application, the exposure issues found while snapshotting: see the private security notes (`docs/private/`, intentionally not committed; shared with the team directly).
 - [x] Configure `basePath` and asset paths for a GitHub project-page URL.
 - [x] Use trailing-slash-compatible routes so GitHub Pages resolves nested pages reliably.
 - [x] Add a generated `404.html` fallback appropriate to the chosen route strategy.
@@ -138,18 +142,21 @@
 
 ### Public/demo-safe collection
 
+> **Owner direction (2026-12-12):** the demo is internal-only and non-commercial, so any publicly findable Afro Plus material (including search results) is acceptable **for the demo**. The rights checks below apply before any public or production release. Provided assets are tracked in `docs/asset-register.md`.
+
 - [ ] Inventory official logos, submarks, colors, posters, banners, and approved social handles from both sites.
 - [ ] Inventory public event imagery from official Afro Plus accounts.
 - [ ] Inventory publicly available Accra II Miami/Chaleboyz promotional material.
 - [ ] Record the source URL, owner, event, date, resolution, and intended use for every asset.
 - [ ] Prefer official press kits, team-provided originals, and licensed artist photography over search-engine thumbnails.
-- [ ] Use Google/Image Search for discovery only; do not treat an image as public domain merely because it is publicly visible.
-- [ ] Use low-risk placeholders where usage rights cannot be established.
-- [ ] Do not hotlink third-party images in the final demo.
+- [x] ~~Use Google/Image Search for discovery only.~~ Demo: publicly found assets are acceptable (internal use). **Before public release:** replace or clear every asset; being publicly visible does not make an image free to use.
+- [ ] Before public release: use team-supplied originals or placeholders where usage rights cannot be established.
+- [ ] Copy used images into the build rather than hotlinking (event artwork is currently hotlinked from the festival app).
 
 ### Assets to request from the team
 
-- [ ] Primary Afro Plus logo in SVG, AI, EPS, or transparent high-resolution PNG.
+- [ ] Primary Afro Plus logo in SVG, AI, EPS, or transparent high-resolution PNG. (Demo uses a cleaned-up JPEG; see `docs/asset-register.md`.)
+- [x] Brand colours (owner, 2026-12-12): **purple, gold and blue** as on the flyers, with supporting colours and gradients for character. Sampled values are in `src/app/globals.css` (`--ap-*` and `--grad-*` tokens): purple `#8212BD`, night `#250D3E`, gold `#F4D90A`, blue `#2A8EE6`, sky `#55B8DC`, and logo plum `#740868` as a supporting colour.
 - [ ] Festival and sub-brand marks.
 - [ ] Brand guide, approved colors, typography, and spacing rules, if available.
 - [ ] Original 2023–2026 event galleries and recap videos.
@@ -183,6 +190,7 @@
 - [ ] Include poster, desktop banner, mobile banner, gallery, video, and optional pattern/theme assets.
 - [ ] Include performers, hosts, DJs, stages, set times, and ordering.
 - [ ] Include ticket provider, ticket URL, display price, sale state, and table/reservation URL.
+- [x] Support **ticket batches** (Early Bird, Batch 1, Batch 2…), because Afro Plus releases tickets in batches. The display distinguishes `On sale · Batch 1`, `Batch 1 sold out · Batch 2 releases <date>` (with a Notify-me action), and a final `Sold out`. A plain `sold-out` sales state remains for events without batch detail. Batch names are free text set per event (e.g. "Tier 1 – Early Access", "VIP Table Drop"). In production, batch state should come from Posh.
 - [ ] Include Posh event ID and an optional public attendance/RSVP count.
 - [ ] Include sponsors, collaborators, related events, and contact information.
 - [ ] Include SEO title, description, sharing image, canonical URL, and structured-data fields.
@@ -265,35 +273,23 @@
 
 > This is a discussion draft, not an approved final menu.
 
-### Proposed `.com` desktop/mobile navigation
+### Proposed `.com` desktop/mobile navigation (revision 2, 2026-12-12)
 
-- [ ] **Home**
-- [ ] **Events**
-  - [ ] Upcoming Events
-  - [ ] Event Calendar
-  - [ ] Past Events / History
-  - [ ] Afro Plus Fest
-- [ ] **Experience Afro Plus**
-  - [ ] About
-  - [ ] Pillars of Afro Plus
-  - [ ] Community
-  - [ ] Galleries / Recaps
-- [ ] **Festival Guide**
-  - [ ] Essential Information
-  - [ ] Schedule and Lineup
-  - [ ] Travel, Hotels, and Parking
-  - [ ] Accessibility
-  - [ ] Health, Safety, and Wellness
-  - [ ] Amenities and Services
-  - [ ] Wristbands
-  - [ ] FAQ
-- [ ] **Get Involved**
-  - [ ] Sponsors and Partners
-  - [ ] Vendors
-  - [ ] Join the Team
-  - [ ] Media / Press
-- [ ] **Contact**
-- [ ] Contextual primary CTA: `View Event`, `Get Tickets`, `Open Festival App`, or `2027 Coming Soon`.
+> Built in Website Evolution from one config (`src/lib/navigation.ts`), so desktop, mobile, and footer cannot drift apart.
+> Principles from the owner: Afro+ Fest is permanent, so it can't sit under Events, and sponsors and vendors are year-round needs, so they can't be buried in a dropdown.
+
+- [x] **Afro+ Fest ▾** (first item; mega-menu)
+  - Afro+ Fest 2027: Overview · Lineup · Tickets & updates · Festival app
+  - Festival guide: Essentials & hours · Travel, hotels & parking · Accessibility · Health & safety · Amenities & lockers · FAQ
+  - Past festivals: Fest history 2023–2026
+- [x] **Events ▾**: Upcoming events · featured series (currently Accra II Miami) · Event history (Lagos Island, Afro+Piano, Houston…)
+- [x] **Sponsors** (direct link, no dropdown)
+- [x] **Vendors** (direct link, no dropdown)
+- [x] **About ▾**: Our story · The 4 pillars · Gallery & recaps · Join the team · Press & media · Contact
+- [x] Contextual CTA button, driven by Fest's real sales state: `Fest 2027 updates` (Laylo) now; becomes `Fest 2027 tickets` when sales open; hidden if neither applies.
+- [x] Home page gives Sponsors and Vendors a dedicated split band directly under upcoming events.
+- [x] Footer repeats the full sitemap, plus email, mailing list, and verified socials.
+- [ ] Team sign-off.
 
 ### Proposed `.app` navigation
 
@@ -317,26 +313,26 @@
 
 ## 8. Website — Evolution demo
 
-- [ ] Preserve recognizable Afro Plus layout and visual identity.
-- [ ] Add a sticky/floating header with safe content offset.
-- [ ] Make desktop and mobile navigation expose the same information architecture.
-- [ ] Replace the cluttered hamburger menu with grouped, accessible accordions.
-- [ ] Add keyboard, Escape-key, focus-trap, and focus-return behavior.
-- [ ] Improve desktop max-widths, margins, gutters, and ultra-wide-screen behavior.
-- [ ] Replace excessive artist/event vertical lists with horizontal, snap-scrolling rails where appropriate.
-- [ ] Include visible previous/next controls on desktop; do not rely on swipe alone.
-- [ ] Avoid hard scroll locking for ordinary content.
+- [x] Preserve recognizable Afro Plus layout and visual identity.
+- [x] Add a sticky/floating header with safe content offset.
+- [x] Make desktop and mobile navigation expose the same information architecture.
+- [x] Replace the cluttered hamburger menu with grouped, accessible accordions.
+- [x] Add keyboard, Escape-key, focus-trap, and focus-return behavior.
+- [x] Improve desktop max-widths, margins, gutters, and ultra-wide-screen behavior.
+- [x] Replace excessive artist/event vertical lists with horizontal, snap-scrolling rails where appropriate.
+- [x] Include visible previous/next controls on desktop; do not rely on swipe alone.
+- [x] Avoid hard scroll locking for ordinary content.
 - [ ] Use optional section snapping only where it improves a contained showcase and does not trap keyboard/touch users.
-- [ ] Add light/dark mode with system preference and a persistent user toggle.
-- [ ] Repair contact information and real social links.
-- [ ] Add desktop ticket/event CTAs where mobile currently has links.
-- [ ] Replace the footer credit with `Created by Swipas International`, subject to approval.
+- [x] Add light/dark mode with system preference and a persistent user toggle.
+- [x] Repair contact information and real social links.
+- [x] Add desktop ticket/event CTAs where mobile currently has links.
+- [x] Replace the footer credit with `Created by Swipas International`, subject to approval.
 - [ ] Consolidate festival guide and FAQ content without losing important answers.
-- [ ] Add a horizontally browsable festival-history album.
-- [ ] Add current/upcoming event cards with dates, location, status, and ticket state.
-- [ ] Add a meaningful empty state for periods with no active events.
-- [ ] Remove or clearly archive stale 2024–2026 sales calls to action.
-- [ ] Add an Afro Plus Fest 2027 coming-soon preview.
+- [x] Add a horizontally browsable festival-history album.
+- [x] Add current/upcoming event cards with dates, location, status, and ticket state.
+- [x] Add a meaningful empty state for periods with no active events.
+- [x] Remove or clearly archive stale 2024–2026 sales calls to action.
+- [x] Add an Afro Plus Fest 2027 coming-soon preview.
 
 ## 9. Website — Revamp demo
 
@@ -385,8 +381,9 @@
 - [ ] Use a GTA-inspired atmosphere without reproducing Rockstar trademarks, official logos, maps, characters, or copyrighted promotional art.
 - [ ] Build an original Miami/Accra visual language: mission-card framing, heat-map color, destination markers, nightlife neon, travel motifs, and original illustration.
 - [ ] Demonstrate the March 4–7 multi-event weekend structure.
-- [ ] Feature The Highlife Party, Accra to Miami, and Last Night in Accra where confirmed.
-- [ ] Include the known Posh event detail as a demo ticket destination.
+- [ ] Feature the itinerary from the festival app's data: Ghana Independence Live Stream, The Link Up, The Highlife Party, Yacht Brunch with Influencers, Ghana vs Nigeria with 233 Boys, Accra II Miami, SNC x Arusa Beats & Bikini, Last Night in Accra. Venues, times, prices, and tiers are still awaiting confirmation per the app's own notes.
+- [x] Ticket destination: `https://posh.vip/e/acctomia?t=cb` (owner confirmed, 2026-12-12). `accratotheworld.com` is a Linktree hub, kept only as a secondary info link. Note: the festival app itself links "Tickets & Details" to the Linktree, which is a fix to raise with the team. Corrections live in `src/lib/demo-data/overrides.ts`.
+- [x] Use the official title from the festival app, `Accra II Miami: Ghana at 70`, presented with Chale Boyz; key art is in `afro_plus_assets/`.
 - [ ] Confirm final naming: `Accra II Miami`, `Accra to Miami`, or different umbrella/event names.
 - [ ] Confirm real performers, venue details, posters, and organizer-approved copy before production.
 
@@ -445,8 +442,7 @@
 
 ## 12. Legacy route disposition draft
 
-> Final destinations require the navigation workshop and production-platform decision.
-> GitHub Pages cannot issue HTTP 301s, so the demo can only *illustrate* this map, for example as a reviewer table. Real permanent redirects need Wix's redirect manager or the eventual production host.
+> **Deferred (owner direction, 2026-12-12):** not part of the demo. Whether to keep both sites or consolidate them is a discussion for the Afro Plus team; redirect mechanics follow from that decision. This list is kept as a reference for that conversation.
 
 - [ ] `/about` → `/about`
 - [ ] `/the-4-pillars-of-afro` → `/about#pillars` or `/about/pillars`
@@ -483,7 +479,9 @@
 
 - [ ] Confirm canonical general, media, partnership, vendor, marketing, and support addresses.
 - [ ] Remove every placeholder email and Wix default social URL.
-- [ ] Confirm official Instagram, TikTok, X, LinkedIn, YouTube, Linktree, and Laylo destinations.
+- [x] Confirm official Instagram, TikTok, X, LinkedIn, YouTube, Linktree, and Laylo destinations. Owner: use the accounts listed on the live sites. Instagram, TikTok (`@theafroplus`), X and Laylo are verified (`src/lib/brand/socials.ts`).
+- [ ] LinkedIn: the .com link (`il.linkedin.com/theafroplus`) is broken; get the correct page from the team.
+- [ ] Current-site bugs to report: the .com mobile TikTok link is missing `@` (lands on TikTok's 404 page); the desktop footer links to Wix's own social accounts.
 - [ ] Confirm which Google Forms, Airtable forms, and Jotform flows remain active.
 - [ ] Show closed applications as closed rather than leaving stale forms active.
 - [ ] Add spam protection and consent language to eventual production forms.
@@ -551,7 +549,7 @@
 - [ ] Store only demo-safe data in the repository.
 - [ ] Use `.env.example` with fake values; never commit credentials.
 - [ ] Route privileged Posh, Supabase, Wix, email, or form operations through a trusted backend in production.
-- [ ] Review Supabase row-level security after repository access.
+- [ ] Review Supabase row-level security after repository access. Start with the findings in the private security notes (`docs/private/`, not committed).
 - [ ] Review admin-route authorization independently of whether navigation hides the route.
 - [ ] Inventory analytics, pixels, cookies, local storage, and notification data.
 - [ ] Add consent handling where legally or contractually necessary.
@@ -674,7 +672,7 @@
 
 - [ ] Final demo repository name: ____________________
 - [ ] GitHub owner/organization: ____________________
-- [ ] Public or private repository: ____________________ (note: GitHub Pages from a *private* repo requires a paid GitHub plan, and even then the deployed site is publicly reachable unless the org is on Enterprise Cloud with access control. Either way, treat everything in the build as public.)
+- [x] Public or private repository: **public** (owner, 2026-12-12). The site is shared internally by link only and marked `noindex`; it is reachable by anyone who has the URL.
 - [ ] GitHub Pages URL: ____________________
 - [ ] Approved navigation date: ____________________
 - [ ] Approved logo/brand package received: ____________________

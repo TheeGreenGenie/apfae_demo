@@ -1,27 +1,53 @@
-/* Foundation tokens. Brand values are placeholders until the official brand guide arrives. */
+/*
+ * Afro Plus brand tokens, sampled from the official festival flyers (2024, 2025) and logo.
+ * Core: purple, gold, blue. Supporting colours + gradients add character.
+ * Contrast rules: gold is a fill (with dark text), never text on white. Blue is for
+ * decoration/large display on light backgrounds; text links use purple (light) or gold (dark).
+ */
 :root {
+  /* Core palette */
+  --ap-purple: #8212bd;        /* electric festival purple */
+  --ap-purple-deep: #41257b;
+  --ap-night: #250d3e;         /* flyer background */
+  --ap-indigo: #241765;
+  --ap-gold: #f4d90a;          /* Afro+ Fest logotype */
+  --ap-gold-soft: #f9e054;
+  --ap-blue: #2a8ee6;          /* 2025 accents */
+  --ap-sky: #55b8dc;           /* 2024 headline blue */
+  /* Supporting */
+  --ap-plum: #740868;          /* Afro+ wordmark */
+  --ap-plum-dark: #46023f;
+  --ap-cream: #fdfcf4;
+  /* Gradients */
+  --grad-fest: linear-gradient(135deg, var(--ap-night) 0%, var(--ap-purple) 55%, var(--ap-blue) 100%);
+  --grad-night: linear-gradient(180deg, var(--ap-indigo) 0%, var(--ap-night) 100%);
+  --grad-gold: linear-gradient(90deg, var(--ap-gold) 0%, var(--ap-gold-soft) 100%);
+  --grad-wordmark: linear-gradient(90deg, var(--ap-plum-dark), var(--ap-plum) 45%, var(--ap-purple));
+
+  /* Semantic tokens (light) */
   --bg: #ffffff;
-  --fg: #16121c;
-  --muted: #5d566a;
-  --accent: #6b2fd6; /* placeholder purple, nods to the current festival app */
-  --surface: #f5f2fa;
-  --border: #ddd6e8;
-  --warn-bg: #fff3cd;
+  --fg: #1c1230;
+  --muted: #5b5470;
+  --accent: var(--ap-purple);
+  --on-accent: #ffffff;
+  --surface: #f6f2fb;
+  --border: #e0d7ee;
+  --warn-bg: #fff6c2;
   --warn-fg: #5c4400;
-  --focus: #6b2fd6;
-  --radius: 12px;
+  --focus: var(--ap-blue);
+  --radius: 14px;
   --gutter: clamp(16px, 4vw, 48px);
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0e0b12; --fg: #f2eef8; --muted: #b0a8c0; --accent: #b794ff;
-    --surface: #1a1522; --border: #2f2840; --warn-bg: #3d3000; --warn-fg: #ffe08a; --focus: #b794ff;
+    --bg: #160827; --fg: #f4effa; --muted: #bcb2cf; --accent: var(--ap-gold); --on-accent: var(--ap-night);
+    --surface: #221237; --border: #3a2656; --warn-bg: #3d3000; --warn-fg: #ffe08a; --focus: var(--ap-sky);
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0e0b12; --fg: #f2eef8; --muted: #b0a8c0; --accent: #b794ff;
-  --surface: #1a1522; --border: #2f2840; --warn-bg: #3d3000; --warn-fg: #ffe08a; --focus: #b794ff;
+  --bg: #160827; --fg: #f4effa; --muted: #bcb2cf; --accent: var(--ap-gold); --on-accent: var(--ap-night);
+  --surface: #221237; --border: #3a2656; --warn-bg: #3d3000; --warn-fg: #ffe08a; --focus: var(--ap-sky);
 }
 
 * { box-sizing: border-box; }

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { themeInitScript } from "@/lib/theme-script";
 
 export const metadata: Metadata = {
   title: { default: "Afro Plus Concept Demo", template: "%s · Afro Plus Concept Demo" },
@@ -14,25 +15,22 @@ export const viewport: Viewport = {
   viewportFit: "cover",
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#0e0b12" },
+    { media: "(prefers-color-scheme: dark)", color: "#160827" },
   ],
 };
 
-const buildTime = process.env.NEXT_PUBLIC_BUILD_TIME ?? "";
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <div className="banner" role="note">
-          Concept demonstration. Not the official Afro Plus site. Event data is demo data and may be unconfirmed.
+          Concept demonstration for internal Afro Plus review. Not the official site.
         </div>
         <div id="main">{children}</div>
-        <footer className="container footer">
-          <p>Created by Swipas International <span className="muted">(credit wording pending approval)</span></p>
-          {buildTime && <p className="muted">Build {buildTime.slice(0, 16).replace("T", " ")} UTC · demo data</p>}
-        </footer>
       </body>
     </html>
   );

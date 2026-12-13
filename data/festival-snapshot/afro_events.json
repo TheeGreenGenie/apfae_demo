@@ -1,0 +1,365 @@
+[
+  {
+    "id": "e01f64db-bf74-4c39-b58d-e0fda9c76dff",
+    "slug": "afro-plus-fest-2027",
+    "title": "Afro+ Fest 2027",
+    "subtitle": null,
+    "starts_at": "2027-09-03T04:00:00+00:00",
+    "ends_at": "2027-09-07T03:59:00+00:00",
+    "timezone": "America/New_York",
+    "venue": "Washington, DC",
+    "address": null,
+    "description": "Be first to receive announcements and ticket information for Afro+ Fest 2027.",
+    "lineup": [],
+    "ticket_url": "https://laylo.com/theafroplus/pHeJ31",
+    "artwork_url": "/__l5e/assets-v1/2fc4fd60-897c-4461-9a4a-9e9cd9575448/afro-hub-dc-2027-2028.png",
+    "featured": true,
+    "status": "published",
+    "display_order": 20,
+    "created_at": "2026-10-06T11:52:44.721419+00:00",
+    "updated_at": "2026-10-06T19:55:53.795728+00:00",
+    "category": "Festival",
+    "presented_with": null,
+    "ticket_label": "Sign Up for Updates",
+    "date_label": "September 3–6, 2027",
+    "times_pending": true,
+    "schedule_artwork_url": null,
+    "itinerary": [],
+    "home_feature": {
+      "enabled": true,
+      "eyebrow": "WASHINGTON, DC",
+      "heading": "Afro+ Fest 2027",
+      "supporting": "Be first to receive announcements and ticket information.",
+      "button_label": "Sign Up for Updates"
+    },
+    "internal_notes": "Mirrors the dc-returns Hub destination. Times/venue awaiting confirmation."
+  },
+  {
+    "id": "a1f90097-855b-4c36-b12a-a78b740a765c",
+    "slug": "afro-plus-london-2028",
+    "title": "Afro+ London 2028",
+    "subtitle": null,
+    "starts_at": "2028-01-01T05:00:00+00:00",
+    "ends_at": "2028-12-31T23:59:00+00:00",
+    "timezone": "America/New_York",
+    "venue": "London, United Kingdom",
+    "address": null,
+    "description": "Afro+ Fest is making its London debut. Join the list for announcements, dates, travel information and early ticket access.",
+    "lineup": [],
+    "ticket_url": "https://laylo.com/theafroplus/mCbfup",
+    "artwork_url": "/__l5e/assets-v1/9b7848ba-5afe-4171-a8a6-4fc4bb254245/afro-hub-london-2028.jpeg",
+    "featured": true,
+    "status": "published",
+    "display_order": 30,
+    "created_at": "2026-10-06T11:52:44.721419+00:00",
+    "updated_at": "2026-10-06T19:55:53.795728+00:00",
+    "category": "Festival",
+    "presented_with": null,
+    "ticket_label": "Join the London List",
+    "date_label": "2028",
+    "times_pending": true,
+    "schedule_artwork_url": null,
+    "itinerary": [],
+    "home_feature": {
+      "enabled": true,
+      "eyebrow": "LONDON",
+      "heading": "Afro+ London 2028",
+      "supporting": "Join the list for announcements, dates, travel information and early ticket access.",
+      "button_label": "Join the London List"
+    },
+    "internal_notes": "Dates unannounced: start/end span all of 2028 for ordering only; public shows \"2028\"."
+  },
+  {
+    "id": "000afe1d-3a70-4aaf-92e8-a35bd1f8fd3e",
+    "slug": "lagos-island",
+    "title": "Lagos Island",
+    "subtitle": "The Nigerian Independence Party",
+    "starts_at": "2026-10-03T02:00:00+00:00",
+    "ends_at": "2026-10-03T07:00:00+00:00",
+    "timezone": "America/New_York",
+    "venue": "AI Warehouse DC",
+    "address": "530 Penn St NE, Washington, DC 20002",
+    "description": "DC, we’re bringing Lagos straight to the city. Food, music, live band, activations and vendors.",
+    "lineup": [
+      "Legendary Mike",
+      "ESE",
+      "Q Mike",
+      "EJ",
+      "PSMOOV",
+      "Next Level Band",
+      "MC OSE"
+    ],
+    "ticket_url": "https://posh.vip/e/this-is-lagos-plus-a-independence-celebration-live-band-vendors-food-music",
+    "artwork_url": "/__l5e/assets-v1/041a94b0-58b4-4784-ae3b-b74b0b42adc6/lagos-island.jpg",
+    "featured": true,
+    "status": "published",
+    "display_order": 10,
+    "created_at": "2026-09-24T23:24:14.846491+00:00",
+    "updated_at": "2026-09-29T02:01:50.662921+00:00",
+    "category": null,
+    "presented_with": null,
+    "ticket_label": null,
+    "date_label": null,
+    "times_pending": false,
+    "schedule_artwork_url": null,
+    "itinerary": [],
+    "home_feature": {},
+    "internal_notes": null
+  },
+  {
+    "id": "5ea7d562-feb9-4a13-afda-95fa000bde0d",
+    "slug": "one-last-run",
+    "title": "Terminal B: A Naija Homecoming",
+    "subtitle": "A Naija Homecoming",
+    "starts_at": "2026-10-04T19:00:00+00:00",
+    "ends_at": "2026-10-05T01:00:00+00:00",
+    "timezone": "America/New_York",
+    "venue": "The Bullpen DC",
+    "address": "1201 Half Street SE, Washington, DC 20003",
+    "description": "Terminal B takes over The Bullpen DC one more time.",
+    "lineup": [
+      "30-04",
+      "Brymo",
+      "EJ",
+      "Ini Cash",
+      "Legendary Mike",
+      "Claude Di Martian",
+      "P Smoov",
+      "ThatManLegend"
+    ],
+    "ticket_url": "https://posh.vip/e/terminal-b-lagos-island-dc",
+    "artwork_url": "/__l5e/assets-v1/8cfd1849-2f5e-4545-bcb0-aa44d108178c/one-last-run.jpg",
+    "featured": true,
+    "status": "published",
+    "display_order": 20,
+    "created_at": "2026-09-24T23:24:14.846491+00:00",
+    "updated_at": "2026-10-02T00:50:33.247069+00:00",
+    "category": null,
+    "presented_with": null,
+    "ticket_label": null,
+    "date_label": null,
+    "times_pending": false,
+    "schedule_artwork_url": null,
+    "itinerary": [],
+    "home_feature": {},
+    "internal_notes": null
+  },
+  {
+    "id": "4e9f962a-57fd-4e6f-aa39-b2c42b673eed",
+    "slug": "accra-ii-miami-2027",
+    "title": "Accra II Miami: Ghana at 70",
+    "subtitle": null,
+    "starts_at": "2027-03-04T05:00:00+00:00",
+    "ends_at": "2027-03-08T04:59:00+00:00",
+    "timezone": "America/New_York",
+    "venue": "Miami, Florida",
+    "address": null,
+    "description": "Accra comes to Miami for a four-day Ghana Independence celebration bringing together music, culture, nightlife and experiences across Miami.",
+    "lineup": [],
+    "ticket_url": "https://accratotheworld.com",
+    "artwork_url": "/__l5e/assets-v1/bf68b1a4-58ef-4bc6-8de8-95045f598b4b/afroplus-accra-ii-miami-2027-cover.png",
+    "featured": true,
+    "status": "published",
+    "display_order": 10,
+    "created_at": "2026-10-06T11:52:44.721419+00:00",
+    "updated_at": "2026-10-06T19:55:53.795728+00:00",
+    "category": "Cultural Experience",
+    "presented_with": "Chale Boyz, Afro+ and Arusa",
+    "ticket_label": "Tickets & Details",
+    "date_label": "March 4–7, 2027",
+    "times_pending": true,
+    "schedule_artwork_url": "/__l5e/assets-v1/5f1f1fe9-4785-4152-bd17-f59b3cb99193/afroplus-accra-ii-miami-2027-schedule.png",
+    "itinerary": [
+      {
+        "day": "Thursday",
+        "title": "Ghana Independence Live Stream"
+      },
+      {
+        "day": "Thursday",
+        "title": "The Link Up"
+      },
+      {
+        "day": "Friday",
+        "title": "The Highlife Party, a dress-themed party"
+      },
+      {
+        "day": "Saturday",
+        "title": "Yacht Brunch with Influencers"
+      },
+      {
+        "day": "Saturday",
+        "title": "Ghana vs Nigeria with 233 Boys"
+      },
+      {
+        "day": "Saturday",
+        "title": "Accra II Miami"
+      },
+      {
+        "day": "Sunday",
+        "title": "SNC x Arusa, Beats & Bikini"
+      },
+      {
+        "day": "Sunday",
+        "title": "Last Night in Accra"
+      }
+    ],
+    "home_feature": {
+      "enabled": true,
+      "eyebrow": "COMING MARCH 2027",
+      "heading": "Accra II Miami",
+      "next_up": true,
+      "supporting": "Four days celebrating Ghana at 70 through music, culture, nightlife and experiences across Miami.",
+      "button_label": "Explore the Experience"
+    },
+    "internal_notes": "Awaiting confirmation: venues, times, prices, ticket tiers. Calendar uses all-day span Mar 4–7 ET."
+  },
+  {
+    "id": "18e4e1eb-24de-444f-a0b4-b239037fbde7",
+    "slug": "young-jonn-live-dc",
+    "title": "Young Jonn Live",
+    "subtitle": "An All Black Affair",
+    "starts_at": "2026-11-26T02:00:00+00:00",
+    "ends_at": "2026-11-26T08:00:00+00:00",
+    "timezone": "America/New_York",
+    "venue": "Berhta DC",
+    "address": "1237 W Street NE, Washington, DC 20018",
+    "description": "Young Jonn live in Washington, DC. Doors at 9:00 PM. 18+ admission. All-black attire required.",
+    "lineup": [
+      "Young Jonn",
+      "PSmoov",
+      "AY & WAZ",
+      "Simi Liadi",
+      "Bils",
+      "LIB",
+      "Claude Di Martian",
+      "DJ 30-04"
+    ],
+    "ticket_url": "https://theafroplus.com",
+    "artwork_url": "/__l5e/assets-v1/d50f9031-e46f-44e3-8667-01194579a0e8/young-jonn-all-black-affair.jpg",
+    "featured": false,
+    "status": "published",
+    "display_order": 10,
+    "created_at": "2026-11-25T15:47:10.276273+00:00",
+    "updated_at": "2026-11-25T19:15:25.951592+00:00",
+    "category": "concert",
+    "presented_with": null,
+    "ticket_label": "Get Tickets",
+    "date_label": null,
+    "times_pending": false,
+    "schedule_artwork_url": null,
+    "itinerary": [
+      {
+        "at": "2026-11-26T02:00:00Z",
+        "day": "9:00 PM",
+        "title": "Doors Open"
+      },
+      {
+        "at": "2026-11-26T02:00:00Z",
+        "day": "9:00 PM",
+        "title": "DJ 30-04"
+      },
+      {
+        "at": "2026-11-26T02:30:00Z",
+        "day": "9:30 PM",
+        "title": "Claude Di Martian"
+      },
+      {
+        "at": "2026-11-26T03:30:00Z",
+        "day": "10:30 PM",
+        "title": "LIB"
+      },
+      {
+        "at": "2026-11-26T03:45:00Z",
+        "day": "10:45 PM",
+        "title": "Bils"
+      },
+      {
+        "at": "2026-11-26T04:00:00Z",
+        "day": "11:00 PM",
+        "title": "Simi Liadi"
+      },
+      {
+        "at": "2026-11-26T04:15:00Z",
+        "day": "11:15 PM",
+        "title": "AY & WAZ"
+      },
+      {
+        "at": "2026-11-26T05:00:00Z",
+        "day": "12:00 AM",
+        "title": "Young Jonn"
+      },
+      {
+        "at": "2026-11-26T06:30:00Z",
+        "day": "1:30 AM",
+        "title": "PSmoov"
+      },
+      {
+        "at": "2026-11-26T08:00:00Z",
+        "day": "3:00 AM",
+        "title": "Event Ends"
+      },
+      {
+        "day": "Dress Code",
+        "kind": "info",
+        "title": "",
+        "bullets": [
+          "All-black attire is required.",
+          "Dress code will be strictly enforced at the entrance."
+        ]
+      },
+      {
+        "day": "Tickets & Entry",
+        "kind": "info",
+        "title": "",
+        "bullets": [
+          "Guests must be 18 or older.",
+          "Valid government-issued identification is required.",
+          "Have your ticket QR code ready upon arrival.",
+          "All guests are subject to security screening.",
+          "No re-entry after leaving the venue."
+        ]
+      },
+      {
+        "day": "VIP Tables",
+        "kind": "info",
+        "title": "",
+        "bullets": [
+          "Check in at the front entrance.",
+          "Have your table reservation ticket ready.",
+          "All table reservations must check in by 11:30 PM."
+        ]
+      },
+      {
+        "day": "Meet & Greet",
+        "kind": "info",
+        "title": "",
+        "bullets": [
+          "Check in at the front entrance.",
+          "Present your meet-and-greet ticket.",
+          "The meet-and-greet takes place after the show.",
+          "A separate meet-and-greet ticket is required."
+        ]
+      },
+      {
+        "day": "Food, Drinks & Marketplace",
+        "kind": "info",
+        "title": "",
+        "bullets": [
+          "Food is available for purchase.",
+          "Full-service bars are available.",
+          "Guests must be 21 or older to purchase or consume alcohol.",
+          "Explore the Afro+ Marketplace featuring vendors and shopping experiences."
+        ]
+      }
+    ],
+    "home_feature": {
+      "enabled": true,
+      "eyebrow": "TONIGHT IN DC",
+      "heading": "Young Jonn Live",
+      "next_up": true,
+      "supporting": "An All Black Affair",
+      "button_label": "Event Details & Set Times"
+    },
+    "internal_notes": null
+  }
+]

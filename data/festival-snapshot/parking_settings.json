@@ -1,0 +1,20 @@
+[
+  {
+    "event_id": "44444444-4444-4444-4444-444444444444",
+    "org_id": "33333333-3333-3333-3333-333333333333",
+    "purchase_url": "https://seatgeek.com/afro-plus-festival-tickets/parking/2026-09-04-2-pm/18237487",
+    "guidance_headline": "Official Northwest Stadium parking",
+    "guidance_body": "All festival parking uses the official Northwest Stadium lots. Buy your parking pass in advance through SeatGeek — passes are scanned at the lot entrance. Follow signage and staff direction from I-495 Exit 15A; lot assignments are enforced.",
+    "accessible_info": "Accessible parking is available in the designated ADA sections closest to the stadium gates. A valid state-issued disability placard or plate is required, along with a parking pass for that lot.",
+    "vip_info": "VIP and premium parking is sold separately and located in the reserved lots closest to the VIP entrance. VIP parking is not included with a VIP festival ticket unless stated on your order.",
+    "tailgating_policy": null,
+    "rideshare_info": "Rideshare drop-off and pickup does not require a parking pass. Rideshare details are on the Arrival page.",
+    "alert_active": false,
+    "alert_severity": "info",
+    "alert_message": null,
+    "alert_starts_at": null,
+    "alert_ends_at": null,
+    "created_at": "2026-08-03T15:21:58.775576+00:00",
+    "updated_at": "2026-09-01T14:03:51.804287+00:00"
+  }
+]

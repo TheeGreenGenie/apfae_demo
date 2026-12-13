@@ -1,0 +1,18 @@
+[
+  {
+    "id": "55555555-5555-5555-5555-555555555555",
+    "event_id": "44444444-4444-4444-4444-444444444444",
+    "org_id": "33333333-3333-3333-3333-333333333333",
+    "name": "RFK Festival Grounds",
+    "slug": "rfk-main",
+    "image_url": null,
+    "aspect_ratio": 1.4,
+    "theme": "dark",
+    "is_default": true,
+    "published": true,
+    "sort_order": 0,
+    "meta": {},
+    "created_at": "2026-06-13T22:11:09.95091+00:00",
+    "updated_at": "2026-06-13T22:11:09.95091+00:00"
+  }
+]

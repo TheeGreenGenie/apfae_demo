@@ -1,0 +1,255 @@
+[
+  {
+    "id": "48e9ded6-3a9c-4c93-89d5-dcb860d44a20",
+    "event_id": "44444444-4444-4444-4444-444444444444",
+    "org_id": "33333333-3333-3333-3333-333333333333",
+    "section_visibility": {
+      "explore": true,
+      "partners": true,
+      "headliners": true,
+      "my_festival": true,
+      "happening_now": true,
+      "afro_plus_week": true,
+      "festival_ready": true
+    },
+    "section_order": [
+      "hero",
+      "festival_ready",
+      "happening_now",
+      "headliners",
+      "festival_updates",
+      "explore",
+      "my_festival",
+      "afro_plus_week",
+      "partners"
+    ],
+    "featured_artist_ids": [
+      "de927255-0e3e-4db6-bcb0-2d8ab3e4fec6",
+      "10f64e35-75c6-4a2b-9dd9-8985b725c20d",
+      "bae940bc-c5af-4104-ada6-a51f21b14595"
+    ],
+    "featured_partner_ids": [],
+    "featured_update_id": "faec9e39-9145-4728-a526-db5802503b2f",
+    "festival_ready_copy": {
+      "parking": {
+        "lines": [
+          "Closest lots: Northwest Stadium Lots A–E, gates open 3 hrs before showtime.",
+          "Prepaid parking scans fastest at the Lot A and Lot D entrances.",
+          "Arrival tip: approach from Landover Rd — Brightseat backs up after 5 PM."
+        ],
+        "title": "Parking",
+        "value": "LOTS A–E"
+      },
+      "hydration": {
+        "lines": [
+          "Free water refill stations near Main Stage, Food Vendors and Marketplace.",
+          "Shaded cooling zones are open all day beside the medical tents.",
+          "Heat safety: one bottle per hour, take a shade break every set."
+        ],
+        "title": "Hydration",
+        "value": "REFILLS"
+      }
+    },
+    "explore_tiles": [
+      {
+        "id": "a1",
+        "icon": "star",
+        "tile": "fuchsia",
+        "focus": "main_stage",
+        "label": "Main Stage",
+        "layer": "stages",
+        "visible": true,
+        "description": "Where the headliners perform",
+        "destination_type": "map"
+      },
+      {
+        "id": "a2",
+        "icon": "food",
+        "tile": "emerald",
+        "focus": "food_village",
+        "label": "Food Vendors",
+        "visible": true,
+        "description": "20+ vendors · flavors from around the world",
+        "destination_type": "vendors"
+      },
+      {
+        "id": "a3",
+        "icon": "bag",
+        "tile": "gold",
+        "focus": "marketplace",
+        "label": "Marketplace",
+        "layer": "crowds",
+        "visible": true,
+        "description": "Official merch, art & festival finds",
+        "destination_type": "marketplace"
+      },
+      {
+        "id": "a6",
+        "icon": "sparkles",
+        "tile": "purple",
+        "focus": "sponsor",
+        "label": "Activations",
+        "layer": "crowds",
+        "visible": true,
+        "description": "Brand experiences, swag drops & charging",
+        "destination_type": "activations"
+      }
+    ],
+    "my_festival_tiles": [
+      {
+        "id": "t1",
+        "key": "my_plan",
+        "title": "MY PLAN",
+        "visible": true,
+        "description": "Your saved artists, schedule & favorites"
+      },
+      {
+        "id": "t2",
+        "key": "faq",
+        "title": "FAQ",
+        "visible": true,
+        "description": "Festival policies, guest services & answers"
+      }
+    ],
+    "afro_plus_week_config": {
+      "url": "https://linktr.ee/afroplusfest",
+      "title": "AFRO+ WEEK",
+      "enabled": true,
+      "subtitle": "Official Pre-Parties & After-Parties",
+      "cta_label": "SCHEDULE",
+      "image_url": null,
+      "publish_end": null,
+      "publish_start": null
+    },
+    "pre_event_message": {},
+    "live_event_message": {},
+    "post_event_message": {},
+    "published_snapshot": {
+      "explore_tiles": [
+        {
+          "id": "a1",
+          "icon": "star",
+          "tile": "fuchsia",
+          "focus": "main_stage",
+          "label": "Main Stage",
+          "layer": "stages",
+          "visible": true,
+          "description": "Where the headliners perform",
+          "destination_type": "map"
+        },
+        {
+          "id": "a2",
+          "icon": "food",
+          "tile": "emerald",
+          "focus": "food_village",
+          "label": "Food Vendors",
+          "visible": true,
+          "description": "20+ vendors · flavors from around the world",
+          "destination_type": "vendors"
+        },
+        {
+          "id": "a3",
+          "icon": "bag",
+          "tile": "gold",
+          "focus": "marketplace",
+          "label": "Marketplace",
+          "layer": "crowds",
+          "visible": true,
+          "description": "Official merch, art & festival finds",
+          "destination_type": "marketplace"
+        },
+        {
+          "id": "a6",
+          "icon": "sparkles",
+          "tile": "purple",
+          "focus": "sponsor",
+          "label": "Activations",
+          "layer": "crowds",
+          "visible": true,
+          "description": "Brand experiences, swag drops & charging",
+          "destination_type": "activations"
+        }
+      ],
+      "section_order": [
+        "hero",
+        "festival_ready",
+        "happening_now",
+        "headliners",
+        "festival_updates",
+        "explore",
+        "my_festival",
+        "afro_plus_week",
+        "partners"
+      ],
+      "my_festival_tiles": [
+        {
+          "id": "t1",
+          "key": "my_plan",
+          "title": "MY PLAN",
+          "visible": true,
+          "description": "Your saved artists, schedule & favorites"
+        },
+        {
+          "id": "t2",
+          "key": "faq",
+          "title": "FAQ",
+          "visible": true,
+          "description": "Festival policies, guest services & answers"
+        }
+      ],
+      "pre_event_message": {},
+      "featured_update_id": "faec9e39-9145-4728-a526-db5802503b2f",
+      "live_event_message": {},
+      "post_event_message": {},
+      "section_visibility": {
+        "explore": true,
+        "partners": true,
+        "headliners": true,
+        "my_festival": true,
+        "happening_now": true,
+        "afro_plus_week": true,
+        "festival_ready": true
+      },
+      "featured_artist_ids": [
+        "de927255-0e3e-4db6-bcb0-2d8ab3e4fec6",
+        "10f64e35-75c6-4a2b-9dd9-8985b725c20d",
+        "bae940bc-c5af-4104-ada6-a51f21b14595"
+      ],
+      "festival_ready_copy": {
+        "parking": {
+          "lines": [
+            "Closest lots: Northwest Stadium Lots A–E, gates open 3 hrs before showtime.",
+            "Prepaid parking scans fastest at the Lot A and Lot D entrances.",
+            "Arrival tip: approach from Landover Rd — Brightseat backs up after 5 PM."
+          ],
+          "title": "Parking",
+          "value": "LOTS A–E"
+        },
+        "hydration": {
+          "lines": [
+            "Free water refill stations near Main Stage, Food Vendors and Marketplace.",
+            "Shaded cooling zones are open all day beside the medical tents.",
+            "Heat safety: one bottle per hour, take a shade break every set."
+          ],
+          "title": "Hydration",
+          "value": "REFILLS"
+        }
+      },
+      "featured_partner_ids": [],
+      "afro_plus_week_config": {
+        "url": "https://linktr.ee/afroplusfest",
+        "title": "AFRO+ WEEK",
+        "enabled": true,
+        "subtitle": "Official Pre-Parties & After-Parties",
+        "cta_label": "SCHEDULE",
+        "image_url": null,
+        "publish_end": null,
+        "publish_start": null
+      }
+    },
+    "published_at": "2026-08-05T21:32:51.132+00:00",
+    "published_by": "b7e376eb-dd0d-41b7-9e26-1352ca6b5b30",
+    "created_at": "2026-08-02T22:57:24.058515+00:00",
+    "updated_at": "2026-08-05T21:32:51.368788+00:00"
+  }
+]

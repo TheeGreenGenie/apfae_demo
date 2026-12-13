@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "build:pages": "cross-env PAGES_BASE_PATH=/afroplus-demo next build",
+    "build:pages": "cross-env PAGES_BASE_PATH=/apfae_demo next build",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run"

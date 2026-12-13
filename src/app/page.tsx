@@ -1,14 +1,19 @@
 import Link from "next/link";
 import { concepts } from "@/lib/concepts";
-import { demoEvents } from "@/lib/demo-data/events";
-import { formatEventDate, sortEvents } from "@/lib/content-model/lifecycle";
+import { demoEvents, ticketScenarios } from "@/lib/demo-data/events";
+import { SNAPSHOT_TAKEN_AT } from "@/lib/demo-data/festival-snapshot";
+import { getDisplayState, sortEvents } from "@/lib/content-model/lifecycle";
+import { EventList } from "@/components/EventList";
+import { DemoFooter } from "@/components/DemoFooter";
 
 export default function Home() {
   // Static export: states are computed at build time. A client-side demo clock comes in Phase 1/2.
   const now = new Date();
   const events = sortEvents(demoEvents, now, { includeDrafts: true });
+  const scenarios = ticketScenarios.map((event) => ({ event, state: getDisplayState(event, now) }));
 
   return (
+    <>
     <main className="container">
       <p className="eyebrow">Afro Plus · Concept demonstration</p>
       <h1>Four directions for the Afro Plus digital ecosystem</h1>
@@ -28,26 +33,21 @@ export default function Home() {
       </ul>
 
       <section aria-labelledby="data-h">
-        <h2 id="data-h">Demo event data</h2>
-        <p className="muted">Lifecycle states computed from shared fixtures. Unconfirmed records are labeled.</p>
-        <ul className="events">
-          {events.map(({ event: e, state: s }) => (
-            <li key={e.id} className="event">
-              <div>
-                <strong>{e.title}</strong> <span className="badge">{s.badge}</span>{" "}
-                {e.dataStatus !== "confirmed" && <span className="badge badge-warn">{e.dataStatus}</span>}
-                {(e.visibility === "draft" || e.visibility === "preview") && <span className="badge badge-warn">{e.visibility}</span>}
-              </div>
-              <div className="muted">{formatEventDate(e)}{e.venue ? ` · ${e.venue.city}` : ""}</div>
-              {s.ticketCta && (
-                <a href={s.ticketCta.url} rel="noopener noreferrer" target="_blank">
-                  {s.ticketCta.label}<span className="sr-only"> (opens in a new tab)</span>
-                </a>
-              )}
-            </li>
-          ))}
-        </ul>
+        <h2 id="data-h">Afro Plus events</h2>
+        <p className="muted">
+          From the festival app&apos;s public data (snapshot {SNAPSHOT_TAKEN_AT.slice(0, 10)}). Status is worked out
+          from dates, so past events never show ticket buttons.
+        </p>
+        <EventList items={events} />
+      </section>
+
+      <section aria-labelledby="tix-h">
+        <h2 id="tix-h">Ticket-state examples</h2>
+        <p className="muted">Hypothetical states, not real sales: how batch releases and sell-outs will display.</p>
+        <EventList items={scenarios} />
       </section>
     </main>
+    <DemoFooter />
+    </>
   );
 }
