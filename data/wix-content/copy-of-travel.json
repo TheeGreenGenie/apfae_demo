@@ -1,0 +1,412 @@
+{
+  "route": "/copy-of-travel",
+  "status": 200,
+  "title": "HOURS & INFO",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "HOURS & INFO"
+    },
+    {
+      "tag": "p",
+      "text": "Northwest Stadium Complex (Lots E & F)\n1600 Ring Rd\nLandover, MD 20785"
+    },
+    {
+      "tag": "p",
+      "text": "*Afro Plus Fest takes place at the Northwest Stadium Complex, located throughout the stadium lots surrounding Northwest Stadium*"
+    },
+    {
+      "tag": "h2",
+      "text": "EVENT DATES"
+    },
+    {
+      "tag": "p",
+      "text": "September 4+5+6, 2026\nLabor Day Weekend"
+    },
+    {
+      "tag": "h2",
+      "text": "EVENT HOURS:"
+    },
+    {
+      "tag": "p",
+      "text": "September 4+5+6, 2026"
+    },
+    {
+      "tag": "p",
+      "text": "Friday 9/4: 2PM – 11PM\nSaturday 9/5: 1PM – 11PM\nSunday 9/6: 1PM – 11PM"
+    },
+    {
+      "tag": "h2",
+      "text": "BOX OFFICE / WILL CALL HOURS:"
+    },
+    {
+      "tag": "p",
+      "text": "Wednesday 9/2: 12PM - 7PM (recommended early wristband pickup for ALL ticket purchasers)"
+    },
+    {
+      "tag": "p",
+      "text": "Thursday 9/3: 12PM – 7PM (recommended early wristband pickup for ALL ticket purchasers)"
+    },
+    {
+      "tag": "p",
+      "text": "Friday 9/4: 10AM – 9PM"
+    },
+    {
+      "tag": "p",
+      "text": "Saturday 9/5: 10AM – 9PM"
+    },
+    {
+      "tag": "p",
+      "text": "Sunday 9/6: 10AM – 9PM"
+    },
+    {
+      "tag": "h2",
+      "text": "ZERO TOLERANCE"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest has a zero-tolerance policy regarding illegal drug use and possession. Law enforcement and security personnel will be present throughout the festival grounds and surrounding areas. All local and federal laws will be strictly enforced."
+    },
+    {
+      "tag": "p",
+      "text": "Please be responsible and make smart decisions throughout the weekend"
+    },
+    {
+      "tag": "p",
+      "text": "BAG POLICY"
+    },
+    {
+      "tag": "p",
+      "text": "Maximum bag size is 12\" &times; 6\" &times; 12\". All bags are subject to security screening."
+    },
+    {
+      "tag": "h3",
+      "text": "Permitted"
+    },
+    {
+      "tag": "li",
+      "text": "Clear plastic, vinyl or PVC bags"
+    },
+    {
+      "tag": "li",
+      "text": "Drawstring bags with one pocket maximum"
+    },
+    {
+      "tag": "li",
+      "text": "Small purses and clutch bags"
+    },
+    {
+      "tag": "li",
+      "text": "Waist packs and fanny packs"
+    },
+    {
+      "tag": "li",
+      "text": "Empty hydration packs with two pockets maximum"
+    },
+    {
+      "tag": "li",
+      "text": "Small clutch bags that are not clear, up to 6\" &times; 9\""
+    },
+    {
+      "tag": "h3",
+      "text": "Not permitted"
+    },
+    {
+      "tag": "li",
+      "text": "Bags larger than 12\" &times; 6\" &times; 12\""
+    },
+    {
+      "tag": "li",
+      "text": "Traditional backpacks"
+    },
+    {
+      "tag": "li",
+      "text": "Fabric bags with multiple pockets"
+    },
+    {
+      "tag": "li",
+      "text": "Framed backpacks"
+    },
+    {
+      "tag": "li",
+      "text": "Large tote and beach bags"
+    },
+    {
+      "tag": "li",
+      "text": "Large purses"
+    },
+    {
+      "tag": "p",
+      "text": "SECURITY & ENTRY"
+    },
+    {
+      "tag": "li",
+      "text": "TSA-style bag inspection"
+    },
+    {
+      "tag": "li",
+      "text": "Pat-down search"
+    },
+    {
+      "tag": "li",
+      "text": "Emptying of pockets and bags"
+    },
+    {
+      "tag": "li",
+      "text": "Inspection of personal belongings"
+    },
+    {
+      "tag": "li",
+      "text": "Metal detection and/or shoe removal if necessary"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest reserves the right to refuse entry to anyone at its discretion."
+    },
+    {
+      "tag": "p",
+      "text": "Ages & ID"
+    },
+    {
+      "tag": "p",
+      "text": "This event is All Ages."
+    },
+    {
+      "tag": "p",
+      "text": "You must be 21+ with valid ID to purchase or consume alcohol."
+    },
+    {
+      "tag": "p",
+      "text": "Valid government-issued photo ID is required for:"
+    },
+    {
+      "tag": "li",
+      "text": "Alcohol wristbands"
+    },
+    {
+      "tag": "li",
+      "text": "VIP credential verification"
+    },
+    {
+      "tag": "li",
+      "text": "Artist/Staff accreditation"
+    },
+    {
+      "tag": "li",
+      "text": "Any age-restricted areas"
+    },
+    {
+      "tag": "p",
+      "text": "ACCEPTABLE FORMS OF ID"
+    },
+    {
+      "tag": "li",
+      "text": "US government-issued driver's license or ID card with photo and date of birth"
+    },
+    {
+      "tag": "li",
+      "text": "US or foreign passport with photo and date of birth"
+    },
+    {
+      "tag": "li",
+      "text": "Foreign government-issued ID with accompanying passport copy"
+    },
+    {
+      "tag": "li",
+      "text": "Temporary DMV renewal documents ONLY when accompanied by expired ID or passport"
+    },
+    {
+      "tag": "p",
+      "text": "UNACCEPTABLE FORMS OF ID"
+    },
+    {
+      "tag": "li",
+      "text": "School IDs"
+    },
+    {
+      "tag": "li",
+      "text": "Birth certificates"
+    },
+    {
+      "tag": "li",
+      "text": "Consular IDs"
+    },
+    {
+      "tag": "li",
+      "text": "Expired IDs"
+    },
+    {
+      "tag": "li",
+      "text": "Photocopies of IDs (unless otherwise stated)"
+    },
+    {
+      "tag": "li",
+      "text": "Temporary DMV documents without supporting ID"
+    },
+    {
+      "tag": "p",
+      "text": "Festival Policies"
+    },
+    {
+      "tag": "li",
+      "text": "NO Re-entry / ins & outs"
+    },
+    {
+      "tag": "li",
+      "text": "NO Camping"
+    },
+    {
+      "tag": "li",
+      "text": "NO Refunds or exchanges"
+    },
+    {
+      "tag": "li",
+      "text": "NO Moshing, crowd surfing, or stage diving"
+    },
+    {
+      "tag": "li",
+      "text": "NO Unauthorized vendors or solicitations"
+    },
+    {
+      "tag": "li",
+      "text": "NO Unauthorized giveaways, flyering, or sampling"
+    },
+    {
+      "tag": "li",
+      "text": "NO Sitting in designated crowd/dancefloor areas"
+    },
+    {
+      "tag": "p",
+      "text": "Allowed Items"
+    },
+    {
+      "tag": "p",
+      "text": "YES Deodorant (please 😅)\nYES Flags & banners (no hard poles)\nYES Blankets\nYES Portable phone chargers\nYES Empty reusable water bottles\nYES Hydration packs (must be empty upon entry)\nYES Small bags / clear bags within festival guidelines\nYES Sunscreen\nYES Non-professional cameras & GoPros\nYES Prescription medication (must match attendee name)\nYES Sealed Naloxone / Narcan"
+    },
+    {
+      "tag": "p",
+      "text": "Lawn Chairs\nLawn chairs not permitted"
+    },
+    {
+      "tag": "p",
+      "text": "Prohibited Items"
+    },
+    {
+      "tag": "p",
+      "text": "NO Weapons of any kind\nNO Drugs or drug paraphernalia\nNO Outside alcohol, beverages, or food\nNO Glass containers or coolers\nNO Professional camera/video equipment with detachable lenses\nNO Drones or remote-controlled devices\nNO Aerosol cans\nNO Laser pointers\nNO Fireworks or explosives\nNO Large umbrellas or tents\nNO Pets (except service animals)\nNO Chairs or blankets outside permitted areas\nNO Unauthorized vending or promotional materials"
+    },
+    {
+      "tag": "p",
+      "text": "Totem Guidelines"
+    },
+    {
+      "tag": "p",
+      "text": "Totems are permitted but must follow all festival guidelines:"
+    },
+    {
+      "tag": "li",
+      "text": "Maximum height: 10 feet"
+    },
+    {
+      "tag": "li",
+      "text": "Must be made from lightweight materials only"
+    },
+    {
+      "tag": "li",
+      "text": "No solid metal poles"
+    },
+    {
+      "tag": "li",
+      "text": "PVC/light aluminum poles must be under 1 inch diameter"
+    },
+    {
+      "tag": "li",
+      "text": "Inflatables must be deflated during entry"
+    },
+    {
+      "tag": "li",
+      "text": "Totems promoting hate speech or illegal activity will not be permitted"
+    },
+    {
+      "tag": "p",
+      "text": "Please keep all signage and totems respectful and festival appropriate."
+    },
+    {
+      "tag": "p",
+      "text": "Parking & Transportation"
+    },
+    {
+      "tag": "p",
+      "text": "Parking is limited and expected to sell out. Click Here is Purchase"
+    },
+    {
+      "tag": "p",
+      "text": "Parking Options:"
+    },
+    {
+      "tag": "li",
+      "text": "3-Day Weekend Parking"
+    },
+    {
+      "tag": "li",
+      "text": "CLICK HERE TO PURCHASE"
+    },
+    {
+      "tag": "p",
+      "text": "Metro and rideshare are strongly encouraged."
+    },
+    {
+      "tag": "p",
+      "text": "Nearby Metro Stations:"
+    },
+    {
+      "tag": "li",
+      "text": "Morgan Boulevard Station"
+    },
+    {
+      "tag": "li",
+      "text": "Downtown Largo Station"
+    },
+    {
+      "tag": "p",
+      "text": "Official rideshare and ADA drop-off locations will be announced prior to the festival."
+    },
+    {
+      "tag": "p",
+      "text": "Hotels"
+    },
+    {
+      "tag": "p",
+      "text": "Official Afro Plus Fest hotel partners and discounted travel accommodations will be available through: TheAfroPlus.com. CLICK HERE TO PURCHASE"
+    }
+  ],
+  "links": [
+    "https://seatgeek.com/afro-plus-festival-tickets/parking",
+    "https://crewfare.com/events/afro-plus-festival-26",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

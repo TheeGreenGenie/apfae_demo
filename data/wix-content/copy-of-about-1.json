@@ -1,0 +1,36 @@
+{
+  "route": "/copy-of-about-1",
+  "status": 200,
+  "title": "JOINT THE TEAM",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    }
+  ],
+  "links": [
+    "https://airtable.com/apptDvjM1L1KD9Ddr/pag58YOabvQytbX0o/form",
+    "https://docs.google.com/forms/d/e/1FAIpQLSexRW89Dn42MPM0BTyb6okTXj--kzyjC4iGNwhcxBc8qNtt9w/viewform?usp=preview",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

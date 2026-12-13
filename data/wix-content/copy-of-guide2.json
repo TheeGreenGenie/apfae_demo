@@ -1,0 +1,206 @@
+{
+  "route": "/copy-of-guide2",
+  "status": 200,
+  "title": "GUIDE 3",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h3",
+      "text": "FAQs"
+    },
+    {
+      "tag": "h3",
+      "text": "Get Involved"
+    },
+    {
+      "tag": "p",
+      "text": "How can I become a vendor at Afro Plus Fest?\nFill out our vendor application form if you'd like to participate in our marketplace. We are accepting food, drink, merchandise, and brand activation vendors."
+    },
+    {
+      "tag": "h3",
+      "text": "Ticketing"
+    },
+    {
+      "tag": "p",
+      "text": "Will tickets sell out?\nYes. Tickets are limited and expected to sell out. We recommend purchasing early to lock in the best price tier."
+    },
+    {
+      "tag": "p",
+      "text": "How many tickets can I buy?\nYou may purchase up to eight (8) tickets per transaction."
+    },
+    {
+      "tag": "p",
+      "text": "What payment methods are accepted?\nAll major credit and debit cards are accepted via our official ticketing platform."
+    },
+    {
+      "tag": "p",
+      "text": "When should I get my ticket confirmation?\nYou'll receive an email confirmation within minutes of purchase. If it doesn't appear in your inbox, check your spam folder or contact the ticket provider."
+    },
+    {
+      "tag": "p",
+      "text": "What if my card hasn't been charged?\nCharges should process within two business days. If not, contact our ticketing partner."
+    },
+    {
+      "tag": "p",
+      "text": "How do I avoid ticket fraud?\nOnly purchase through our official ticketing platform. Tickets bought from unauthorized sellers or resellers may not be valid and will be denied at the gate."
+    },
+    {
+      "tag": "p",
+      "text": "When will tickets ship?\nPhysical tickets will ship closer to the festival date. If you haven't received yours one week before the event, contact the ticketing provider."
+    },
+    {
+      "tag": "p",
+      "text": "I'm international—how do I get my ticket?\nTickets will ship to the U.S. and Canada. All other international tickets will be held at Will Call and require a valid ID for pickup."
+    },
+    {
+      "tag": "p",
+      "text": "Can I transfer tickets to my friends?\nYes, you can buy for others. However, once a ticket is scanned at the gate, it becomes non-transferable. Only the original purchaser may access order support."
+    },
+    {
+      "tag": "h3",
+      "text": "Lineup & Schedule"
+    },
+    {
+      "tag": "p",
+      "text": "The official Afro Plus Fest lineup can be found here.\nPerformance times will be released closer to the event via email, our website, and social media channels."
+    },
+    {
+      "tag": "h3",
+      "text": "Location"
+    },
+    {
+      "tag": "p",
+      "text": "Where is the festival?\nAfro Plus Fest takes place at:\nRFK Festival Grounds\n2500 Independence Ave SE\nWashington, DC 20003"
+    },
+    {
+      "tag": "h3",
+      "text": "Festival Hours"
+    },
+    {
+      "tag": "li",
+      "text": "Event Hours: 12:00 PM – 10:00 PM"
+    },
+    {
+      "tag": "li",
+      "text": "Box Office / Will Call: 1:00 PM – 10:00 PM"
+    },
+    {
+      "tag": "h3",
+      "text": "Age Policy"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is an all-ages event.\nWe welcome guests of every age. However, we recommend that children under 16 attend with a parent or guardian for safety."
+    },
+    {
+      "tag": "p",
+      "text": "Please note:"
+    },
+    {
+      "tag": "li",
+      "text": "21+ only for all bar areas and the VIP Lounge"
+    },
+    {
+      "tag": "li",
+      "text": "A valid, government-issued photo ID is required to access 21+ sections or to purchase alcohol"
+    },
+    {
+      "tag": "h3",
+      "text": "Refund Policy"
+    },
+    {
+      "tag": "p",
+      "text": "Can I get a refund if an artist cancels or if I can't attend?\nAll sales are final. Tickets are for the Afro Plus Fest experience as a whole—not for any one artist. Lineup, schedule, and set times are subject to change without notice."
+    },
+    {
+      "tag": "p",
+      "text": "Refunds are only issued if the festival is fully canceled.\nAll service-related fees (processing, shipping, handling, etc.) are non-refundable."
+    },
+    {
+      "tag": "h3",
+      "text": "Health & Safety"
+    },
+    {
+      "tag": "p",
+      "text": "Our top priority is keeping guests safe while providing an unforgettable experience. Security, medical staff, and support teams will be onsite at all times."
+    },
+    {
+      "tag": "p",
+      "text": "Feeling sick? Please stay home and help protect others.\nFor safety-related concerns, email us at info@theafroplus.com."
+    },
+    {
+      "tag": "h3",
+      "text": "General Festival Info"
+    },
+    {
+      "tag": "p",
+      "text": "Can I come and go from the festival?\nNo. There is no re-entry once your ticket is scanned."
+    },
+    {
+      "tag": "p",
+      "text": "Will set times be shared in advance?\nYes. Set times will be released the week of the festival on our website, email newsletter, and Instagram."
+    },
+    {
+      "tag": "p",
+      "text": "What kind of camera can I bring?\nSmall personal cameras and phones are allowed. Professional gear (detachable lenses, large rigs, video cameras) is not allowed without an approved press pass."
+    },
+    {
+      "tag": "p",
+      "text": "Is there a Lost & Found?\nYes. Lost & Found will be clearly marked on the festival map. Items like phones, wallets, IDs, or chargers not claimed during the event will be processed off-site via our digital Lost & Found partner."
+    },
+    {
+      "tag": "p",
+      "text": "Can I promote or pass out flyers at the festival?\nNo. Unauthorized promotional materials, flyers, and posters are not allowed inside or around the venue. Violators may be banned from future events."
+    },
+    {
+      "tag": "p",
+      "text": "Is the festival cashless?\nYes. Afro Plus Fest is 100% cashless. All vendors accept credit, debit, Apple Pay, and Google Pay. You can convert cash to prepaid cards on site if needed."
+    },
+    {
+      "tag": "h3",
+      "text": "Contact Us"
+    },
+    {
+      "tag": "p",
+      "text": "General Info:\ninfo@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "Sponsorships & Partnerships:\nmike@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "Media & Press:"
+    },
+    {
+      "tag": "p",
+      "text": "marketing@theafroplus.com"
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

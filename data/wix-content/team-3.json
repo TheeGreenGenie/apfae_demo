@@ -1,0 +1,262 @@
+{
+  "route": "/team-3",
+  "status": 200,
+  "title": "GUIDE",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "Afro Plus Fest – Key Info & Guidelines"
+    },
+    {
+      "tag": "h3",
+      "text": "Where & When"
+    },
+    {
+      "tag": "p",
+      "text": "Location:\nRFK Festival Grounds\n2500 Independence Ave SE\nWashington, DC 20003"
+    },
+    {
+      "tag": "p",
+      "text": "Date:\nSunday, August 31, 2025"
+    },
+    {
+      "tag": "p",
+      "text": "Festival Hours:\n12:00 PM – 10:00 PM"
+    },
+    {
+      "tag": "p",
+      "text": "Box Office / Will Call:\n12:00 PM – 8:00 PM"
+    },
+    {
+      "tag": "h3",
+      "text": "Safety First"
+    },
+    {
+      "tag": "p",
+      "text": "We're all about good vibes and a great time—but safety comes first. Afro Plus Fest has a strict no-drug policy. Security and local law enforcement will be on-site and active throughout the event. If it's illegal, don't bring it."
+    },
+    {
+      "tag": "h3",
+      "text": "Getting In"
+    },
+    {
+      "tag": "p",
+      "text": "All guests will go through airport-style security at the gate. Expect:"
+    },
+    {
+      "tag": "li",
+      "text": "Bag checks"
+    },
+    {
+      "tag": "li",
+      "text": "Pocket emptying"
+    },
+    {
+      "tag": "li",
+      "text": "Pat-downs"
+    },
+    {
+      "tag": "li",
+      "text": "Shoe checks (if necessary)"
+    },
+    {
+      "tag": "p",
+      "text": "If you're not okay with that, this might not be your festival. We have the right to turn away anyone who doesn't cooperate or poses a risk."
+    },
+    {
+      "tag": "h3",
+      "text": "Age Limits & ID"
+    },
+    {
+      "tag": "li",
+      "text": "All Ages Event"
+    },
+    {
+      "tag": "li",
+      "text": "You must be 21+ to drink—no exceptions"
+    },
+    {
+      "tag": "li",
+      "text": "Valid, government-issued photo ID is required to get in and to access the bars"
+    },
+    {
+      "tag": "p",
+      "text": "What Works:"
+    },
+    {
+      "tag": "li",
+      "text": "U.S. driver's license or state ID"
+    },
+    {
+      "tag": "li",
+      "text": "Passport (U.S. or international)"
+    },
+    {
+      "tag": "li",
+      "text": "Foreign ID + passport photocopy (entry only; no bar access)"
+    },
+    {
+      "tag": "li",
+      "text": "Temp DMV paperwork with expired ID or passport backup"
+    },
+    {
+      "tag": "p",
+      "text": "What Doesn't:"
+    },
+    {
+      "tag": "li",
+      "text": "School or college ID"
+    },
+    {
+      "tag": "li",
+      "text": "Expired IDs"
+    },
+    {
+      "tag": "li",
+      "text": "Consular IDs"
+    },
+    {
+      "tag": "li",
+      "text": "Birth certificates"
+    },
+    {
+      "tag": "li",
+      "text": "Photocopies (unless noted above)"
+    },
+    {
+      "tag": "h3",
+      "text": "General Rules"
+    },
+    {
+      "tag": "p",
+      "text": "Here's what's not allowed—don't bring it, don't try it:"
+    },
+    {
+      "tag": "li",
+      "text": "No re-entry once you're inside"
+    },
+    {
+      "tag": "li",
+      "text": "No outside food, drinks, or alcohol"
+    },
+    {
+      "tag": "li",
+      "text": "No unapproved vending or giveaways"
+    },
+    {
+      "tag": "li",
+      "text": "No fighting, pushing, or aggressive behavior"
+    },
+    {
+      "tag": "li",
+      "text": "No crowd-surfing, moshing, or jumping barriers"
+    },
+    {
+      "tag": "li",
+      "text": "No sitting or camping on the dance areas"
+    },
+    {
+      "tag": "p",
+      "text": "Bring It With You (Yes List)"
+    },
+    {
+      "tag": "li",
+      "text": "Clear bags (up to 12\"x6\"x12\") or small clutches (up to 6\"x9\")"
+    },
+    {
+      "tag": "li",
+      "text": "Portable fans (empty, under 1.5L)"
+    },
+    {
+      "tag": "li",
+      "text": "Glowsticks, LED accessories, light-up hoops"
+    },
+    {
+      "tag": "li",
+      "text": "GoPro-style cameras (no professional rigs or tripods)"
+    },
+    {
+      "tag": "li",
+      "text": "Prescription meds (with matching ID and original label)"
+    },
+    {
+      "tag": "li",
+      "text": "Sealed intranasal naloxone"
+    },
+    {
+      "tag": "p",
+      "text": "Leave It at Home (No List)"
+    },
+    {
+      "tag": "li",
+      "text": "Weapons or sharp objects"
+    },
+    {
+      "tag": "li",
+      "text": "Illegal substances or drug gear"
+    },
+    {
+      "tag": "li",
+      "text": "Outside food, drinks, gum or candy"
+    },
+    {
+      "tag": "li",
+      "text": "Large umbrellas, chairs, or blankets"
+    },
+    {
+      "tag": "li",
+      "text": "Pets (except service animals)"
+    },
+    {
+      "tag": "li",
+      "text": "Glass, cans, or coolers"
+    },
+    {
+      "tag": "li",
+      "text": "Drones or remote-controlled devices"
+    },
+    {
+      "tag": "li",
+      "text": "Big cameras, zoom lenses, or pro video setups"
+    },
+    {
+      "tag": "li",
+      "text": "Flyers, stickers, or promotional material"
+    },
+    {
+      "tag": "li",
+      "text": "Red-colored light-up batons"
+    },
+    {
+      "tag": "li",
+      "text": "water bottles and hydration packs"
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

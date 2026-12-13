@@ -1,0 +1,37 @@
+{
+  "route": "/vendor",
+  "status": 200,
+  "title": "AFRO PLUS FEST VENDOR",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    }
+  ],
+  "links": [
+    "https://docs.google.com/forms/d/e/1FAIpQLSeBl3-TM5LyskcGDdmO2NTZp27M_qupVdLWxh6gHNqBAuqdTA/viewform?usp=dialog",
+    "https://docs.google.com/forms/d/e/1FAIpQLSf60V4Z9sVESJBvY15PHzaIGvmCCwpZgCWE76iUFHVAQDXSjw/viewform?usp=dialog",
+    "https://docs.google.com/forms/d/e/1FAIpQLSe3w7X0do5eUMko5yHOUOu-E_3Ai9sX-czM6G2RJG5lIMHibw/viewform",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

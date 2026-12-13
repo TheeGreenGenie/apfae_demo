@@ -1,0 +1,74 @@
+{
+  "route": "/eventsweek",
+  "status": 200,
+  "title": "AFRO+ EVENTS WEEK",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "AFRO+FEST WEEKEND 2025"
+    },
+    {
+      "tag": "h2",
+      "text": "Labor Day Weekend &bull; Washington, D.C"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest isn't just one day—it's an entire week of celebration. From pre-parties to after-parties and exclusive events the day after, we're taking over Labor Day Weekend with unforgettable experiences across the city"
+    },
+    {
+      "tag": "p",
+      "text": "GA+, Silver VIP, and Gold VIP ticket holders will receive complimentary access to select Afro Plus Fest Week events, including official pre-parties and after-parties."
+    },
+    {
+      "tag": "p",
+      "text": "JUST SHOW US YOUR TICKET AT THE DOOR!"
+    },
+    {
+      "tag": "p",
+      "text": "Labor Day"
+    }
+  ],
+  "links": [
+    "https://www.eventbrite.com/e/socrat-a-feel-good-dinner-experience-tickets-1475397075369",
+    "https://www.eventbrite.com/e/starboy-welcome-party-music-by-dj-tunez-friends-tickets-1599367524319?aff=oddtdtcreator",
+    "https://posh.vip/e/shutupxdance-mn-1",
+    "https://www.eventbrite.com/e/dance-with-us-the-biggest-afro-caribbean-dance-party-tickets-1449896923729",
+    "https://www.eventbrite.com/e/afrobeats-fridays-wopen-bar-afrobeats-amapiano-tickets-165904989289?aff=oddtdtcreator",
+    "https://www.eventbrite.com/e/afrocentrik-dmv-labor-day-weekend-afrocaribbean-day-festival-tickets-1513610623119",
+    "https://www.eventbrite.com/e/no-love-lost-rnb-afrobeats-experience-tickets-1531204426659",
+    "https://posh.vip/e/je-ka-jo-x-afro-?fbclid=PAZXh0bgNhZW0CMTEAAaejjaULpopZP3Bd7PBjXZaz4UdISMYVRAfPtQCjTrmwc2Rp_zxO_g7SMstopw_aem_rCk3U6mPSrgwTfs-IxVjYg",
+    "https://www.eventbrite.com/e/dc-afro-caribbean-saturdays-w-open-bar-tickets-632883600887?aff=oddtdtcreator",
+    "https://afroplus.frontgatetickets.com/",
+    "https://posh.vip/e/clrs-x-afro-plus-after-party-dc?fbclid=PAZXh0bgNhZW0CMTEAAadCWmb7Bms5VA2icuzxnRXGW_MMJLyZcWd2KE8xM5-VvvkiUSJ3GKCGdGNv5w_aem_1F5LiXX69pymz47OxyYhCA",
+    "https://www.eventbrite.com/e/bam-bam-international-whinning-party-tickets-1481023835159?aff=ebdssbdestsearch",
+    "https://www.eventbrite.com/e/uncle-waffles-live-showtime-sunday-tickets-1599370683769?aff=ebdssbdestsearch",
+    "https://www.eventbrite.com/e/vybz-festival-dc-labor-day-block-party-dress-code-all-white-flags-tickets-1388303817089?aff=ebdssbdestsearch",
+    "https://www.eventbrite.com/e/labor-day-the-biggest-cookout-party-of-the-year-tickets-1458600977789?aff=ebdssbdestsearch",
+    "https://posh.vip/e/the-afro-bowl",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

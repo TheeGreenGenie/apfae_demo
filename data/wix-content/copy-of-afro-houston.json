@@ -1,0 +1,47 @@
+{
+  "route": "/copy-of-afro-houston",
+  "status": 200,
+  "title": "AFRO+ EVENTS",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "AFRO+ EVENTS 2026"
+    },
+    {
+      "tag": "h2",
+      "text": "MARCH 2026 LINE UP"
+    },
+    {
+      "tag": "h2",
+      "text": "CLICK HERE FOR TICKETs"
+    }
+  ],
+  "links": [
+    "https://www.eventbrite.com/e/afrocentrik-afrotech-2025-the-afro-caribbean-cultures-unite-noto-tickets-1641504095939",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

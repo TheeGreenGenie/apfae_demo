@@ -3,6 +3,7 @@ import afroEventsRaw from "../../../data/festival-snapshot/afro_events.json";
 import festivalsRaw from "../../../data/festival-snapshot/events.json";
 import artistsRaw from "../../../data/festival-snapshot/artists.json";
 import summary from "../../../data/festival-snapshot/_summary.json";
+import media from "../../../data/festival-snapshot/_media.json";
 
 /**
  * Adapter from the live festival app's public tables (snapshot taken with
@@ -11,11 +12,15 @@ import summary from "../../../data/festival-snapshot/_summary.json";
  */
 
 export const SNAPSHOT_TAKEN_AT: string = summary.takenAt;
-const APP_ORIGIN = "https://theafroplusfest.app";
 
-// Images are hotlinked from the live app for now; Phase 2 copies them into the build (plan §4).
-const asset = (path: string | null | undefined) =>
-  !path ? undefined : path.startsWith("http") ? path : `${APP_ORIGIN}${path}`;
+// Images are served from the demo's own copies (scripts/fetch-snapshot-media.py), never hotlinked.
+// Anything missing from the manifest (e.g. broken in the source) falls back to a placeholder.
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const asset = (path: string | null | undefined) => {
+  if (!path) return undefined;
+  const local = (media as Record<string, { src: string }>)[path];
+  return local ? `${BASE}${local.src}` : undefined;
+};
 
 interface AfroEventRow {
   id: string; slug: string; title: string; description: string | null;

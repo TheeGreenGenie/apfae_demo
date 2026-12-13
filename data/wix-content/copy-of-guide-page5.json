@@ -1,0 +1,603 @@
+{
+  "route": "/copy-of-guide-page5",
+  "status": 200,
+  "title": "FAQ GUIDE",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "AFRO PLUS FEST 2026-FAQ GUIDE"
+    },
+    {
+      "tag": "h2",
+      "text": "Is the festival inside the stadium?\nNo. Afro Plus Fest is an outdoor multi-stage festival experience taking place throughout the Northwest Stadium Festival Grounds (The Complex) and surrounding lots.\nWhere is Afro Plus Fest located?"
+    },
+    {
+      "tag": "p",
+      "text": "Northwest Stadium Complex (Lots E & F)\n1600 Ring Rd\nLandover, MD 20785"
+    },
+    {
+      "tag": "p",
+      "text": "*Afro Plus Fest takes place at the Northwest Stadium Complex, located throughout the stadium lots surrounding Northwest Stadium*"
+    },
+    {
+      "tag": "h3",
+      "text": "What are the festival dates?"
+    },
+    {
+      "tag": "p",
+      "text": "September 4+5+6, 2026\nLabor Day Weekend"
+    },
+    {
+      "tag": "h3",
+      "text": "What are the festival hours?"
+    },
+    {
+      "tag": "h3",
+      "text": "Friday 9/4: 2PM – 11PM"
+    },
+    {
+      "tag": "h3",
+      "text": "Saturday 9/5: 1PM – 11PM"
+    },
+    {
+      "tag": "h3",
+      "text": "Sunday 9/6: 1PM – 11PM"
+    },
+    {
+      "tag": "h3",
+      "text": "What are Box Office / Will Call hours?"
+    },
+    {
+      "tag": "p",
+      "text": "Wednesday 9/2 12PM - 7PM (recommended early wristband pickup for ALL ticket purchasers)"
+    },
+    {
+      "tag": "p",
+      "text": "Thursday 9/3: 12PM – 7PM (recommended early wristband pickup for ALL ticket purchasers)"
+    },
+    {
+      "tag": "p",
+      "text": "Friday 9/4: 10AM – 9PM"
+    },
+    {
+      "tag": "p",
+      "text": "Saturday 9/5: 10AM – 9PM"
+    },
+    {
+      "tag": "p",
+      "text": "Sunday 9/6: 10AM – 9PM"
+    },
+    {
+      "tag": "p",
+      "text": "Wristbands & Entry"
+    },
+    {
+      "tag": "h3",
+      "text": "What kind of wristbands are being used?"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest has upgraded to RFID wristbands for 2026 to improve entry speed, security, and guest experience."
+    },
+    {
+      "tag": "h3",
+      "text": "When will wristbands ship?"
+    },
+    {
+      "tag": "p",
+      "text": "Important Update: Wristband Pickup Replaces Mail Delivery"
+    },
+    {
+      "tag": "p",
+      "text": "We're no longer mailing RFID wristbands. All wristbands must now be picked up in person at the official Afro Plus Fest Box Office during festival weekend. Please select your preferred pickup day at checkout."
+    },
+    {
+      "tag": "p",
+      "text": "Once your wristband is on, it must stay on for the entire festival weekend and cannot be removed or tampered with. A $40 replacement fee applies to any wristband that is lost, stolen, damaged, or removed."
+    },
+    {
+      "tag": "h3",
+      "text": "Do I wear my wristband all weekend?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. RFID wristbands are designed to remain on for the entire festival weekend."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I tighten my wristband early?"
+    },
+    {
+      "tag": "p",
+      "text": "No. DO NOT tighten or put on your wristband before festival day."
+    },
+    {
+      "tag": "h3",
+      "text": "What happens if I lose or damage my wristband?"
+    },
+    {
+      "tag": "p",
+      "text": "Lost, stolen, damaged, altered, or overly tightened wristbands will require a $40 replacement fee at the onsite box office."
+    },
+    {
+      "tag": "h3",
+      "text": "Is re-entry allowed?"
+    },
+    {
+      "tag": "p",
+      "text": "No. There are no ins & outs or re-entry privileges."
+    },
+    {
+      "tag": "p",
+      "text": "Tickets & Payment Plans"
+    },
+    {
+      "tag": "h3",
+      "text": "Will there be single day tickets?"
+    },
+    {
+      "tag": "p",
+      "text": "Currently Not Available. Afro Plus Fest 2026 is currently being sold as a full 3-day experience only for now."
+    },
+    {
+      "tag": "h3",
+      "text": "Will payment plans be available?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Payment plans through Affirm will be available during checkout."
+    },
+    {
+      "tag": "h3",
+      "text": "What payment methods are accepted?"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is a cashless event."
+    },
+    {
+      "tag": "p",
+      "text": "Accepted payment methods include:"
+    },
+    {
+      "tag": "li",
+      "text": "Credit Cards"
+    },
+    {
+      "tag": "li",
+      "text": "Debit Cards"
+    },
+    {
+      "tag": "li",
+      "text": "Apple Pay"
+    },
+    {
+      "tag": "li",
+      "text": "Google Pay"
+    },
+    {
+      "tag": "li",
+      "text": "Samsung Pay"
+    },
+    {
+      "tag": "p",
+      "text": "Parking & Transportation"
+    },
+    {
+      "tag": "h3",
+      "text": "Will parking be available?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Parking will be available throughout designated Northwest Stadium lots."
+    },
+    {
+      "tag": "p",
+      "text": "Parking Options:"
+    },
+    {
+      "tag": "li",
+      "text": "3-Day Weekend Parking"
+    },
+    {
+      "tag": "li",
+      "text": "SINGLE DAY NOW AVAILABLE"
+    },
+    {
+      "tag": "li",
+      "text": "CLICK HERE TO PURCHASE"
+    },
+    {
+      "tag": "h3",
+      "text": "Will parking sell out?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Parking inventory is limited and expected to sell out in advance."
+    },
+    {
+      "tag": "h3",
+      "text": "Is overnight parking allowed?"
+    },
+    {
+      "tag": "p",
+      "text": "No overnight parking permitted."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I rideshare to the festival?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Uber, Lyft, taxis, and private drop-offs are strongly encouraged."
+    },
+    {
+      "tag": "h3",
+      "text": "Which Metro stations are closest?"
+    },
+    {
+      "tag": "p",
+      "text": "Nearby Metro Stations:"
+    },
+    {
+      "tag": "li",
+      "text": "Morgan Boulevard Station"
+    },
+    {
+      "tag": "li",
+      "text": "Downtown Largo Station"
+    },
+    {
+      "tag": "p",
+      "text": "Food & Beverage"
+    },
+    {
+      "tag": "h3",
+      "text": "Will food be available?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Food vendors, food trucks, desserts, and beverage stations will be located throughout the festival grounds."
+    },
+    {
+      "tag": "h3",
+      "text": "Will alcohol be sold?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Beer, cocktails, liquor, wine, and specialty beverages will be available throughout the festival."
+    },
+    {
+      "tag": "p",
+      "text": "You must be 21+ with valid ID to purchase or consume alcohol."
+    },
+    {
+      "tag": "h3",
+      "text": "Are hydration stations available?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Free hydration stations will be available throughout the festival grounds."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I bring a reusable water bottle?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Empty reusable water bottles and hydration packs are permitted."
+    },
+    {
+      "tag": "p",
+      "text": "Merch & Lockers"
+    },
+    {
+      "tag": "h3",
+      "text": "Will there be official merch?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Official Afro Plus Fest merchandise and artist merchandise will be available throughout the festival grounds."
+    },
+    {
+      "tag": "h3",
+      "text": "Will lockers be available?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Lockers with charging capabilities will be available for rent during the festival."
+    },
+    {
+      "tag": "p",
+      "text": "Allowed & Prohibited Items"
+    },
+    {
+      "tag": "h3",
+      "text": "Are lawn chairs allowed?"
+    },
+    {
+      "tag": "p",
+      "text": "Lawn chair policies and permitted seating areas will be announced closer to the festival based on final site capacity, crowd flow, and safety planning."
+    },
+    {
+      "tag": "h3",
+      "text": "Are blankets allowed?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes."
+    },
+    {
+      "tag": "h3",
+      "text": "Are flags allowed?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Flags and banners are permitted, but hard flagpoles are prohibited."
+    },
+    {
+      "tag": "h3",
+      "text": "Are portable chargers allowed?"
+    },
+    {
+      "tag": "h3",
+      "text": "Are hydration packs allowed?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Hydration packs must be empty upon entry."
+    },
+    {
+      "tag": "h3",
+      "text": "What items are prohibited?"
+    },
+    {
+      "tag": "p",
+      "text": "Prohibited items include:"
+    },
+    {
+      "tag": "li",
+      "text": "Weapons of any kind"
+    },
+    {
+      "tag": "li",
+      "text": "Illegal substances"
+    },
+    {
+      "tag": "li",
+      "text": "Outside alcohol or beverages"
+    },
+    {
+      "tag": "li",
+      "text": "Glass containers"
+    },
+    {
+      "tag": "li",
+      "text": "Drones"
+    },
+    {
+      "tag": "li",
+      "text": "Fireworks"
+    },
+    {
+      "tag": "li",
+      "text": "Professional camera/video equipment"
+    },
+    {
+      "tag": "li",
+      "text": "Large umbrellas or tents"
+    },
+    {
+      "tag": "li",
+      "text": "Unauthorized vending or promotional materials"
+    },
+    {
+      "tag": "p",
+      "text": "A complete prohibited items list will be posted prior to the festival."
+    },
+    {
+      "tag": "p",
+      "text": "Safety & Wellness"
+    },
+    {
+      "tag": "h3",
+      "text": "Will there be medical staff onsite?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Medical tents, EMTs, and roaming medical personnel will be active throughout the festival grounds."
+    },
+    {
+      "tag": "h3",
+      "text": "What should I do if someone needs help?"
+    },
+    {
+      "tag": "p",
+      "text": "Please immediately notify:"
+    },
+    {
+      "tag": "li",
+      "text": "Festival staff"
+    },
+    {
+      "tag": "li",
+      "text": "Security personnel"
+    },
+    {
+      "tag": "li",
+      "text": "Medical teams"
+    },
+    {
+      "tag": "li",
+      "text": "Guest experience staff"
+    },
+    {
+      "tag": "h3",
+      "text": "Will there be wellness or guest support teams?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Guest support teams and festival staff will be present throughout the grounds during all festival hours."
+    },
+    {
+      "tag": "h3",
+      "text": "Does the festival have a drug policy?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Afro Plus Fest has a strict zero-tolerance policy regarding illegal substances."
+    },
+    {
+      "tag": "p",
+      "text": "Accessibility"
+    },
+    {
+      "tag": "h3",
+      "text": "Will ADA parking be available?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Limited ADA parking will be available onsite on a first-come, first-served basis."
+    },
+    {
+      "tag": "h3",
+      "text": "Will there be accessible viewing areas?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Accessible viewing platforms will be available at designated stages."
+    },
+    {
+      "tag": "h3",
+      "text": "Will there be accessible entry lanes?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Dedicated accessibility entrances will be available."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I bring a service animal?"
+    },
+    {
+      "tag": "p",
+      "text": "Only trained service animals as defined by the ADA are permitted."
+    },
+    {
+      "tag": "p",
+      "text": "Emotional support animals, therapy animals, and pets are not allowed."
+    },
+    {
+      "tag": "p",
+      "text": "General Festival Policies"
+    },
+    {
+      "tag": "h3",
+      "text": "Is Afro Plus Fest all ages?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Afro Plus Fest is an all-ages event."
+    },
+    {
+      "tag": "h3",
+      "text": "What forms of ID are accepted?"
+    },
+    {
+      "tag": "p",
+      "text": "Accepted IDs include:"
+    },
+    {
+      "tag": "li",
+      "text": "Government-issued driver's licenses"
+    },
+    {
+      "tag": "li",
+      "text": "State IDs"
+    },
+    {
+      "tag": "li",
+      "text": "Passports"
+    },
+    {
+      "tag": "li",
+      "text": "Military IDs"
+    },
+    {
+      "tag": "h3",
+      "text": "Are refunds available?"
+    },
+    {
+      "tag": "p",
+      "text": "No. All sales are final. No refunds or exchanges."
+    },
+    {
+      "tag": "h3",
+      "text": "What happens if it rains?"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is a rain-or-shine event."
+    },
+    {
+      "tag": "h3",
+      "text": "Where can I get festival updates?"
+    },
+    {
+      "tag": "p",
+      "text": "Official updates will be posted at:"
+    },
+    {
+      "tag": "li",
+      "text": "TheAfroPlus.com"
+    },
+    {
+      "tag": "li",
+      "text": "Instagram: @theafroplus"
+    },
+    {
+      "tag": "h3",
+      "text": "Contact Us"
+    },
+    {
+      "tag": "p",
+      "text": "General Info:\ninfo@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "Sponsorships & Partnerships:\nmike@theafroplus.com & partnerships@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "Accredited Media Outlets & Verified Press Only:\nmarketing@theafroplus.com"
+    }
+  ],
+  "links": [
+    "https://seatgeek.com/afro-plus-festival-tickets/parking",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "route": "/contact-8-1",
+  "status": 200,
+  "title": "SPONSOR SIGN UP",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "Partner With North America's Largest Afro-Caribbean-Hip-hop Music Festivals"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is a 3-day global music and cultural festival taking place Labor Day Weekend, September 4–6, 2026, at the Northwest Stadium Festival Grounds in the DMV."
+    },
+    {
+      "tag": "p",
+      "text": "Bringing together Afrobeats, Dancehall, Hip-Hop, Amapiano, and global diaspora culture, Afro Plus Fest has quickly grown into one of the most talked-about cultural events in North America."
+    },
+    {
+      "tag": "p",
+      "text": "With a projected 40,000 attendees per day and a highly engaged audience across music, fashion, nightlife, travel, food, and culture, Afro Plus Fest offers brands a unique opportunity to connect authentically with one of the fastest-growing and most influential audiences in the world."
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "route": "/afrosponsor",
+  "status": 200,
+  "title": "AFRO PLUS FEST SPONSOR",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "Interested in becoming a\n2025 afro+fest Sponsor?"
+    },
+    {
+      "tag": "h4",
+      "text": "We are excited to learn more about your partnership interest and"
+    },
+    {
+      "tag": "h4",
+      "text": "welcome you to submit the interest form below."
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

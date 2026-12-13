@@ -123,10 +123,51 @@ export function describeSales(event: AfroEvent, now: Date): { badge?: string; ct
   }
 }
 
-function formatInstant(iso: string, timeZone: string, locale = "en-US"): string {
-  return new Intl.DateTimeFormat(locale, {
-    timeZone, weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short",
-  }).format(parseInstant(iso));
+// ---------------------------------------------------------------------------------------------
+// Date formatting
+// Built from Intl.formatToParts and assembled by hand: whole-string Intl output (spacing in ranges,
+// narrow no-break spaces before AM/PM) differs between ICU versions in Node and browsers, which
+// breaks hydration of server-rendered client components.
+
+interface ZonedParts { weekday: string; month: string; monthLong: string; day: string; year: string; hour: string; minute: string; dayPeriod: string; tz: string }
+
+const partsCache = new Map<string, Intl.DateTimeFormat>();
+export function zonedParts(ms: number, timeZone: string): ZonedParts {
+  let fmt = partsCache.get(timeZone);
+  if (!fmt) {
+    fmt = new Intl.DateTimeFormat("en-US", {
+      timeZone, weekday: "short", month: "long", day: "numeric", year: "numeric",
+      hour: "numeric", minute: "2-digit", hour12: true, timeZoneName: "short",
+    });
+    partsCache.set(timeZone, fmt);
+  }
+  const p = Object.fromEntries(fmt.formatToParts(ms).map((x) => [x.type, x.value])) as Record<string, string>;
+  const monthLong = p.month ?? "";
+  return {
+    weekday: p.weekday ?? "", monthLong, month: monthLong.slice(0, 3), day: p.day ?? "", year: p.year ?? "",
+    hour: p.hour ?? "", minute: p.minute ?? "", dayPeriod: (p.dayPeriod ?? "").toUpperCase(), tz: p.timeZoneName ?? "",
+  };
+}
+
+const clock = (p: ZonedParts) => `${p.hour}:${p.minute} ${p.dayPeriod}`;
+const dayLabel = (p: ZonedParts) => `${p.weekday}, ${p.month} ${p.day}, ${p.year}`;
+
+/** e.g. "Sat, Sep 5, 9:00 PM EDT" */
+export function formatInstant(iso: string, timeZone: string): string {
+  const p = zonedParts(parseInstant(iso), timeZone);
+  return `${p.weekday}, ${p.month} ${p.day}, ${clock(p)} ${p.tz}`;
+}
+
+/** e.g. "9:00 PM" in the given zone. */
+export function formatClock(iso: string, timeZone: string): string {
+  return clock(zonedParts(parseInstant(iso), timeZone));
+}
+
+/** e.g. "Saturday, Sep 5" */
+export function formatDay(iso: string, timeZone: string): string {
+  const p = zonedParts(parseInstant(iso), timeZone);
+  const long: Record<string, string> = { Mon: "Monday", Tue: "Tuesday", Wed: "Wednesday", Thu: "Thursday", Fri: "Friday", Sat: "Saturday", Sun: "Sunday" };
+  return `${long[p.weekday] ?? p.weekday}, ${p.month} ${p.day}`;
 }
 
 /** Upcoming/live first by start (TBA last), then past events newest first. */
@@ -145,23 +186,25 @@ export function sortEvents(
 }
 
 /** Format a schedule in the event's own timezone, with the zone shown explicitly. */
-export function formatEventDate(event: AfroEvent, locale = "en-US"): string {
+export function formatEventDate(event: AfroEvent): string {
   if (event.dateLabel) return event.dateLabel;
   if (!event.schedule) return "Dates to be announced";
+  const startMs = parseInstant(event.schedule.start);
+  // All-day end instants are exclusive-ish (23:59 or next-day 04:59); step back 1 ms to stay on the last day.
+  const endMs = parseInstant(event.schedule.end) - (event.allDay ? 1 : 0);
+  const a = zonedParts(startMs, event.timeZone);
+  const b = zonedParts(endMs, event.timeZone);
+  const sameDay = a.year === b.year && a.monthLong === b.monthLong && a.day === b.day;
+
   if (event.allDay) {
-    const d = new Intl.DateTimeFormat(locale, { timeZone: event.timeZone, month: "long", day: "numeric", year: "numeric" });
-    // End instants for all-day spans are exclusive-ish (e.g. 23:59 or next-day 04:59); subtract 1 ms to stay on the last day.
-    return d.formatRange(parseInstant(event.schedule.start), parseInstant(event.schedule.end) - 1);
+    if (sameDay) return `${a.monthLong} ${a.day}, ${a.year}`;
+    if (a.year === b.year && a.monthLong === b.monthLong) return `${a.monthLong} ${a.day}–${b.day}, ${a.year}`;
+    if (a.year === b.year) return `${a.monthLong} ${a.day} – ${b.monthLong} ${b.day}, ${a.year}`;
+    return `${a.monthLong} ${a.day}, ${a.year} – ${b.monthLong} ${b.day}, ${b.year}`;
   }
-  const fmt = new Intl.DateTimeFormat(locale, {
-    timeZone: event.timeZone,
-    weekday: "short",
-    month: "short",
-    day: "numeric",
-    year: "numeric",
-    hour: "numeric",
-    minute: "2-digit",
-    timeZoneName: "short",
-  });
-  return fmt.formatRange(parseInstant(event.schedule.start), parseInstant(event.schedule.end));
+  if (sameDay) {
+    const startClock = a.dayPeriod === b.dayPeriod ? `${a.hour}:${a.minute}` : clock(a);
+    return `${dayLabel(a)}, ${startClock} – ${clock(b)} ${b.tz}`;
+  }
+  return `${dayLabel(a)}, ${clock(a)} ${a.tz} – ${dayLabel(b)}, ${clock(b)} ${b.tz}`;
 }

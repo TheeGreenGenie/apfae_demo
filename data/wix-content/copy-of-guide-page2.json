@@ -1,0 +1,266 @@
+{
+  "route": "/copy-of-guide-page2",
+  "status": 200,
+  "title": "HEALTH & WELLNESS",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "HEALTH & WELLNESS"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is built around music, culture, energy, and community — and we want everyone to have an unforgettable weekend safely and responsibly."
+    },
+    {
+      "tag": "p",
+      "text": "Please take care of yourself and the people around you throughout the festival."
+    },
+    {
+      "tag": "p",
+      "text": "Move Smart"
+    },
+    {
+      "tag": "p",
+      "text": "Large festivals can get crowded quickly, especially during peak performance times."
+    },
+    {
+      "tag": "p",
+      "text": "We recommend:"
+    },
+    {
+      "tag": "li",
+      "text": "Staying connected with your group"
+    },
+    {
+      "tag": "li",
+      "text": "Picking a meeting location ahead of time"
+    },
+    {
+      "tag": "li",
+      "text": "Keeping your phone charged"
+    },
+    {
+      "tag": "li",
+      "text": "Looking out for one another throughout the weekend"
+    },
+    {
+      "tag": "p",
+      "text": "If someone needs help, contact festival staff, security, or medical immediately."
+    },
+    {
+      "tag": "p",
+      "text": "Dress for the Weekend"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is a full-day outdoor experience with a lot of movement, walking, and dancing."
+    },
+    {
+      "tag": "p",
+      "text": "We strongly recommend:"
+    },
+    {
+      "tag": "li",
+      "text": "Comfortable footwear"
+    },
+    {
+      "tag": "li",
+      "text": "Breathable clothing"
+    },
+    {
+      "tag": "li",
+      "text": "Sunscreen"
+    },
+    {
+      "tag": "li",
+      "text": "Hydration packs or reusable water bottles"
+    },
+    {
+      "tag": "p",
+      "text": "And seriously… avoid heels if possible 😅"
+    },
+    {
+      "tag": "p",
+      "text": "Hydration Matters"
+    },
+    {
+      "tag": "p",
+      "text": "Hydration stations will be available throughout the festival grounds free of charge."
+    },
+    {
+      "tag": "p",
+      "text": "Please drink water consistently throughout the day, especially during high temperatures and long periods of activity."
+    },
+    {
+      "tag": "p",
+      "text": "Guests may refill:"
+    },
+    {
+      "tag": "li",
+      "text": "Reusable water bottles"
+    },
+    {
+      "tag": "li",
+      "text": "Approved hydration packs"
+    },
+    {
+      "tag": "li",
+      "text": "Empty approved beverage containers"
+    },
+    {
+      "tag": "p",
+      "text": "Hydration station locations will be marked on the festival map."
+    },
+    {
+      "tag": "p",
+      "text": "Wellness & Guest Support"
+    },
+    {
+      "tag": "p",
+      "text": "Guest experience teams, roaming support staff, medical personnel, and festival operations teams will be active throughout the grounds during all event hours."
+    },
+    {
+      "tag": "p",
+      "text": "If you:"
+    },
+    {
+      "tag": "li",
+      "text": "Feel overwhelmed"
+    },
+    {
+      "tag": "li",
+      "text": "Need assistance"
+    },
+    {
+      "tag": "li",
+      "text": "Lose your group"
+    },
+    {
+      "tag": "li",
+      "text": "Need medical help"
+    },
+    {
+      "tag": "li",
+      "text": "Feel unsafe or uncomfortable"
+    },
+    {
+      "tag": "p",
+      "text": "Please approach any staff member immediately."
+    },
+    {
+      "tag": "p",
+      "text": "Medical Services"
+    },
+    {
+      "tag": "p",
+      "text": "Medical tents and EMT teams will be located throughout the festival grounds and available all weekend."
+    },
+    {
+      "tag": "p",
+      "text": "Please seek medical attention immediately if you or someone around you experiences:"
+    },
+    {
+      "tag": "li",
+      "text": "Dizziness"
+    },
+    {
+      "tag": "li",
+      "text": "Dehydration"
+    },
+    {
+      "tag": "li",
+      "text": "Heat exhaustion"
+    },
+    {
+      "tag": "li",
+      "text": "Difficulty breathing"
+    },
+    {
+      "tag": "li",
+      "text": "Panic or distress"
+    },
+    {
+      "tag": "li",
+      "text": "Vomiting"
+    },
+    {
+      "tag": "li",
+      "text": "Unresponsiveness"
+    },
+    {
+      "tag": "p",
+      "text": "Your safety is always the priority."
+    },
+    {
+      "tag": "p",
+      "text": "Alcohol & Substance Awareness"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest has a strict zero-tolerance policy regarding illegal substances."
+    },
+    {
+      "tag": "p",
+      "text": "If you choose to drink alcohol, please do so responsibly and know your limits. Heat, long festival hours, and dehydration can intensify alcohol consumption very quickly."
+    },
+    {
+      "tag": "p",
+      "text": "Take Care of Each Other"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is a community experience."
+    },
+    {
+      "tag": "p",
+      "text": "Please:"
+    },
+    {
+      "tag": "li",
+      "text": "Respect one another"
+    },
+    {
+      "tag": "li",
+      "text": "Check in on your friends"
+    },
+    {
+      "tag": "li",
+      "text": "Seek help immediately if someone appears unwell"
+    },
+    {
+      "tag": "p",
+      "text": "You will never get in trouble for helping someone receive medical attention."
+    },
+    {
+      "tag": "p",
+      "text": "We want everyone to leave the festival safely with incredible memories from the weekend."
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

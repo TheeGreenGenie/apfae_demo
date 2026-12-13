@@ -1,0 +1,130 @@
+{
+  "route": "/copy-of-guide",
+  "status": 200,
+  "title": "GUIDE2",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "What's Available On-Site"
+    },
+    {
+      "tag": "h2",
+      "text": "Food & Drinks"
+    },
+    {
+      "tag": "p",
+      "text": "We're bringing the flavor.\nYou'll find a curated selection of food and drink vendors throughout the festival grounds, offering everything from Caribbean bites and African street food to vegan options and sweet treats.\nMobile vendors will also be moving through the crowd with water and snacks."
+    },
+    {
+      "tag": "h2",
+      "text": "Bars & Alcohol"
+    },
+    {
+      "tag": "p",
+      "text": "Our bar areas will serve beer, cocktails, and premium spirits throughout the day.\nYou must be 21+ with valid ID to purchase or consume alcohol. Service hours may vary by location."
+    },
+    {
+      "tag": "h2",
+      "text": "Merch Booth"
+    },
+    {
+      "tag": "p",
+      "text": "Grab exclusive Afro Plus Fest merch while supplies last.\nWe'll have T-shirts, hoodies, accessories, artist gear, and more available on-site. Make sure to stop by early—and keep an eye out for limited drops."
+    },
+    {
+      "tag": "h3",
+      "text": "payment"
+    },
+    {
+      "tag": "h3",
+      "text": "Credit, debit, Apple Pay, Google Pay, and Samsung Pay are all accepted. Afro Plus Fest is a cashless event."
+    },
+    {
+      "tag": "h3",
+      "text": "Lost & Found"
+    },
+    {
+      "tag": "p",
+      "text": "Lost something? We've got you."
+    },
+    {
+      "tag": "p",
+      "text": "On-Site Lost & Found Locations:"
+    },
+    {
+      "tag": "li",
+      "text": "Interior Lost & Found: Near the main entrance"
+    },
+    {
+      "tag": "li",
+      "text": "Exterior Lost & Found: Next to the box office"
+    },
+    {
+      "tag": "p",
+      "text": "Hours of Operation:"
+    },
+    {
+      "tag": "li",
+      "text": "Sunday, August 31: 1 PM – 10 PM (Interior)"
+    },
+    {
+      "tag": "p",
+      "text": "After the Event:\nUnclaimed items like phones, wallets, IDs, and tech will be handled through our digital Lost & Found system. We'll post full retrieval info after the fest. No in-person pickups will be available post-event."
+    },
+    {
+      "tag": "h3",
+      "text": "Cash Exchange"
+    },
+    {
+      "tag": "h3",
+      "text": "Afro Plus Fest is 100% cashless.\nIf you bring cash, you can exchange it on-site for a prepaid card usable at any food, drink, or merch vendor."
+    },
+    {
+      "tag": "h3",
+      "text": "Info Booths"
+    },
+    {
+      "tag": "p",
+      "text": "Need help or have questions?\nVisit one of our Info Booths near the main entrance."
+    },
+    {
+      "tag": "p",
+      "text": "Staff will be available to assist with festival details, directions, and anything else you need to know while on-site."
+    },
+    {
+      "tag": "h3",
+      "text": "Safety & Medical"
+    },
+    {
+      "tag": "p",
+      "text": "We're here to make sure everyone has a safe and enjoyable time.\nMedical teams and licensed security will be present throughout the event. If you or someone around you needs help, find the nearest event staff member or visit the designated First Aid stations marked on the map."
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

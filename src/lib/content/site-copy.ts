@@ -46,15 +46,18 @@ export const pillars: Pillar[] = [
 
 /** Where each new page's content comes from on the current Wix site (plan §12). Shown to reviewers. */
 export const legacySources: Record<string, string[]> = {
-  "fest/": ["/afroplusfest", "/copy-of-afro-fest"],
+  "fest/": ["/afroplusfest", "/copy-of-afro-fest", "/eventsweek", "/afroplusweek"],
+  "fest/history/": ["/afroplusfest"],
+  "about/gallery/": ["/team-1"],
   "fest/lineup/": ["/afroplusfest"],
   "fest/tickets/": ["/viptables"],
   "fest/guide/": ["/team-3", "/copy-of-travel"],
   "fest/guide/travel/": ["/travel", "/hotelparking"],
   "fest/guide/accessibility/": ["/copy-of-guide-page3"],
   "fest/guide/safety/": ["/copy-of-guide-page2"],
-  "fest/guide/amenities/": ["/copy-of-guide", "/copy-of-guide-page", "/copy-of-guide-page4", "/lockers"],
-  "fest/faq/": ["/faqs", "/copy-of-guide2", "/copy-of-guide-page5"],
+  "fest/guide/amenities/": ["/copy-of-guide", "/copy-of-guide-page", "/lockers"],
+  "fest/guide/wristbands/": ["/copy-of-guide-page4"],
+  "fest/faq/": ["/faqs", "/copy-of-guide2", "/copy-of-guide-page5", "/team-3"],
   "events/history/": ["/team-1", "/eventsweek", "/afroplusweek", "/houston", "/copy-of-afro-houston", "/afropiano", "/lagosdc", "/lagos-island", "/copy-of-lagos-island"],
   "sponsors/": ["/afrosponsor", "/contact-8-1"],
   "vendors/": ["/vendor", "/vendors"],

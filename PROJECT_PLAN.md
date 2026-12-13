@@ -31,12 +31,14 @@
 
 ### Four required demo experiences
 
-- [ ] `Website — Evolution` (in progress: shell, nav, home, events, about, contact built; guide/FAQ/sponsor/vendor content still to migrate): a cleaner, more usable version of the current `.com` experience.
+- [x] `Website — Evolution`: a cleaner, more usable version of the current `.com` experience.
 - [ ] `Website — Revamp`: a new, immersive brand and events experience.
 - [ ] `App — Evolution`: a more complete and polished version of the current `.app` experience.
 - [ ] `App — Revamp`: a deeper multi-event product with discovery, live, and archive modes.
 
 ## 2. Preliminary audit findings
+
+> Full list of fixable current-site issues found during the build: `docs/current-site-issues.md`.
 
 ### `theafroplus.com`
 
@@ -151,7 +153,7 @@
 - [ ] Prefer official press kits, team-provided originals, and licensed artist photography over search-engine thumbnails.
 - [x] ~~Use Google/Image Search for discovery only.~~ Demo: publicly found assets are acceptable (internal use). **Before public release:** replace or clear every asset; being publicly visible does not make an image free to use.
 - [ ] Before public release: use team-supplied originals or placeholders where usage rights cannot be established.
-- [ ] Copy used images into the build rather than hotlinking (event artwork is currently hotlinked from the festival app).
+- [x] Copy used images into the build rather than hotlinking (event artwork is currently hotlinked from the festival app).
 
 ### Assets to request from the team
 
@@ -208,19 +210,19 @@
 - [x] Implement the separate lifecycle fields above, with a pure function that derives what to show.
 - [ ] Support `postponed` and `cancelled` without deleting the event.
 - [x] Compare start/end as absolute instants (ISO 8601 with offset); use the event's IANA timezone for *display* and for date-only fields such as "today's schedule".
-- [ ] Move an ended event out of current/upcoming listings automatically.
-- [ ] Preserve its stable detail URL after archival.
-- [ ] Show a configurable no-events state when current/upcoming events are empty.
-- [ ] Prevent stale `Buy Tickets` calls to action after sales close.
-- [ ] Replace the stale festival CTA with `Afro Plus Fest 2027 — Coming Soon` until approved ticket data exists.
+- [x] Move an ended event out of current/upcoming listings automatically.
+- [x] Preserve its stable detail URL after archival.
+- [x] Show a configurable no-events state when current/upcoming events are empty.
+- [x] Prevent stale `Buy Tickets` calls to action after sales close.
+- [x] Replace the stale festival CTA with `Afro Plus Fest 2027 — Coming Soon` until approved ticket data exists.
 - [ ] Add an override for operational staff when timing or venue conditions change.
 - [ ] Log automated and manual status transitions in the eventual production system.
 
 ### Demo implementation of lifecycle
 
-- [ ] Use deterministic fixture dates or a demo clock so reviewers can see upcoming, live, and archived states.
-- [ ] Include a developer/demo control to simulate lifecycle states without changing production data.
-- [ ] Do not depend on a cron process for the GitHub Pages demo.
+- [x] Use deterministic fixture dates or a demo clock so reviewers can see upcoming, live, and archived states.
+- [x] Include a developer/demo control to simulate lifecycle states without changing production data.
+- [x] Do not depend on a cron process for the GitHub Pages demo.
 - [ ] If dynamic demo freshness is desired, use a scheduled GitHub Action to rebuild safe public data.
 - [ ] For production, prefer the existing Supabase backend and scheduled database/edge jobs after repository review.
 
@@ -327,7 +329,7 @@
 - [x] Repair contact information and real social links.
 - [x] Add desktop ticket/event CTAs where mobile currently has links.
 - [x] Replace the footer credit with `Created by Swipas International`, subject to approval.
-- [ ] Consolidate festival guide and FAQ content without losing important answers.
+- [x] Consolidate festival guide and FAQ content without losing important answers.
 - [x] Add a horizontally browsable festival-history album.
 - [x] Add current/upcoming event cards with dates, location, status, and ticket state.
 - [x] Add a meaningful empty state for periods with no active events.
@@ -483,7 +485,7 @@
 - [ ] LinkedIn: the .com link (`il.linkedin.com/theafroplus`) is broken; get the correct page from the team.
 - [ ] Current-site bugs to report: the .com mobile TikTok link is missing `@` (lands on TikTok's 404 page); the desktop footer links to Wix's own social accounts.
 - [ ] Confirm which Google Forms, Airtable forms, and Jotform flows remain active.
-- [ ] Show closed applications as closed rather than leaving stale forms active.
+- [x] Show closed applications as closed rather than leaving stale forms active.
 - [ ] Add spam protection and consent language to eventual production forms.
 - [ ] Add success, validation, failure, and retry states.
 - [ ] Do not process real form submissions in the public static demo unless separately approved.

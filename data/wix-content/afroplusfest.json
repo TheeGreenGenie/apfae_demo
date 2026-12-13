@@ -1,0 +1,281 @@
+{
+  "route": "/afroplusfest",
+  "status": 200,
+  "title": "AFRO+FEST",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "afro plus fest is in"
+    },
+    {
+      "tag": "p",
+      "text": "THE EAST COAST'S FIRST LARGE-SCALE FESTIVAL"
+    },
+    {
+      "tag": "p",
+      "text": "AN ALL AGES EVENT"
+    },
+    {
+      "tag": "p",
+      "text": "DEVOTED TO GLOBAL BLACK MUSIC"
+    },
+    {
+      "tag": "p",
+      "text": "AUGUST 31ST | WASHINGTON DC"
+    },
+    {
+      "tag": "p",
+      "text": "A celebration of global Black music and culture."
+    },
+    {
+      "tag": "p",
+      "text": "GUNNA"
+    },
+    {
+      "tag": "p",
+      "text": "ASAKE"
+    },
+    {
+      "tag": "p",
+      "text": "WIZKID"
+    },
+    {
+      "tag": "p",
+      "text": "SHENSEEA"
+    },
+    {
+      "tag": "p",
+      "text": "UNCLE WAFFLES"
+    },
+    {
+      "tag": "p",
+      "text": "MACHEL"
+    },
+    {
+      "tag": "p",
+      "text": "MONTANO"
+    },
+    {
+      "tag": "p",
+      "text": "WANDE COAL"
+    },
+    {
+      "tag": "p",
+      "text": "DJ TUNEZ"
+    },
+    {
+      "tag": "p",
+      "text": "FOGGIE RAW"
+    },
+    {
+      "tag": "p",
+      "text": "TXC"
+    },
+    {
+      "tag": "p",
+      "text": "GABZY"
+    },
+    {
+      "tag": "p",
+      "text": "SHY"
+    },
+    {
+      "tag": "p",
+      "text": "GLIZZY"
+    },
+    {
+      "tag": "p",
+      "text": "LESS THAN 1000 TICKETS LEFT\nLOW TICKET ALERT"
+    },
+    {
+      "tag": "p",
+      "text": "Included with General Admission:"
+    },
+    {
+      "tag": "li",
+      "text": "BUDDY PASS TICKETS (2 MIN)\n($104 ALL IN)"
+    },
+    {
+      "tag": "li",
+      "text": "SINGLE TICKETS\n($115 ALL IN)"
+    },
+    {
+      "tag": "li",
+      "text": "Unforgettable live performances from chart-topping artists across Afrobeats, Dancehall, Amapiano, Hip-Hop, and Soca"
+    },
+    {
+      "tag": "li",
+      "text": "Access to curated food vendors and food trucks serving flavors from across the Diaspora"
+    },
+    {
+      "tag": "li",
+      "text": "Entry to the Afro Plus Marketplace featuring exclusive merch, limited drops, and top Black-owned brands"
+    },
+    {
+      "tag": "li",
+      "text": "Interactive brand activations, contests, and giveaways throughout the day"
+    },
+    {
+      "tag": "li",
+      "text": "Bar access for guests 21+ with specialty cocktails, beer, and more available for purchase"
+    },
+    {
+      "tag": "li",
+      "text": "Non-stop vibes from top DJs between sets to keep the energy high"
+    },
+    {
+      "tag": "li",
+      "text": "Photo moments and immersive art installations designed to be seen, snapped, and shared"
+    },
+    {
+      "tag": "p",
+      "text": "Silver VIP Admission Includes:"
+    },
+    {
+      "tag": "li",
+      "text": "SINGLE TICKETS - $199.99+ Fees"
+    },
+    {
+      "tag": "li",
+      "text": "The SILVER VIP Ticket includes everything offered in GA+, plus elevated perks to enhance your festival experience:"
+    },
+    {
+      "tag": "li",
+      "text": "Front-of-stage viewing for all performances"
+    },
+    {
+      "tag": "li",
+      "text": "Dedicated VIP entrance lanes for faster check-in"
+    },
+    {
+      "tag": "li",
+      "text": "Complimentary Afro Plus souvenir upon entry"
+    },
+    {
+      "tag": "li",
+      "text": "VIP exclusive Giveaways"
+    },
+    {
+      "tag": "li",
+      "text": "Discount at Official Merch Booth"
+    },
+    {
+      "tag": "li",
+      "text": "Concierge & VIP Hosts Available"
+    },
+    {
+      "tag": "li",
+      "text": "Exclusive photo moments and content capture activations"
+    },
+    {
+      "tag": "li",
+      "text": "Access to the exclusive GA+ Lounge, featuring limited seating, shaded areas, premium activations, and elevated vibes."
+    },
+    {
+      "tag": "p",
+      "text": "Included In GA+"
+    },
+    {
+      "tag": "li",
+      "text": "GROUP TICKETS- $139.99+ Fees"
+    },
+    {
+      "tag": "li",
+      "text": "SINGLE TICKETS- $149.99+ Fees"
+    },
+    {
+      "tag": "li",
+      "text": "The GA+ Ticket includes everything offered in General Admission, plus elevated perks to enhance your festival experience:"
+    },
+    {
+      "tag": "li",
+      "text": "Dedicated GA+ entry lane for quicker access to the festival"
+    },
+    {
+      "tag": "li",
+      "text": "GA+ Exclusive Giveaways"
+    },
+    {
+      "tag": "li",
+      "text": "Access to premium food vendors and upgraded bar service within the GA+ area"
+    },
+    {
+      "tag": "p",
+      "text": "Gold VIP Admission Includes:"
+    },
+    {
+      "tag": "li",
+      "text": "SINGLE TICKETS - $229.99+ Fees"
+    },
+    {
+      "tag": "li",
+      "text": "Unlimited access to both the VIP Lounge and GA+ Lounge, featuring limited seating, shaded retreat areas, premium brand activations, upscale bar service, and an elevated festival atmosphere."
+    },
+    {
+      "tag": "li",
+      "text": "Access to private bars with premium drink options (for purchase)"
+    },
+    {
+      "tag": "li",
+      "text": "Access to exclusive VIP food vendors"
+    },
+    {
+      "tag": "li",
+      "text": "VIP Exclusive Giveaways"
+    },
+    {
+      "tag": "li",
+      "text": "Priority access or discounts to official Afro Plus Fest after-party"
+    },
+    {
+      "tag": "p",
+      "text": "To play, press and hold the enter key. To stop, release the enter key."
+    },
+    {
+      "tag": "h2",
+      "text": "FEATURED IN"
+    }
+  ],
+  "links": [
+    "https://afroplus.frontgatetickets.com/",
+    "https://youtu.be/rajEOWsPhhY?si=I5helUWDn_WRHmcb",
+    "https://youtu.be/7WU__JQuB8g?si=A_6CYKEr840V0zHD",
+    "https://www.youtube.com/watch?v=HLnf2Hz7uNQ&amp;pp=ygUGd2l6a2lk",
+    "https://youtu.be/rJwEphsNVH8?si=7lGY60HmivyNRUqW",
+    "https://youtu.be/Ue4G12_m5eI?si=mVOLVLg5BzM4-pOi",
+    "https://youtu.be/8ueJ5oPRQdk?si=NP-Zjkg06OEmMgMX",
+    "https://youtu.be/kbvlfT3SRHs?si=D7OmqpDfEkODfjJa",
+    "https://youtu.be/DB_mFtKmotA?si=nQM_NRR8Z0YrKiiR",
+    "https://youtu.be/zrW2Zap7R4k?si=j1w5tSRNcUbMp0om",
+    "https://youtu.be/yBptBme_Mdg?si=qbqemTkhpNAIuQsX",
+    "https://www.essence.com/music/afro-plus-fest-dc-2025/",
+    "https://www.rap-up.com/article/gunna-asake-headline-inaugural-afro-fest-2025",
+    "https://grungecake.com/gunna-asake-headline-afro-fest-washington-dc-announcement/articles/127438",
+    "https://uproxx.com/music/gunna-asake-headline-2025-afro-fest/",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

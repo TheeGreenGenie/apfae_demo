@@ -1,0 +1,338 @@
+{
+  "route": "/copy-of-guide-page3",
+  "status": 200,
+  "title": "ACCESSIBILITY",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "ACCESSIBILITY"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is committed to creating an inclusive and accessible festival experience for all guests. We are continuously working to improve accessibility across the festival grounds and guest experience."
+    },
+    {
+      "tag": "p",
+      "text": "If you have accessibility-related questions not covered here, please contact our team prior to the event. We welcome feedback and will do our best to accommodate guests with disabilities and accessibility needs."
+    },
+    {
+      "tag": "p",
+      "text": "Wheelchair Accessibility"
+    },
+    {
+      "tag": "p",
+      "text": "Northwest Stadium Festival Grounds is navigable for guests with mobility disabilities. The festival grounds consist primarily of paved surfaces with some outdoor terrain throughout the footprint."
+    },
+    {
+      "tag": "p",
+      "text": "Accessible routes will connect:"
+    },
+    {
+      "tag": "li",
+      "text": "Festival entrances"
+    },
+    {
+      "tag": "li",
+      "text": "Parking areas"
+    },
+    {
+      "tag": "li",
+      "text": "Viewing platforms"
+    },
+    {
+      "tag": "li",
+      "text": "Food & beverage areas"
+    },
+    {
+      "tag": "li",
+      "text": "Activation zones"
+    },
+    {
+      "tag": "li",
+      "text": "Restrooms"
+    },
+    {
+      "tag": "li",
+      "text": "VIP & GA+ areas"
+    },
+    {
+      "tag": "p",
+      "text": "Guests should be prepared for outdoor conditions including heat, weather changes, and uneven surfaces in select areas."
+    },
+    {
+      "tag": "p",
+      "text": "We encourage guests to bring personal mobility devices, wheelchairs, scooters, walkers, canes, or crutches as needed."
+    },
+    {
+      "tag": "p",
+      "text": "Please note:"
+    },
+    {
+      "tag": "li",
+      "text": "Afro Plus Fest will not provide wheelchair or scooter rentals"
+    },
+    {
+      "tag": "li",
+      "text": "Guests should bring all necessary charging equipment and accessories"
+    },
+    {
+      "tag": "p",
+      "text": "Accessible Parking"
+    },
+    {
+      "tag": "p",
+      "text": "Limited ADA parking will be available onsite on a first-come, first-served basis."
+    },
+    {
+      "tag": "p",
+      "text": "Requirements:"
+    },
+    {
+      "tag": "li",
+      "text": "Valid ADA placard, permit, or license plate"
+    },
+    {
+      "tag": "li",
+      "text": "Festival parking pass"
+    },
+    {
+      "tag": "li",
+      "text": "ADA credential holder must be present in vehicle"
+    },
+    {
+      "tag": "p",
+      "text": "Parking inventory is limited and expected to sell out."
+    },
+    {
+      "tag": "p",
+      "text": "Accessible Entry"
+    },
+    {
+      "tag": "p",
+      "text": "Dedicated accessible entry lanes will be available at festival entrances."
+    },
+    {
+      "tag": "p",
+      "text": "Guests requiring accessibility services should proceed through the ADA/Accessibility entry lane and then visit the Accessibility Services Hub after entering the festival grounds."
+    },
+    {
+      "tag": "p",
+      "text": "Accessibility Services Hub"
+    },
+    {
+      "tag": "p",
+      "text": "Accessibility Services Hubs will be available onsite to assist guests requiring accommodations or accessibility-related support."
+    },
+    {
+      "tag": "p",
+      "text": "At the hub, guests may:"
+    },
+    {
+      "tag": "li",
+      "text": "Request accessibility accommodations"
+    },
+    {
+      "tag": "li",
+      "text": "Receive accessibility wristbands"
+    },
+    {
+      "tag": "li",
+      "text": "Ask questions regarding festival accessibility"
+    },
+    {
+      "tag": "li",
+      "text": "Receive information regarding accessible viewing areas and services"
+    },
+    {
+      "tag": "p",
+      "text": "Accessible Viewing Areas"
+    },
+    {
+      "tag": "p",
+      "text": "Accessible viewing areas will be available at designated stages throughout the festival."
+    },
+    {
+      "tag": "p",
+      "text": "Viewing area policies:"
+    },
+    {
+      "tag": "li",
+      "text": "Seating is first-come, first-served"
+    },
+    {
+      "tag": "li",
+      "text": "Guests may not save spaces"
+    },
+    {
+      "tag": "li",
+      "text": "Companion access may be limited during peak capacity"
+    },
+    {
+      "tag": "li",
+      "text": "Smoking is prohibited within viewing areas"
+    },
+    {
+      "tag": "p",
+      "text": "Service Animals"
+    },
+    {
+      "tag": "p",
+      "text": "Service animals are permitted throughout the festival grounds."
+    },
+    {
+      "tag": "p",
+      "text": "Pets, emotional support animals, therapy animals, and companion animals are not permitted."
+    },
+    {
+      "tag": "p",
+      "text": "All service animals:"
+    },
+    {
+      "tag": "li",
+      "text": "Must remain under handler control at all times"
+    },
+    {
+      "tag": "li",
+      "text": "Must be leashed, harnessed, or otherwise controlled"
+    },
+    {
+      "tag": "li",
+      "text": "Must be housebroken"
+    },
+    {
+      "tag": "li",
+      "text": "May require verification through the Accessibility Services Hub prior to entry"
+    },
+    {
+      "tag": "p",
+      "text": "Handlers are fully responsible for their service animals throughout the event."
+    },
+    {
+      "tag": "p",
+      "text": "Effective Communication Requests"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest accepts requests for accessibility-related communication accommodations including:"
+    },
+    {
+      "tag": "li",
+      "text": "Large-print materials"
+    },
+    {
+      "tag": "li",
+      "text": "Guided assistance"
+    },
+    {
+      "tag": "li",
+      "text": "Assistive listening accommodations"
+    },
+    {
+      "tag": "li",
+      "text": "Other accessibility support services"
+    },
+    {
+      "tag": "p",
+      "text": "Requests should be submitted at least 30 days prior to the event to allow adequate preparation time."
+    },
+    {
+      "tag": "p",
+      "text": "Medical Services"
+    },
+    {
+      "tag": "p",
+      "text": "Medical tents and EMT teams will be available throughout the festival grounds during all event hours."
+    },
+    {
+      "tag": "p",
+      "text": "If you require medical assistance at any time, please notify:"
+    },
+    {
+      "tag": "li",
+      "text": "Festival staff"
+    },
+    {
+      "tag": "li",
+      "text": "Security personnel"
+    },
+    {
+      "tag": "li",
+      "text": "Medical teams"
+    },
+    {
+      "tag": "li",
+      "text": "Guest experience staff"
+    },
+    {
+      "tag": "p",
+      "text": "Special Dietary Needs"
+    },
+    {
+      "tag": "p",
+      "text": "Food vendors throughout the festival will offer a variety of dietary options, including vegetarian, vegan, and gluten-free selections where available."
+    },
+    {
+      "tag": "p",
+      "text": "Prescription Medications"
+    },
+    {
+      "tag": "p",
+      "text": "Prescription medications are permitted only when:"
+    },
+    {
+      "tag": "li",
+      "text": "In original labeled containers"
+    },
+    {
+      "tag": "li",
+      "text": "Matching the guest's government-issued ID"
+    },
+    {
+      "tag": "li",
+      "text": "Brought in reasonable quantities for personal use"
+    },
+    {
+      "tag": "p",
+      "text": "All medications are subject to security and medical review upon entry."
+    },
+    {
+      "tag": "p",
+      "text": "Questions & Support"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is committed to continually improving accessibility across the event experience."
+    },
+    {
+      "tag": "p",
+      "text": "We encourage guests requiring accommodations or additional support to contact the festival team in advance whenever possible."
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

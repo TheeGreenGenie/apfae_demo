@@ -1,0 +1,191 @@
+{
+  "route": "/travel",
+  "status": 200,
+  "title": "TRAVEL",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "LOCATION"
+    },
+    {
+      "tag": "p",
+      "text": "Northwest Stadium Festival Grounds\n1600 Ring Rd\nLandover, MD 20785"
+    },
+    {
+      "tag": "h2",
+      "text": "HOTELS"
+    },
+    {
+      "tag": "p",
+      "text": "Book discounted hotels near the venue. We've partnered with top hotels near the festival to offer you exclusive discounts and the best rates. Secure your stay now and enjoy a hassle-free festival experience just minutes away!"
+    },
+    {
+      "tag": "h2",
+      "text": "PUBLIC TRANSIT"
+    },
+    {
+      "tag": "p",
+      "text": "Metro"
+    },
+    {
+      "tag": "p",
+      "text": "You can travel to the stadium via public transportation using the Metrorail system. Just take the Blue or Silver Lines to the Morgan Boulevard Metro Station. The Morgan Boulevard Station is located on Garrett Morgan Boulevard and approximately a 1-mile (20min) walking distance to the stadium. Please note that there are no shuttles from the station to the stadium unless you need a Metro Access van, which can be scheduled in advance of Northwest Stadium events through Metro Access. Trips can be scheduled online or by contacting WMATA by phone. Metro Access Vans will drop off and pick up at Gate A and Gate E pre- and post-event.\nFor more information, visit the Washington Metropolitan Area Transit Authority website at www.wmata.com."
+    },
+    {
+      "tag": "h2",
+      "text": "RIDE SHARE LOT POWERED BY LYFT"
+    },
+    {
+      "tag": "p",
+      "text": "Using Rideshare?\nRideshare pick-up/drop-off is located in the Red Zone Lot.\nRide Share users are advised NOT to request a pick-up at the stadium after the game or event. Ride Share drivers generally will not accept rides due to the traffic surrounding the stadium after an event. Ride Share users are recommended to use the Metro to travel home or travel a stop or two and request a pick-up from a Metro station away from the stadium."
+    },
+    {
+      "tag": "p",
+      "text": "Please allow additional travel time during peak festival hours and plan accordingly."
+    },
+    {
+      "tag": "p",
+      "text": "For routes and schedules, visit:\nhttps://www.wmata.com"
+    },
+    {
+      "tag": "h2",
+      "text": "PARKING"
+    },
+    {
+      "tag": "p",
+      "text": "3 Day Weekend Parking Starts at $100"
+    },
+    {
+      "tag": "p",
+      "text": "Where is festival parking located?\nFestival parking will take place throughout designated Northwest Stadium lots surrounding the festival grounds."
+    },
+    {
+      "tag": "p",
+      "text": "Can I pre-purchase parking?\nYes. Pre-purchasing parking is strongly encouraged as lots may sell out in advance. Click here for purchase details"
+    },
+    {
+      "tag": "p",
+      "text": "How much is parking?"
+    },
+    {
+      "tag": "li",
+      "text": "3-Day Weekend Parking — $100"
+    },
+    {
+      "tag": "p",
+      "text": "What time do parking lots open?\nFestival parking lots will open prior to gates opening each day."
+    },
+    {
+      "tag": "p",
+      "text": "Is overnight parking allowed?\nNo overnight parking will be permitted."
+    },
+    {
+      "tag": "p",
+      "text": "Can I rideshare to the festival?\nYes. Uber, Lyft, taxis, and private drop-offs should use the designated rideshare area near the festival"
+    },
+    {
+      "tag": "p",
+      "text": "entrance."
+    },
+    {
+      "tag": "p",
+      "text": "Where is rideshare located?\nThe designated rideshare pick-up/drop-off area will be located near the festival entrance and accessible throughout event hours."
+    },
+    {
+      "tag": "p",
+      "text": "Will ADA parking be available?\nYes. Limited ADA parking will be available onsite for guests with valid ADA credentials on a first-come, first-served basis."
+    },
+    {
+      "tag": "p",
+      "text": "Do I need an ADA parking pass?\nYes. Guests must have:"
+    },
+    {
+      "tag": "li",
+      "text": "A festival parking pass"
+    },
+    {
+      "tag": "li",
+      "text": "Valid ADA placard, permit, or license plate"
+    },
+    {
+      "tag": "p",
+      "text": "The ADA credential holder must be present in the vehicle."
+    },
+    {
+      "tag": "p",
+      "text": "Will there be ADA drop-off access?\nYes. ADA guests using rideshare or private drop-off may use the designated ADA drop-off area near the entrance."
+    },
+    {
+      "tag": "p",
+      "text": "Can I buy parking day-of?\nLimited parking may be available day-of depending on inventory, but advance purchase is strongly recommended."
+    },
+    {
+      "tag": "p",
+      "text": "Should I use Metro or rideshare instead?\nYes. Due to expected attendance and traffic volume, Metro and rideshare are highly encouraged whenever possible."
+    },
+    {
+      "tag": "p",
+      "text": "Where can I buy parking passes?\nParking passes will be available through TheAfroPlus.com beginning on-sale day."
+    },
+    {
+      "tag": "p",
+      "text": "Will parking sell out?\nYes. Parking inventory is limited and expected to sell out in advance based on projected attendance"
+    },
+    {
+      "tag": "h2",
+      "text": "ADA PICK-UP / DROP-OFF"
+    },
+    {
+      "tag": "p",
+      "text": "If you are using a friend, rideshare service, taxi, or private vehicle for ADA drop-off/pick-up, please direct them to the designated ADA parking/drop-off area."
+    },
+    {
+      "tag": "p",
+      "text": "When arriving, notify staff/security that you are assisting an ADA guest."
+    },
+    {
+      "tag": "p",
+      "text": "Please do not remain parked in ADA drop-off areas unless attending the festival with proper credentials, as space is limited for festival attendees requiring accessibility accommodations."
+    },
+    {
+      "tag": "p",
+      "text": "If ADA parking reaches capacity, we recommend ADA guests be dropped off first before the driver parks in General Parking."
+    },
+    {
+      "tag": "p",
+      "text": "Please meet at the ADA entrance before entering the festival grounds."
+    }
+  ],
+  "links": [
+    "https://crewfare.com/events/afro-plus-festival-26?utm_source=afro-plus-26&amp;utm_medium=referral&amp;utm_campaign=ticket_page",
+    "https://www.wmata.com/rider-guide/stations/morgan-blvd.cfm#hours",
+    "https://www.wmata.com/",
+    "https://seatgeek.com/afro-plus-festival-tickets/parking/2026-09-04-10-am/18237487",
+    "https://seatgeek.com/afro-plus-festival-tickets/parking",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

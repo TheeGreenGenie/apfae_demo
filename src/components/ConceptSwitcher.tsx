@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { concepts } from "@/lib/concepts";
+import { DemoClock } from "./DemoClock";
 
 /** Persistent, unobtrusive reviewer bar shown on every concept page. */
 export function ConceptSwitcher({ current }: { current?: string }) {
@@ -15,6 +16,7 @@ export function ConceptSwitcher({ current }: { current?: string }) {
           </li>
         ))}
       </ul>
+      <DemoClock />
     </nav>
   );
 }

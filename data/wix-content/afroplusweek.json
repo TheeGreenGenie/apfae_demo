@@ -1,0 +1,51 @@
+{
+  "route": "/afroplusweek",
+  "status": 200,
+  "title": "AFRO PLUS WEEK",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "OFFICIAL PRE PARTIES & AFTER PARTIES"
+    },
+    {
+      "tag": "p",
+      "text": "Join us for the official Afro+ Week Pre-Parties and After-Parties, featuring the region's top venues, DJs, artists, and unforgettable nightlife experiences throughout Labor Day Weekend."
+    },
+    {
+      "tag": "p",
+      "text": "Official events. Official venues. One unforgettable weekend."
+    },
+    {
+      "tag": "p",
+      "text": "🎟️ Festival tickets and party tickets are sold separately unless otherwise noted."
+    }
+  ],
+  "links": [
+    "https://linktr.ee/afroplusfest",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

@@ -5,18 +5,33 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { NavGroup } from "@/lib/navigation";
+import type { AfroEvent } from "@/lib/content-model/types";
+import { getDisplayState } from "@/lib/content-model/lifecycle";
+import { useDemoNow } from "@/lib/demo-clock";
 import wordmark from "@/assets/afroplus-wordmark.webp";
 import { ThemeToggle } from "./ThemeToggle";
 
 interface Props {
   base: string;
   nav: NavGroup[];
-  cta: { label: string; href: string; external?: boolean } | null;
+  /** The festival drives the contextual CTA: updates sign-up before sales, tickets during sales. */
+  fest?: AfroEvent;
+}
+
+function useFestCta(fest?: AfroEvent) {
+  const now = useDemoNow();
+  if (!fest) return null;
+  const cta = getDisplayState(fest, now).ticketCta;
+  if (!cta) return null;
+  const year = fest.title.match(/\d{4}/)?.[0] ?? "";
+  const isSignup = cta.url === fest.tickets?.signupUrl;
+  return { label: isSignup ? `Fest ${year} updates` : `Fest ${year} tickets`, href: cta.url, external: true };
 }
 
 const FOCUSABLE = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
-export function SiteHeader({ base, nav, cta }: Props) {
+export function SiteHeader({ base, nav, fest }: Props) {
+  const cta = useFestCta(fest);
   const pathname = usePathname();
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);

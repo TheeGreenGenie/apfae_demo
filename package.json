@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "build:pages": "cross-env PAGES_BASE_PATH=/apfae_demo next build",
+    "build": "next build && node scripts/flatten-rsc-segments.mjs out",
+    "build:pages": "cross-env PAGES_BASE_PATH=/apfae_demo next build && node scripts/flatten-rsc-segments.mjs out",
     "typecheck": "next typegen && tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run"

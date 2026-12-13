@@ -11,7 +11,7 @@ cleared for use.**
 | `1691433712861.jpg` | AFRO PLUS stacked logo, small (~200px) | Provided by project owner (public) | Stacked logo reference (low-res; request SVG) |
 | `OIP.webp` | Afro+ Fest "Washington DC", presented by Events DC | Provided by project owner (search) | Festival sub-brand reference |
 | `AFRO-FESTlineup-1.jpg` | Afro+ Fest 2025 lineup poster (Aug 31, 2025, RFK Festival Grounds) | Provided by project owner | History archive, 2025 |
-| `OIP (1).webp` | Afro+ Fest 2024 lineup poster (Sept 4–6, 2024, Northwest Stadium Complex), low-res | Provided by project owner (search) | History archive, 2024 (request high-res) |
+| `OIP (1).webp` | Afro+ Fest **2026** lineup poster (Sept 4–6, Labor Day 2026, Northwest Stadium Complex; Davido, Tems, Wizkid), low-res | Provided by project owner (search) | History archive, 2026 (request high-res) |
 | `Screenshot … 213942.png` | Accra II Miami × Chale Boyz key art (GH@70, Ocean Dr) | Provided by project owner | Accra II Miami event page |
 | `Screenshot … 214042.png` | Accra II Miami "Loading… / Press Start" screen | Provided by project owner | Reference for the game-style entrance concept |
 | `Screenshot … 214107.png` | Alternate "Accra to Miami" logo | Provided by project owner | Naming/variant reference |

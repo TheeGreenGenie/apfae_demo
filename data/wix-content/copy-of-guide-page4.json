@@ -1,0 +1,166 @@
+{
+  "route": "/copy-of-guide-page4",
+  "status": 200,
+  "title": "WRISTBANDS",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "WRISTBANDS"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest has upgraded to RFID wristbands for 2026 to improve entry speed, security, and the overall guest experience throughout the festival weekend."
+    },
+    {
+      "tag": "p",
+      "text": "Your RFID wristband is your official entry credential for Afro Plus Fest and is designed to be worn for the entire festival weekend."
+    },
+    {
+      "tag": "p",
+      "text": "DO NOT put on or tighten your wristband until festival day. Once tightened, the wristband cannot be loosened."
+    },
+    {
+      "tag": "p",
+      "text": "We're no longer mailing RFID wristbands. All wristbands must now be picked up in person at the official Afro Plus Fest Box Office during festival weekend. Please select your preferred pickup day at checkout."
+    },
+    {
+      "tag": "p",
+      "text": "Once your wristband is on, it must stay on for the entire festival weekend and cannot be removed or tampered with. A $40 replacement fee applies to any wristband that is lost, stolen, damaged, or removed."
+    },
+    {
+      "tag": "p",
+      "text": "Putting On Your Wristband"
+    },
+    {
+      "tag": "p",
+      "text": "Ready for Afro Plus Fest? Follow these steps carefully:"
+    },
+    {
+      "tag": "li",
+      "text": "Handle your wristband carefully to avoid tightening it before putting it on"
+    },
+    {
+      "tag": "li",
+      "text": "Place the wristband on your RIGHT wrist"
+    },
+    {
+      "tag": "li",
+      "text": "Slowly tighten the wristband until comfortably secure"
+    },
+    {
+      "tag": "li",
+      "text": "You should be able to fit ONE finger between the wristband and your wrist"
+    },
+    {
+      "tag": "li",
+      "text": "Do NOT over-tighten the band"
+    },
+    {
+      "tag": "li",
+      "text": "Do NOT cut the loose end — tuck it into the band"
+    },
+    {
+      "tag": "p",
+      "text": "Festival staff may check your wristband fit before entry."
+    },
+    {
+      "tag": "p",
+      "text": "DO NOT:"
+    },
+    {
+      "tag": "li",
+      "text": "Cut the wristband"
+    },
+    {
+      "tag": "li",
+      "text": "Stretch or modify the wristband"
+    },
+    {
+      "tag": "li",
+      "text": "Tighten it before festival day"
+    },
+    {
+      "tag": "li",
+      "text": "Transfer it to another person"
+    },
+    {
+      "tag": "li",
+      "text": "Place it on anything other than your own wrist"
+    },
+    {
+      "tag": "p",
+      "text": "Tampered, altered, removed, or shared wristbands will be voided and confiscated."
+    },
+    {
+      "tag": "p",
+      "text": "At The Festival"
+    },
+    {
+      "tag": "p",
+      "text": "When entering:"
+    },
+    {
+      "tag": "li",
+      "text": "Scan your RFID wristband at the entry gate"
+    },
+    {
+      "tag": "li",
+      "text": "Wait for security/staff approval before proceeding"
+    },
+    {
+      "tag": "li",
+      "text": "If your wristband does not scan properly, visit the Box Office / Customer Service area near the entrance"
+    },
+    {
+      "tag": "p",
+      "text": "Important Policies:"
+    },
+    {
+      "tag": "li",
+      "text": "No ins & outs / re-entry"
+    },
+    {
+      "tag": "li",
+      "text": "Wristbands must remain on for the duration of the weekend"
+    },
+    {
+      "tag": "li",
+      "text": "Each wristband may only be scanned once per day for entry"
+    },
+    {
+      "tag": "li",
+      "text": "Do not remove your wristband until you are leaving the festival for the final time"
+    },
+    {
+      "tag": "p",
+      "text": "Lost, stolen, damaged, or overly tightened wristbands require a $40 replacement fee at the onsite box office."
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

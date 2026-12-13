@@ -1,0 +1,39 @@
+{
+  "route": "/lockers",
+  "status": 200,
+  "title": "AFRO PLUS FEST LOCKERS",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "$20 LOCKERS AVAILABLE NOW"
+    }
+  ],
+  "links": [
+    "https://secure.mobilecharginglockers.com/event/afro-plus-fest-locker-rental-2026",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

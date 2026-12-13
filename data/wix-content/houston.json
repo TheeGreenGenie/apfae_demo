@@ -1,0 +1,57 @@
+{
+  "route": "/houston",
+  "status": 200,
+  "title": "AFRO+ HOUSTON",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "AFRO + HOUSTON"
+    },
+    {
+      "tag": "h2",
+      "text": "FRIDAY NOV 15"
+    },
+    {
+      "tag": "h2",
+      "text": "SATURDAY NOV 15"
+    },
+    {
+      "tag": "h2",
+      "text": "FRIDAY NOV 15\nAFRO PLUS \nTECH\nTHE AFTER PARTY"
+    },
+    {
+      "tag": "h2",
+      "text": "SATURDAY NOV 16\nAFRO + LITUATION \nTHE HOUSTON FINALE"
+    }
+  ],
+  "links": [
+    "https://posh.vip/e/afro-tech-an-after-party-experience-houston",
+    "https://www.ticketmaster.com/asake-lungu-boy-world-tour-washington-district-of-columbia-08-16-2024/event/150060BC00437604",
+    "https://www.eventbrite.com/e/afrolituation-tickets-1039748193837",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

@@ -28,7 +28,7 @@ jobs:
       - run: npm run lint
       - run: npm test
       - name: Build static export
-        run: npx next build
+        run: npm run build
         env:
           # Project pages live at /<repo-name>/. Leave empty if using a custom domain or a <user>.github.io repo.
           PAGES_BASE_PATH: /${{ github.event.repository.name }}

@@ -1,0 +1,46 @@
+{
+  "route": "/copy-of-afro-fest",
+  "status": 200,
+  "title": "HOME",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "p",
+      "text": "BRINGING YOU AFRICA, PLUS MORE"
+    },
+    {
+      "tag": "h2",
+      "text": "WHO WE ARE"
+    },
+    {
+      "tag": "h2",
+      "text": "UPCOMING EVENTS"
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "route": "/faqs",
+  "status": 200,
+  "title": "FAQS",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "p",
+      "text": "HOURS & INFO"
+    },
+    {
+      "tag": "p",
+      "text": "Venue & Hours"
+    },
+    {
+      "tag": "p",
+      "text": "Northwest Stadium Festival Grounds\n1600 Ring Rd\nLandover, MD 20785"
+    },
+    {
+      "tag": "p",
+      "text": "*Afro Plus Fest takes place at the Northwest Stadium Complex, located throughout the stadium lots surrounding Northwest Stadium*"
+    },
+    {
+      "tag": "p",
+      "text": "Event Dates"
+    },
+    {
+      "tag": "p",
+      "text": "September 4–6, 2026\nLabor Day Weekend"
+    },
+    {
+      "tag": "p",
+      "text": "FAQ"
+    },
+    {
+      "tag": "h3",
+      "text": "Where is Afro Plus Fest located?"
+    },
+    {
+      "tag": "h3",
+      "text": "What are the festival dates?"
+    },
+    {
+      "tag": "p",
+      "text": "AMENITIES & SERVICES"
+    },
+    {
+      "tag": "p",
+      "text": "Food & Beverage"
+    },
+    {
+      "tag": "p",
+      "text": "Food and beverage vendors will be located throughout the festival grounds, featuring a wide range of Afro-Caribbean cuisine, international street food, desserts, snacks, and specialty beverages."
+    },
+    {
+      "tag": "p",
+      "text": "Roaming vendors will also be available throughout the event carrying water and select beverages."
+    },
+    {
+      "tag": "p",
+      "text": "HEALTH & WELLNESS"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is built around music, culture, energy, and community — and we want everyone to have an unforgettable weekend safely and responsibly."
+    },
+    {
+      "tag": "p",
+      "text": "Please take care of yourself and the people around you throughout the festival."
+    },
+    {
+      "tag": "p",
+      "text": "ACCESSIBILITY"
+    },
+    {
+      "tag": "p",
+      "text": "Accessibility Guide"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is committed to creating an inclusive and accessible festival experience for all guests. We are continuously working to improve accessibility across the festival grounds and guest experience."
+    },
+    {
+      "tag": "p",
+      "text": "WRISTBANDS"
+    },
+    {
+      "tag": "p",
+      "text": "Wristbands"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest has upgraded to RFID wristbands for 2026 to improve entry speed, security, and the overall guest experience throughout the festival weekend."
+    },
+    {
+      "tag": "p",
+      "text": "Your RFID wristband is your official entry credential for Afro Plus Fest and is designed to be worn for the entire festival weekend."
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

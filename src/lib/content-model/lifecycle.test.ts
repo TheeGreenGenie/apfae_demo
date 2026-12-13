@@ -180,3 +180,15 @@ describe("formatting", () => {
     expect(formatEventDate(ev({ schedule: null }))).toBe("Dates to be announced");
   });
 });
+
+describe("engine-stable date strings", () => {
+  const byTitle = (t: string) => demoEvents.find((e) => e.title === t)!;
+  it("formats same-day, overnight and all-day ranges exactly", () => {
+    expect(formatEventDate(byTitle("Terminal B: A Naija Homecoming"))).toBe("Sun, Oct 4, 2026, 3:00 – 9:00 PM EDT");
+    expect(formatEventDate(byTitle("Young Jonn Live"))).toBe("Wed, Nov 25, 2026, 9:00 PM EST – Thu, Nov 26, 2026, 3:00 AM EST");
+    expect(formatEventDate(byTitle("Afro Plus Fest 2026"))).toBe("September 4–6, 2026");
+  });
+  it("never emits narrow no-break spaces", () => {
+    for (const e of demoEvents) expect(formatEventDate(e)).not.toMatch(/[\u202f\u2009]/);
+  });
+});

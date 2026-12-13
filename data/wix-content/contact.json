@@ -1,0 +1,93 @@
+{
+  "route": "/contact",
+  "status": 200,
+  "title": "CONTACT",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "Contact us"
+    },
+    {
+      "tag": "p",
+      "text": "Are you interested in learning more about Afro+? Please complete the form below."
+    },
+    {
+      "tag": "h1",
+      "text": "GET IN TOUCH"
+    },
+    {
+      "tag": "p",
+      "text": "General Information"
+    },
+    {
+      "tag": "p",
+      "text": "info@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "PR Contact"
+    },
+    {
+      "tag": "p",
+      "text": "pr@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "Partnerships"
+    },
+    {
+      "tag": "p",
+      "text": "hello@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "Vendors"
+    },
+    {
+      "tag": "p",
+      "text": "vendors@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "Media Contacts"
+    },
+    {
+      "tag": "p",
+      "text": "media@theafroplus.com"
+    },
+    {
+      "tag": "p",
+      "text": "Social Media"
+    }
+  ],
+  "links": [
+    "https://www.instagram.com/theafroplus",
+    "https://twitter.com/theafroplus",
+    "https://www.tiktok.com/theafroplus",
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}

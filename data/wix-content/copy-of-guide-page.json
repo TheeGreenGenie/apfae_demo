@@ -1,0 +1,318 @@
+{
+  "route": "/copy-of-guide-page",
+  "status": 200,
+  "title": "AMENITIES & SERVICES",
+  "soft404": false,
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "ABOUT"
+    },
+    {
+      "tag": "li",
+      "text": "PILLARS OF AFRO+"
+    },
+    {
+      "tag": "li",
+      "text": "SPONSOR SIGN UP"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "More"
+    },
+    {
+      "tag": "h2",
+      "text": "AMENITIES & SERVICES"
+    },
+    {
+      "tag": "p",
+      "text": "Food & Beverage"
+    },
+    {
+      "tag": "p",
+      "text": "Food and beverage vendors will be located throughout the festival grounds, featuring a wide range of Afro-Caribbean cuisine, international street food, desserts, snacks, and specialty beverages."
+    },
+    {
+      "tag": "p",
+      "text": "Roaming vendors will also be available throughout the event carrying water and select beverages."
+    },
+    {
+      "tag": "p",
+      "text": "Accepted Payments:"
+    },
+    {
+      "tag": "li",
+      "text": "Credit & Debit Cards"
+    },
+    {
+      "tag": "li",
+      "text": "Apple Pay"
+    },
+    {
+      "tag": "li",
+      "text": "Google Pay"
+    },
+    {
+      "tag": "li",
+      "text": "Samsung Pay"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is a cashless event."
+    },
+    {
+      "tag": "p",
+      "text": "Alcohol"
+    },
+    {
+      "tag": "p",
+      "text": "Festival bars will serve beer, cocktails, wine, and liquor throughout the weekend."
+    },
+    {
+      "tag": "p",
+      "text": "You must be 21+ to purchase or consume alcohol. Valid government-issued photo ID is required."
+    },
+    {
+      "tag": "p",
+      "text": "Bar service hours may vary by area and festival operations."
+    },
+    {
+      "tag": "p",
+      "text": "Merchandise"
+    },
+    {
+      "tag": "p",
+      "text": "Official Afro Plus Fest merchandise and artist merchandise will be available throughout the festival grounds."
+    },
+    {
+      "tag": "p",
+      "text": "Items may include:"
+    },
+    {
+      "tag": "li",
+      "text": "Apparel"
+    },
+    {
+      "tag": "li",
+      "text": "Hats"
+    },
+    {
+      "tag": "li",
+      "text": "Accessories"
+    },
+    {
+      "tag": "li",
+      "text": "Posters"
+    },
+    {
+      "tag": "li",
+      "text": "Collectibles"
+    },
+    {
+      "tag": "li",
+      "text": "Festival essentials"
+    },
+    {
+      "tag": "p",
+      "text": "Limited edition festival and artist merchandise may sell out quickly."
+    },
+    {
+      "tag": "p",
+      "text": "Water Refill Stations"
+    },
+    {
+      "tag": "p",
+      "text": "Stay hydrated throughout the weekend."
+    },
+    {
+      "tag": "p",
+      "text": "Free hydration stations will be located throughout the festival grounds for guests to refill:"
+    },
+    {
+      "tag": "li",
+      "text": "Reusable water bottles"
+    },
+    {
+      "tag": "li",
+      "text": "Hydration packs"
+    },
+    {
+      "tag": "li",
+      "text": "Empty beverage containers approved for entry"
+    },
+    {
+      "tag": "p",
+      "text": "Hydration stations will be clearly marked on the festival map."
+    },
+    {
+      "tag": "p",
+      "text": "Lockers - NOW AVAILABLE"
+    },
+    {
+      "tag": "p",
+      "text": "Click here for lockers"
+    },
+    {
+      "tag": "p",
+      "text": "Lockers will be available for rent throughout the festival weekend."
+    },
+    {
+      "tag": "p",
+      "text": "Lockers include:"
+    },
+    {
+      "tag": "li",
+      "text": "Unlimited in-and-out access"
+    },
+    {
+      "tag": "li",
+      "text": "Phone charging capabilities"
+    },
+    {
+      "tag": "li",
+      "text": "Secure personal item storage"
+    },
+    {
+      "tag": "p",
+      "text": "Lost & Found"
+    },
+    {
+      "tag": "p",
+      "text": "Lost & Found locations will operate throughout the festival weekend."
+    },
+    {
+      "tag": "p",
+      "text": "Items typically held include:"
+    },
+    {
+      "tag": "li",
+      "text": "Phones"
+    },
+    {
+      "tag": "li",
+      "text": "Wallets"
+    },
+    {
+      "tag": "li",
+      "text": "IDs & passports"
+    },
+    {
+      "tag": "li",
+      "text": "Credit cards"
+    },
+    {
+      "tag": "li",
+      "text": "Keys"
+    },
+    {
+      "tag": "li",
+      "text": "Prescription glasses"
+    },
+    {
+      "tag": "li",
+      "text": "Portable chargers"
+    },
+    {
+      "tag": "li",
+      "text": "Cameras & electronics"
+    },
+    {
+      "tag": "p",
+      "text": "Additional Lost & Found information and operating hours will be released closer to the festival."
+    },
+    {
+      "tag": "p",
+      "text": "Cashless Festival"
+    },
+    {
+      "tag": "p",
+      "text": "Afro Plus Fest is a fully cashless event."
+    },
+    {
+      "tag": "p",
+      "text": "Limited onsite cash exchange options may be available."
+    },
+    {
+      "tag": "p",
+      "text": "General Store"
+    },
+    {
+      "tag": "p",
+      "text": "Festival general stores will carry essential convenience items including:"
+    },
+    {
+      "tag": "li",
+      "text": "Phone chargers"
+    },
+    {
+      "tag": "li",
+      "text": "Sunscreen"
+    },
+    {
+      "tag": "li",
+      "text": "Hygiene products"
+    },
+    {
+      "tag": "li",
+      "text": "Basic over-the-counter wellness items"
+    },
+    {
+      "tag": "p",
+      "text": "Info Booths"
+    },
+    {
+      "tag": "p",
+      "text": "Festival Info Booths will be located throughout the grounds and staffed by the Afro Plus guest experience team to assist with:"
+    },
+    {
+      "tag": "li",
+      "text": "Festival questions"
+    },
+    {
+      "tag": "li",
+      "text": "Directions"
+    },
+    {
+      "tag": "li",
+      "text": "Accessibility assistance"
+    },
+    {
+      "tag": "li",
+      "text": "Lost & Found guidance"
+    },
+    {
+      "tag": "li",
+      "text": "General support"
+    },
+    {
+      "tag": "p",
+      "text": "Safety & Medical"
+    },
+    {
+      "tag": "p",
+      "text": "The safety and wellbeing of all guests is a top priority."
+    },
+    {
+      "tag": "p",
+      "text": "Security, medical personnel, EMTs, and festival staff will be present throughout the festival grounds during all event hours."
+    },
+    {
+      "tag": "p",
+      "text": "If you require assistance at any time, please locate the nearest staff member, security team member, or medical tent immediately."
+    },
+    {
+      "tag": "p",
+      "text": "Please stay hydrated, look after your friends, and make smart decisions throughout the weekend."
+    }
+  ],
+  "links": [
+    "http://www.facebook.com/wix",
+    "http://www.twitter.com/wix",
+    "https://instagram.com/wix/",
+    "https://www.youtube.com/user/Wix"
+  ]
+}
